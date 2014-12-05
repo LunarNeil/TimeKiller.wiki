@@ -3,6 +3,8 @@
 
 TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
+[[Introduction to Time Travel]] - TestStub, for putting down drafts regarding time travel rules.
+
 ###**[[Introduction to the Call of Cthulhu Setting]]**
 Read this if you're not sure what Call of Cthulhu's setting is all about. Who is this H. P. Lovecraft guy anyway?
 
