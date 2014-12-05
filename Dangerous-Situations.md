@@ -1,0 +1,3 @@
+Dangerous situations often end with injury, either to the body or to the mind. Physical injuries are handled both as _Damage_ and as _Wounds_. Damage tallies up the total trauma your body can withstand before you collapse, and Wounds are a list of all the terrible things that have happened to you.
+
+Damage done to an Investigator's mental health is tracked as _Madness_, most often the result of traumatic or horrifying events. Being forced into a violent confrontation is a traumatic event, and Investigators in combat situations will nearly always be asked to perform a Stability Check to assess the mental strain this puts upon them.
