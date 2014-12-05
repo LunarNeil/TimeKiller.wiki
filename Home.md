@@ -1,14 +1,7 @@
->_"Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge, and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow."_
-
->_**Victor Frankenstein**_
-
+>_"We only kill unimportant people."_
 ---
 
-Turn back!
-
-Contained within this accursed volume are things man was not meant to know! At least not the players in this campaign! Rules and overviews will tempt you with forbidden knowledge. For the sake of your sanity, and your fun, ignore these pages and repent your sins!
-
-Okay though, for serious, I'm not paying the extra money to make this wiki private. This wiki has information on the Cthulhu Mythos setting, and it also has a link to the homebrew rules we are using for the campaign. Feel free to read up and contact me if you have any questions. We'll add them to the FAQ so everyone can see how to resolve any of the more questionable conflicts in the game. If you're interested in running a campaign based on these rules, contact me first.
+TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
 ###**[[Introduction to the Call of Cthulhu Setting]]**
 Read this if you're not sure what Call of Cthulhu's setting is all about. Who is this H. P. Lovecraft guy anyway?
