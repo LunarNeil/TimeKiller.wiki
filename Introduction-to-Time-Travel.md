@@ -1,12 +1,25 @@
-## Time Travel 101 ##
+# Time Travel 101 #
 
-#Concepts#
-
-#IC Mechanics#
+##Concepts##
 
 
+> Local Timeframe
+> Frameshift
+> Timeshift
+> C-Field
+> Timekill
+> Paradox
+> Order Theory
+> Relative Causality
+> Effect Wake
+> Displacer
+> 
 
-#Game Mechanics#
+##IC Mechanics##
+
+
+
+##Game Mechanics##
 
 
 
