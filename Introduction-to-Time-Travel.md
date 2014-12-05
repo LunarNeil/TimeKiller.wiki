@@ -3,9 +3,9 @@
 ##Concepts##
 
 
-**Timeframe** - A place in time where events are taking place. The origin of where a team came from is called the 'Home Timeframe', while a different place in time is called a 'Remote Timeframe'. Wherever a team currently is typically is called the 'Local Timeframe'. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants is the 'Local Timeframe'
+**Timeframe** - A place in time where events are taking place. The origin of where a team came from is called the 'Home Timeframe', while a different place in time is called a 'Remote Timeframe'. Wherever a team currently is typically is called the 'Local Timeframe'. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants is the 'Local Timeframe'. Even when back in a distant Remote Timeframe, the Home Timeframe's clock time continues to advance relative to the team.
 
-**Displacement** - Going to a Remote Timeframe is called 'Displacement'.
+**Displacement** - Going to a Remote Timeframe is called 'Displacement'. This is what is generally considered 'Time Travel'. Displacement is only possible backwards in time from the present however. Travelling into the future beyond your Local Timeframe is impossible, as it creates instant Paradox in the present.
 
 **Displacer** - A device worn by every operative, the Displacer allows them to Displace between Remote Timeframes or recall to their Home Timeframe. It also enables Timeshifts, project the effects of changes in the timeline, and other functions. It can come in many patterns and designs, to better blend into period disguises.
 
