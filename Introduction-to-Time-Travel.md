@@ -3,16 +3,16 @@
 ##Concepts##
 
 
-#Local Timeframe#
-#Frameshift#
-#Timeshift#
-#A-Field#
-#Timekill#
-#Paradox#
-#Order Theory#
-#Relative Causality#
-#Chronowake#
-#Displacer#
+###Local Timeframe###
+###Frameshift###
+###Timeshift###
+###A-Field###
+###Timekill###
+###Paradox###
+###Order Theory###
+###Relative Causality###
+###Chronowake###
+###Displacer###
 
 
 ##IC Mechanics##
