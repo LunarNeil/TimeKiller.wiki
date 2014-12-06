@@ -1,16 +1,15 @@
-# Time Travel 101 #
+#_Understanding Time_#
+**Time** is the the progression and duration of events from the "past" towards the "future." This series of events can be called the "timeline" and the relationship between causes and effects in a timeline is called **Causality** as in "cause" and effect: all effects or events must be preceded by a cause.
 
-#### **Time**
+Time Travel appears to violate causality, but only from the 'local' observer. **Time** can be observed locally as well as from a meta-perspective. **Local Time** is the series of events as it appears to those in the timeline as it happens, such as a video game character who observes a timeline of heroic struggle leading to glorious victory in the end. **Meta Time** is the series of events as it would appear to an outside observer, like the player who observes a timeline of repeated failure, starting over, loading from older save-files, and a final victory achieved only after replaying the final battle a dozen times.
 
-Time is a relative concept referring to the progress of events from the past towards the future. Events naturally progress forward in time according to the laws of relativity. Going backwards in time means returning to a point in time before current events have occurred, allowing you to intervene to alter them.
+In the same manner, travel to a previous time can alter the course of events yet to play out in that timeline, but the meta-perspective records even time travel as an event that precedes from earlier causes. Thus the integrity of causality is preserved in a meta-timeline even if local time appears in violation.
 
+#_The End Of Time_#
 
+**Timeframe** - The point of reference or place in time where events are taking place. Teams begin in a 'Home Timeframe' and travel to different places called a 'Remote Timeframe'. When outside their Home Timeframe the current location of a team is called the 'Local Timeframe' and reflects their current point of reference. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants is the 'Local Timeframe'. **TIME TIP!** Even when back in a distant Remote Timeframe, the Home Timeframe's clock time continues to advance relative to the team!
 
-
-
-
-##Concepts##
-**Timeframe** - A place in time where events are taking place. The origin of where a team came from is called the 'Home Timeframe', while a different place in time is called a 'Remote Timeframe'. Wherever a team currently is typically is called the 'Local Timeframe'. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants is the 'Local Timeframe'. Even when back in a distant Remote Timeframe, the Home Timeframe's clock time continues to advance relative to the team.
+**Paradox** - Whenever a violation of the local timeframe becomes blatant enough (such as an A-Field Failure, or extremely massive changes to the timeline), Paradox may occur. Paradox is rare however, as the universe maintains the integrity of timeframes through Order Theory. But when a Paradox does occur, the cause is usually erased from existence, possibly with a massive explosion of temporal potential energy. Paradoxes include an Operative's A-Field being disrupted, to obvious unrecoverable changes to history such as mass destruction of a continent in the past.
 
 **Displacement** - Going to a Remote Timeframe is called 'Displacement'. This is what is generally considered 'Time Travel'. Displacement is only possible backwards in time from the present however. Travelling into the future beyond your Local Timeframe is impossible, as it creates instant Paradox in the present.
 
@@ -21,8 +20,6 @@ Time is a relative concept referring to the progress of events from the past tow
 **A-Field** - The Anchor Field or A-Field is a small packet of an operative's Home Timeframe that's projected with them back in time when they Displace. It 'anchors' the Operative to their Home Timeframe and protects them from being affected by changes to time and history. If the A-Field is ever disrupted or degraded however, the Operative will become subject to Paradox and possibly be Timekilled, as the local timeframe attempts to erase them from existence.
 
 **Timekill** - If an Operative's A-Field is disrupted, either by a weapon designed for such or by A-field degredation from reckless Timeshifting, then they are no longer protected from Paradox in the local timeframe. Usually, Paradox results in the local timeframe erasing them from existance. Only other A-Field protected Operatives and HQ will ever have any knowledge of the unfortunate subject, as all other references to them will be erased from all other histories.
-
-**Paradox** - Whenever a violation of the local timeframe becomes blatant enough (such as an A-Field Failure, or extremely massive changes to the timeline), Paradox may occur. Paradox is rare however, as the universe maintains the integrity of timeframes through Order Theory. But when a Paradox does occur, the cause is usually erased from existence, possibly with a massive explosion of temporal potential energy. Paradoxes include an Operative's A-Field being disrupted, to obvious unrecoverable changes to history such as mass destruction of a continent in the past.
 
 **Order Theory** - Order Theory shows that when it comes to time travel, Chaos Theory is wrong! If events are changed in the past, the nature of time tends to preserve future events by having other actions counter-balance the changes. For example, if a dictator is assassinated to prevent a war, events will unfold that either produce a new dictator or lead to war anyway, preserving most of the broad strokes of the future. If an inventor is given a miraculous new technology ahead of time, he will fail to find investors or the technology won't work. If an Operative attempts to kill their ancestor before they are born, the gun will always jam or that person wasn't their real ancestor.
 Order Theory and the resilience of most timelines is what makes Time Travel possible and practical. However, small changes to history are possible and can have predictable effects, which is exactly why Time Travel abuse must be curtailed...
