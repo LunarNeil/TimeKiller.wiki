@@ -5,10 +5,9 @@ Time Travel appears to violate causality, but only from the 'local' observer. **
 
 In the same manner, travel to a previous time can alter the course of events yet to play out in that timeline, but the meta-perspective records even time travel as an event that precedes from earlier causes. Thus the integrity of causality is preserved in a meta-timeline even if local time appears in violation.
 
-The perspective of an observer, especially a Time Traveller, is called the **Timeframe** of the observer. **Timeframe** is the point of reference or place in time where events are taking place relative to the observer: things previous to that point have happened and things in the future have yet to happen. Travellers begin in a "Home" Timeframe and travel to different places called a "Remote" Timeframe. The current location of a Traveller, wherever they are, is called their "Local" Timeframe. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants are the Local Timeframe.
+In practice this is very intuitive to the Time Traveller because all changes to a timeline are made locally. When a Time Traveller returns to a previous point in the timeline their frame of reference on the sequence of events shifts to the **Local Time** perspective. This perspective of an observer, their "frame of reference" in time, is called the **Timeframe** of the observer. Events previous to that frame have happened already (and cannot be altered from this frame) and events in the future have yet to be caused. Travellers begin in a "Home" Timeframe (always the future) and travel to different places and times called a "Remote" Timeframe. The current location of a Traveller, wherever they are, is called their "Local" Timeframe. IE, The team leaves HQ at the Home Timeframe of AD2101, to the Remote Timeframe of AD1914 to perform a mission. Once there, AD1914 and all of it's native inhabitants are the Local Timeframe.
 
-#_The End Of Time_#
-**The End of Time** is not a limit to time, but a point at which there is no future yet written. This is the most advantageous point at which to reside in a Timeline, as no travel from the future to your present is possible. It is the leading edge of the **Meta-Time** expansion and the preferred "Home Timeframe" for all Time Travellers.
+Returning "Home" and observing the new alterations to the timeline requires the use of a time machine or time bridge of some variety, which is the basis of all time travel.
 
 **Paradox** - Whenever a violation of the local timeframe becomes blatant enough (such as an A-Field Failure, or extremely massive changes to the timeline), Paradox may occur. Paradox is rare however, as the universe maintains the integrity of timeframes through Order Theory. But when a Paradox does occur, the cause is usually erased from existence, possibly with a massive explosion of temporal potential energy. Paradoxes include an Operative's A-Field being disrupted, to obvious unrecoverable changes to history such as mass destruction of a continent in the past.
 
@@ -41,5 +40,4 @@ Some Timeframes are extremely important focal points in history, and changing th
 
 
 ##Game Mechanics##
-
 
