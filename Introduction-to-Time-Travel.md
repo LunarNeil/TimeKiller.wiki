@@ -11,7 +11,21 @@ In practice this is very intuitive to the Time Traveller because all changes to 
 
 Returning "Home" and observing the new alterations to the timeline requires the use of a time machine or time bridge of some variety, which is the basis of all time travel.
 
-**Paradox** - Whenever a violation of the local timeframe becomes blatant enough (such as an A-Field Failure, or extremely massive changes to the timeline), Paradox may occur. Paradox is rare however, as the universe maintains the integrity of timeframes through Order Theory. But when a Paradox does occur, the cause is usually erased from existence, possibly with a massive explosion of temporal potential energy. Paradoxes include an Operative's A-Field being disrupted, to obvious unrecoverable changes to history such as mass destruction of a continent in the past.
+#_Paradox and The Mainline_#
+**Paradox** is the violation of causality within a local timeframe. The creation of a **Paradox** occurs when the local frame activities of a Time Traveller contradicts with the timeline that leads to the Time Traveller being there to perform those events. The most famous example is the "Grandfather Paradox" where a Time Traveller returns to the past to kill their own Grandfather before their parents were born. But if the Time Traveller was never born then there is no way for them to travel to the past to kill their own Grandfather, so their Grandfather will have children, whose children will include a murderous Time Traveller, who will remove his own existence, but then...
+
+Thus a **Paradox** is an example of an event that contradicts itself and offers no local frame solution to forward progress. This is where an understanding of **Meta-Time** allows an outside observer to see that the **Paradox** is not a true stopping-point for time (as the return trip and temporal suicide of that Time Traveller occur 'after' his birth in Meta-Time) but is still a perfect closed-causality loop for that Time Traveller, and results in an adapted Timeline where the Time Traveller is erased from history... even if they are not erased from **Meta-Time** itself.
+
+This result is only one of many possible outcomes though. The Universe is robust in handling **Paradox** because of the probabilistic nature of time itself. This is to say, the Universe will tend towards the least improbable, or highest probability, result to achieve a mathematically consistent timeline. This effect is called **Temporal Entanglement** or Occam Causality. The classic solution to solve a Grandfather Paradox demonstrates this effect: when a Time Traveller attempts to shoot their own Grandfather, the gun they are using will jam due to simple random mechanical failure.
+
+This is not a conscious action on behalf of the Universe to foil your efforts, but the result of the temporal probability preference for "order" within a Timeline. This foundation for **Order Theory** suggests that the Universe naturally establishes a Timeline which follows the path of greatest probability. This has nothing to do with "history" or a human perception of world events being disrupted. It is instead a tendency for the Universe to favor causalities that preserve the established timeline (of matter, energy and quantum information) over causalities which create dramatic alterations to the timeline. This results in the natural tendency towards the Universe to preserve history as a side-effect, but allows for Time Travel to alter history if care is taken in engineering probabilities.
+
+Thus, when attempting to alter an established timeline, the Time Traveller must engineer a multitude of probabilities to ensure the _desired result_ is the _most probable result_ as well. Failure to account for other probabilities will result in the original (preferred and ordered) Timeline being preserved by a least-complex causality, such as the discovery that the Grandfather you killed was not your biological Grandfather, and your parent is born anyway, with a minimal disruption of future probabilities.
+
+When a closed-causality **Paradox** exists it reduces the probability of a timeline to zero. The result is that either a simple deviation occurs (a mechanical failure of the gun or the time machine, both which have a sizeable non-zero probability of failure already) or in a worst case, the total erasure of the actor from the timeline (which, while improbable, still has a higher probability than zero). The resolution of a **Paradox** will coincide with the release of a large amount of temporal radiation.
+
+#_Concepts and Terms_#
+
 
 **Displacement** - Going to a Remote Timeframe is called 'Displacement'. This is what is generally considered 'Time Travel'. Displacement is only possible backwards in time from the present however. Travelling into the future beyond your Local Timeframe is impossible, as it creates instant Paradox in the present.
 
@@ -42,4 +56,3 @@ Some Timeframes are extremely important focal points in history, and changing th
 
 
 ##Game Mechanics##
-
