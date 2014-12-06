@@ -1,3 +1,5 @@
+Do you understand how Time Travel works?  If not, read this section for a primer on understanding time, time travel concepts, and the major lingo used in the TimeKiller RPG setting!
+
 #_Understanding Time_#
 **Time** is the the progression and duration of events from the "past" towards the "future." This series of events can be called the "timeline" and the relationship between causes and effects in a timeline is called **Causality** as in "cause" and effect: all effects or events must be preceded by a cause.
 
