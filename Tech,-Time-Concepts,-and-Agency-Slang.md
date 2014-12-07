@@ -14,7 +14,7 @@
 
 **Split** - The term for a person being 'duplicated' in time, with a possibly deranged or unbalanced doppleganger. No case of Splitting has been officially recorded, but some veteran Agents swear by it happening.
 
-#_Technical Terminology_
+##_Technical Terminology_
 **Timekill** - The erasure of an entity from the timeline by paradox or deliberate desync. Entities which have been subjected to timekill not only no longer exist, they never existed in the first place.
 
 **Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
