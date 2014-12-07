@@ -7,7 +7,7 @@
 
 **Traveller** - A generic term for any amateur non-Agency individuals involved in time displacement, either intentionally or accidentally. Travellers are usually ill-equipped to handle causality violation and need to be escorted out of Remote Timeframes, but not always. Travellers are referred to in a variety of ways depending on their disposition:
 * **Biff** - A belligerent or antagonistic Traveller, usually going back in time to attain personal advancement. Petty time criminal. Hired thug.
-* **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox.
+* **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox. 
 * **Sam** - A well intentioned Traveller attempting to "correct" a historical event, especially one who lacks a real understanding of time travel.
 * **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
 * **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda. Also any amateur time assassin.
