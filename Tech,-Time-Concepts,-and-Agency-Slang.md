@@ -9,8 +9,8 @@
 * **Biff** - A belligerent or antagonistic Traveller, usually going back in time to attain personal advancement. Petty time criminal. Hired thug.
 * **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox. 
 * **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
-* **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda. Also any amateur time assassin.
-* **Sam** - A well intentioned Traveller attempting to alter time event in nonviolent fashion, especially one who lacks a real understanding of time travel.
+* **Harvey** - An intentionally disruptive Traveller attempting to alter time to advance a political or national agenda. Also a term for any amateur time assassin.
+* **Sam** - A well intentioned Traveller attempting to alter time to correct "mistakes" in history. Implies a lack of success and little understanding of Order Theory.
 * **Doctor** - An adventurous Traveller who uses time travel for personal enjoyment. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_
