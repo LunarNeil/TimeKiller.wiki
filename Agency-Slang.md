@@ -11,4 +11,3 @@
 **Clockblock** - A successful intervention in a previous Timeframe, stopping an antagonist from achieving their goals.
 
 **Split** - The term for a person being 'duplicated' in time, with a possibly deranged or unbalanced doppleganger. No case of Splitting has been officially recorded, but some veteran Agents swear by it happening.
-
