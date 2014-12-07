@@ -6,7 +6,7 @@
 
 **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda.
 
-**Emmit** - A Traveller intending on conducting research in previous time periods for academic purposes.
+**Peabody** - A Traveller intending on conducting research in previous time periods for academic purposes.
 
 **Clockblock** - A successful intervention in a previous Timeframe, stopping an antagonist from achieving their goals.
 
