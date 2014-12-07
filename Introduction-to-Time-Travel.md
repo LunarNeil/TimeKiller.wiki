@@ -1,4 +1,29 @@
-Do you understand how Time Travel works?  If not, read this section for a primer on understanding time, time travel concepts, and the major lingo used in the TimeKiller RPG setting!
+The following is a brief summary of essential concepts and terms relating to time travel and the TimeKiller universe. Following that is light overview of the theory of time and the practice of travelling time and changing history. It is not necessary for the Player to understand all of the theory behind time travel in order for them to have fun and be successful in a game of TimeKiller, as the study of time and time travel is complex even within the world of the characters. However, a good knowledge of the time travel theory will make things easier to understand and allow them to have greater impact on the story, which leads to more fun for everybody.
+
+#_Concepts and Terms_#
+
+**Displacement** - The transmission of "information" from one Timeframe to another is called _Displacement_. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
+
+**Displacer** - The transmitter capable of displacing "information" into Remote Timeframes. These can be huge facilities meant to transport Timeships into the past or the small devices every Operative wears to protect them from shifts in Local Time and enable them to Displace into the past safely. The Displacers used by Operatives will nearly always contain an integrated **Shifter** to allow rapid traversal back and forth along the timeline of the Local Timeframe they have been Displaced to.
+
+**Shifter** - The technology that enables movement, or **Timeshift**, along Timeline into the future or past of the Local Timeframe. Shifters give the Operative an unparalleled tactical advantage in controlling causality, but carry with them increase risk of Paradox. The Shifter is also essential for generating accurate probability projections when calculating the effect of an event in the timeline. Without a **Displacer** to enable a change of Timeframe the Shifter can only return an Operative to a previous point in their Timeline, not enable the Operative to shift their Timeframe and displace themselves to a point they had never occupied before.
+
+**Timeshift** - A short-period displacement  back or forward a few seconds or minutes, but doesn't affect the Timeframe. It allows operatives to re-do past actions, or prevent their own deaths. 
+
+**A-Field** - The Anchor Field or A-Field is a small packet of an operative's Home Timeframe that's projected with them back in time when they Displace. It 'anchors' the Operative to their Home Timeframe and protects them from being affected by changes to time and history. If the A-Field is ever disrupted or degraded however, the Operative will become subject to Paradox and possibly be Timekilled, as the local timeframe attempts to erase them from existence.
+
+**Timekill** - If an Operative's A-Field is disrupted, either by a weapon designed for such or by A-field degredation from reckless Timeshifting, then they are no longer protected from Paradox in the local timeframe. Usually, Paradox results in the local timeframe erasing them from existance. Only other A-Field protected Operatives and HQ will ever have any knowledge of the unfortunate subject, as all other references to them will be erased from all other histories.
+
+**Order Theory** - Order Theory shows that when it comes to time travel, Chaos Theory is wrong! If events are changed in the past, the nature of time tends to preserve future events by having other actions counter-balance the changes. For example, if a dictator is assassinated to prevent a war, events will unfold that either produce a new dictator or lead to war anyway, preserving most of the broad strokes of the future. If an inventor is given a miraculous new technology ahead of time, he will fail to find investors or the technology won't work. If an Operative attempts to kill their ancestor before they are born, the gun will always jam or that person wasn't their real ancestor.
+Order Theory and the resilience of most timelines is what makes Time Travel possible and practical. However, small changes to history are possible and can have predictable effects, which is exactly why Time Travel abuse must be curtailed...
+
+**Chronowake**
+When events in a remote Timeframe occur that can change the present, a Chronowake is generated. The more major the changes, the longer the Chronowake will take to fully affect the present and the more time is available for Operatives to stop them.
+Typically, global-scale changes (such as new countries being created, or massive wealth being shifted) have Chronowakes of up to 48 hours before the Local Timeframe is affected. This gives a window of opportunity for Operatives to return to the Remote Timeframe that is the origin of the Chronowake and stop the time alteration from happening.
+If a Chronowake's elapsed time passes, changes to the current Timeframe are permanent and cannot be prevented, only altered by further time travel. Operatives, HQ and other shielded groups will not be affected directly by these changes, but the world around them could be altered greatly.
+
+**Static Timeframe**
+Some Timeframes are extremely important focal points in history, and changing their results may be extremely difficult or impossible. Examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. Attempts to change these events will result in more counter-acting forces than usual as predicted by Order Theory, and a greater probability of fatal Paradox. 
 
 #_Understanding Time_#
 **Time** is the the progression and duration of events from the "past" towards the "future." This series of events can be called the "timeline" and the relationship between causes and effects in a timeline is called **Causality** as in "cause" and effect: all effects or events must be preceded by a cause.
@@ -30,35 +55,6 @@ When a closed-causality **Paradox** is so perfect that it cannot be avoided or d
 
 In all cases, the resolution of a **Paradox** will coincide with the release of some amount of temporal radiation.
 
-#_Concepts and Terms_#
-
-
-**Displacement** - Going to a Remote Timeframe is called 'Displacement'. This is what is generally considered 'Time Travel'. Displacement is only possible backwards in time from the present however. Travelling into the future beyond your Local Timeframe is impossible, as it creates instant Paradox in the present.
-
-**Displacer** - A device worn by every operative, the Displacer allows them to Displace between Remote Timeframes or recall to their Home Timeframe. It also enables Timeshifts, project the effects of changes in the timeline, and other functions. It can come in many patterns and designs, to better blend into period disguises.
-
-**Timeshift** - A sudden and rapid short-period displacement that only moves the user back or forward a few seconds or minutes, but doesn't affect the Timeframe. It allows operatives to re-do past actions, or prevent their own deaths. 
-
-**A-Field** - The Anchor Field or A-Field is a small packet of an operative's Home Timeframe that's projected with them back in time when they Displace. It 'anchors' the Operative to their Home Timeframe and protects them from being affected by changes to time and history. If the A-Field is ever disrupted or degraded however, the Operative will become subject to Paradox and possibly be Timekilled, as the local timeframe attempts to erase them from existence.
-
-**Timekill** - If an Operative's A-Field is disrupted, either by a weapon designed for such or by A-field degredation from reckless Timeshifting, then they are no longer protected from Paradox in the local timeframe. Usually, Paradox results in the local timeframe erasing them from existance. Only other A-Field protected Operatives and HQ will ever have any knowledge of the unfortunate subject, as all other references to them will be erased from all other histories.
-
-**Order Theory** - Order Theory shows that when it comes to time travel, Chaos Theory is wrong! If events are changed in the past, the nature of time tends to preserve future events by having other actions counter-balance the changes. For example, if a dictator is assassinated to prevent a war, events will unfold that either produce a new dictator or lead to war anyway, preserving most of the broad strokes of the future. If an inventor is given a miraculous new technology ahead of time, he will fail to find investors or the technology won't work. If an Operative attempts to kill their ancestor before they are born, the gun will always jam or that person wasn't their real ancestor.
-Order Theory and the resilience of most timelines is what makes Time Travel possible and practical. However, small changes to history are possible and can have predictable effects, which is exactly why Time Travel abuse must be curtailed...
-
-**Chronowake**
-When events in a remote Timeframe occur that can change the present, a Chronowake is generated. The more major the changes, the longer the Chronowake will take to fully affect the present and the more time is available for Operatives to stop them.
-Typically, global-scale changes (such as new countries being created, or massive wealth being shifted) have Chronowakes of up to 48 hours before the Local Timeframe is affected. This gives a window of opportunity for Operatives to return to the Remote Timeframe that is the origin of the Chronowake and stop the time alteration from happening.
-If a Chronowake's elapsed time passes, changes to the current Timeframe are permanent and cannot be prevented, only altered by further time travel. Operatives, HQ and other shielded groups will not be affected directly by these changes, but the world around them could be altered greatly.
-
-**Static Timeframe**
-Some Timeframes are extremely important focal points in history, and changing their results may be extremely difficult or impossible. Examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. Attempts to change these events will result in more counter-acting forces than usual as predicted by Order Theory, and a greater probability of fatal Paradox. 
-
-
-
-
 ##IC Mechanics##
-
-
 
 ##Game Mechanics##
