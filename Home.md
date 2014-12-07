@@ -4,6 +4,7 @@
 TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
 ### [[Chief Walken's Time Travel Primer]]
+### [[Professor Lao's Advanced Time Theory]]
 ### [[Agency Slang]]
 ### [[Advanced Time Travel Concepts]]
 
