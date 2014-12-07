@@ -1,5 +1,6 @@
-
 ##_Agency Slang_
+**Timekill** - An intentional erasure of a target from their own timeline, usually by paradox or desynchronization.
+
 **Biff** - An antagonist Traveller or Travellers, usually going back in time to attain personal advancement.
 
 **Fry** - A misguided time Traveller, usually going back in time and accidentally causing a Paradox.
@@ -15,8 +16,6 @@
 **Split** - The term for a person being 'duplicated' in time, with a possibly deranged or unbalanced doppleganger. No case of Splitting has been officially recorded, but some veteran Agents swear by it happening.
 
 ##_Technical Terminology_
-**Timekill** - The erasure of an entity from the timeline by paradox or deliberate desync. Entities which have been subjected to timekill not only no longer exist, they never existed in the first place.
-
 **Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
 
 **Displacement** - The transmission of "information" from one Timeframe to another is called Displacement. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
