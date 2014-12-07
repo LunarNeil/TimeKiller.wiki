@@ -21,7 +21,7 @@ Typically, global-scale changes (such as new countries being created, or massive
 If a Chronowake's elapsed time passes, changes to the current Timeframe are permanent and cannot be prevented, only altered by further time travel. Operatives, HQ and other shielded groups will not be affected directly by these changes, but the world around them could be altered greatly.
 
 **Static Timeframe**
-Some Timeframes are extremely important focal points in history, and changing their results may be extremely difficult or impossible. Examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. Attempts to change these events will result in more counter-acting forces than usual as predicted by Order Theory, and a greater probability of fatal Paradox. 
+Some events are extremely important focal points in causality and it can be extremely difficult, if not functionally impossible, to effect a meaningful displacement. Examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. Attempts to change these events will result in more counter-acting forces than usual as predicted by Order Theory, and a greater probability of fatal Paradox. 
 
 #_Advanced Concepts: Understanding Time_#
 **Time** is the the progression and duration of events from the "past" towards the "future." This series of events can be called the "timeline" and the relationship between causes and effects in a timeline is called **Causality** as in "cause" and effect: all effects or events must be preceded by a cause.
