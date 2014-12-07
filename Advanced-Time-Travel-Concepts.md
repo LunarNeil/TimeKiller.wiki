@@ -1,6 +1,6 @@
 The following is a light overview of the theory of time and the practice of travelling time and changing history. It is not necessary for the Player to understand all of the theory behind time travel in order for them to have fun and be successful in a game of TimeKiller, as the study of time and time travel is complex even within the world of the characters. However, a good knowledge of the time travel theory will make things easier to understand and allow them to have greater impact on the story, which leads to more fun for everybody.
 
-#_Advanced Concepts: Understanding Time_#
+#_Understanding Time_#
 **Time** is the the progression and duration of events from the "past" towards the "future." This series of events can be called the "timeline" and the relationship between causes and effects in a timeline is called **Causality** as in "cause" and effect: all effects or events must be preceded by a cause.
 
 Time Travel appears to violate causality, but only from the 'local' observer. **Time** can be observed locally as well as from a meta-perspective. **Local Time** is the series of events as it appears to those in the timeline as it happens, such as a video game character who observes a timeline of heroic struggle leading to glorious victory in the end. **Meta Time** is the series of events as it would appear to an outside observer, like the player who observes a timeline of repeated failure, starting over, loading from older save-files, and a final victory achieved only after replaying the final battle a dozen times.
@@ -11,7 +11,7 @@ In practice this is very intuitive to the Time Traveller because all changes to 
 
 Returning "Home" and observing the new alterations to the timeline requires the use of a time machine or time bridge of some variety, which is the basis of all time travel.
 
-#_Advanced Concepts: Paradox and Causality_#
+#_Paradox and Causality_#
 **Paradox** is the violation of causality within a local timeframe. The creation of a **Paradox** occurs when the local frame activities of a Time Traveller contradicts with the timeline that leads to the Time Traveller being there to perform those events. The most famous example is the "Grandfather Paradox" where a Time Traveller returns to the past to kill their own Grandfather before their parents were born. But if the Time Traveller was never born then there is no way for them to travel to the past to kill their own Grandfather, so their Grandfather will have children, whose children will include a murderous Time Traveller, who will remove his own existence, but then...
 
 Thus a **Paradox** is an example of an event that contradicts itself and offers no local frame solution to forward progress. This is where an understanding of **Meta-Time** allows an outside observer to see that the **Paradox** is not a true stopping-point for time (as the return trip and temporal suicide of that Time Traveller occur 'after' his birth in Meta-Time) but is still a perfect closed-causality loop for that Time Traveller, and results in an adapted Timeline where the Time Traveller is erased from observable history... even if they are not erased from **Meta-Time** itself.
