@@ -18,6 +18,10 @@ Thus a **Paradox** is an example of an event that contradicts itself and offers 
 
 This result is only one of many possible outcomes though. Most **Paradox** does not take the form of a perfect closed-causality loop from which there is no possible deviation. **Order Theory** demonstrates that the Universe is robust in handling open-causality **Paradox** because of the probabilistic nature of time: the Universe will tend towards the least improbable causality, with preference to the established causality. This effect is called **Temporal Entanglement** or Occam Causality. This can be seen in the classic result of the Grandfather Paradox: when a Time Traveller attempts to shoot their own Grandfather the gun they are using will jam due to simple random mechanical failure. Thus the Paradox is avoided with the least improbable result.
 
+When a closed-causality **Paradox** is so perfect that it cannot be avoided or diverted, it reduces the probability of a timeline to zero. The result of this is the total erasure of the actor from the timeline, which while improbable still has a higher probability than zero.
+
+In all cases, the resolution of a **Paradox** will coincide with the release of some amount of temporal radiation.
+
 #_Order Theory and the Mainline_#
 This is not a conscious action on behalf of the Universe to foil your efforts, but the result of the temporal probability preference for "order" within a Timeline. This foundation for **Order Theory** suggests that the Universe naturally establishes a Timeline which follows the path of greatest probability. Because the established timeline represents the least improbable path, it is preferred over an adapted timeline.
 
@@ -26,10 +30,6 @@ Furthermore, a timeline without time travel interference (because time travel on
 This tendency to favor established causality over displaced causality has nothing to do with "historical record" or a human perception of world events being disrupted. It is merely a tendency of the Universe to favor causalities that preserve the established timeline (of matter, energy and quantum information) over causalities which create dramatic alterations to the timeline. This results in the natural tendency towards the Universe to preserve broad-strokes history (as history is essentially a human record of the mass movement and exchange of energy and matter) but not prevent alteration to unimportant individual actions or events.
 
 Thus, when attempting to displace an established timeline for effect, the Time Traveller must engineer a multitude of probabilities to ensure the _desired result_ is the _most probable result_ as well. Failure to account for other probabilities will result in the original (preferred and ordered) Timeline being preserved by a least-complex causality, such as the discovery that the Grandfather you killed was not your biological Grandfather, and your parent is born anyway, with a minimal disruption of future probabilities.
-
-When a closed-causality **Paradox** is so perfect that it cannot be avoided or diverted, it reduces the probability of a timeline to zero. The result of this is the total erasure of the actor from the timeline, which while improbable still has a higher probability than zero.
-
-In all cases, the resolution of a **Paradox** will coincide with the release of some amount of temporal radiation.
 
 #_Concepts and Terms_#
 **Timekill** - The erasure of an entity from the timeline by paradox or deliberate desync. The practical application of timeline displacement on a target. Entities which have been subjected to timekill not only no longer exist, they never existed in the first place.
