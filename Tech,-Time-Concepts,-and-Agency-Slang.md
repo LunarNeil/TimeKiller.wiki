@@ -10,7 +10,7 @@
 * **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox.
 * **Sam** - A well intentioned Traveller attempting to "correct" a historical event, especially one who lacks a real understanding of time travel.
 * **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
-* **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda.
+* **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda. Term for amateur time assassins.
 * **Doctor** - An adventurous Traveller who uses time travel for personal enjoyment. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_
