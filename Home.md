@@ -4,9 +4,10 @@
 TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
 ### [[Chief Walken's Time Travel Primer]]
+Listen up you rookie! What I have here is the only information you will ever need to know about travelling in time and what we do here at the agency.
+
 ### [[Professor Someone Advanced Time Theory]]
 ### [[Tech, Time Concepts, and Agency Slang]]
-### [[Agency Slang]]
 
 ###**[[Introduction to the Call of Cthulhu Setting]]**
 Read this if you're not sure what Call of Cthulhu's setting is all about. Who is this H. P. Lovecraft guy anyway?
