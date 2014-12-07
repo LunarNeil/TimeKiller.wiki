@@ -1,19 +1,17 @@
 ##_Agency Slang_
-**Timekill** - An intentional erasure of a target from their own timeline, usually by paradox or desynchronization.
+**Timekill** - An intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
 
-**Biff** - An antagonist Traveller or Travellers, usually going back in time to attain personal advancement.
+**Clockblock** - An intervention which leaves the antagonist predestined to fail or unable have made the displacement attempt in the first place.
 
-**Fry** - A misguided time Traveller, usually going back in time and accidentally causing a Paradox.
+**Split** - An accidental "duplication" of an Agent in a meta-timeframe. No case of Splitting has been officially recorded, but some veteran Agents claim to have observed it in the field.
 
-**Sam** - A well meaning Traveller, going back in time to 'correct' wrongs in history or to improve the state of the world.
-
-**Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda.
-
-**Peabody** - A Traveller intending on conducting research in previous time periods for academic purposes.
-
-**Clockblock** - A successful intervention in a previous Timeframe, stopping an antagonist from achieving their goals.
-
-**Split** - The term for a person being 'duplicated' in time, with a possibly deranged or unbalanced doppleganger. No case of Splitting has been officially recorded, but some veteran Agents swear by it happening.
+**Traveller** - A generic term for any amateur non-Agency individuals involved in time displacement, either intentionally or accidentally. Travellers are usually ill-equipped to handle causality violation and need to be escorted out of Remote Timeframes, but not always. Travellers are referred to in a variety of ways depending on their disposition:
+* **Biff** - A belligerent or antagonistic Traveller, usually going back in time to attain personal advancement.
+* **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox.
+* **Sam** - A well intentioned Traveller attempting to "correct" a historical event, especially one who lacks a real understanding of time travel.
+* **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
+* **Harvey** - A politically motivated Traveller, attempting to alter time to advance a political or national agenda.
+* **Doctor** - An adventurous Traveller who uses time travel for personal enjoyment. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_
 **Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
