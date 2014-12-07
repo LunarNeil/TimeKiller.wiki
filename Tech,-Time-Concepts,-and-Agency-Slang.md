@@ -11,7 +11,7 @@
 * **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
 * **Harvey** - An intentionally disruptive Traveller attempting to alter time to advance a political or national agenda. Also a term for any amateur time assassin.
 * **Sam** - A well intentioned Traveller attempting to alter time to correct "mistakes" in history. Implies a lack of success and little understanding of Order Theory.
-* **Doctor** - An adventurous Traveller who uses time travel for personal enjoyment. Also refers to any Traveller who uses time travel to collect romantic partners.
+* **Doctor** - An adventure-seeking Traveller. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_
 **Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
