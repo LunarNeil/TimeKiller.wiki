@@ -9,12 +9,10 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 #### [[Professor Someone's Advanced Time Theory]]
 * _"For the Agent seeking to understand and better manipulate time to their advantage, I have prepared a short summary of the theory and concepts utilized in time travel."_
 
-#### [[Tech, Time Concepts, and Agency Slang]]
+#### [[Agency Slang and Technical Terms]]
 * _"Learn the lingo."_
 
----
-
-## **[[Game System Overview]]**
+# **[[Game System Overview]]**
 Good enough to review! How to play the game, with full details. Eventually each of the sections in here will be broken out into its own section, and the Overview will shrink down to, hopefully, about two pages worth of rules good enough to get a passer-by at a Convention able to play just a minute or two after they sit down.
 
 _Table of Contents:_
