@@ -1,7 +1,7 @@
-_"We only kill unimportant people."
+Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
 ## [[Introduction to the Universe]]
-Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
+* _"We only kill unimportant people."_
 
 ### [[Chief Walken's Time Travel Primer]]
 * _"Listen up you rookie! What I have here is the only information you will ever need to know about time travel, altering the past and what we do here at the agency."_
