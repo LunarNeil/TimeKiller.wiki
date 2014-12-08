@@ -1,7 +1,11 @@
 ##_Agency Slang_
 **Timekill** - Any intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
 
-**Clockblock** - An intervention which leaves the antagonist predestined to fail or unable have made the displacement attempt in the first place.
+**Critical Existence Failure** - Total erasure from observable history. The result of Timekill. Also, the collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset.
+
+**Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occured at all.
+
+**Clockblock** - A successful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Generally does not refer to Timekill.
 
 **Sync** - A shorthand for Causal Synchronization.
 
