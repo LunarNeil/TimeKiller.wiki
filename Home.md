@@ -19,7 +19,7 @@ _Table of Contents:_
 
 #### [[How To Play]]
 * [[The Core Mechanic]]
-* [[Sanity Points]]
+* [[Quantum Points]]
 
 #### [[Character Generation]]
 * [[The Trial Period]]
