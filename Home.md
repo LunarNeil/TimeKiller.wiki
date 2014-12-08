@@ -23,7 +23,6 @@ _Table of Contents:_
 #### [[How To Play]]
 * [[The Core Mechanic]]
 * [[Sanity Points]]
-* [[Temporal Investigation]]
 
 #### [[Character Generation]]
 * [[The Trial Period]]
@@ -54,11 +53,7 @@ _Table of Contents:_
 
 #### [[Creating Mystery Scenarios]]
 * [[Conducting Investigations]]
-
-#### [[Things Man Was Not Meant To Know]]
-* [[Forbidden Knowledge]]
-* [[Mythos Lore]]
-* [[Blasphemous Magics]]
+* [[Temporal Investigation]]
 
 #### [[Equipment]]
 * [[Investigator Gear]]
