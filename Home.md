@@ -23,6 +23,7 @@ _Table of Contents:_
 #### [[How To Play]]
 * [[The Core Mechanic]]
 * [[Sanity Points]]
+* [[Temporal Investigation]]
 
 #### [[Character Generation]]
 * [[The Trial Period]]
