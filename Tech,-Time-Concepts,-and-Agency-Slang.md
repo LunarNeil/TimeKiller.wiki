@@ -1,7 +1,13 @@
 ##_Agency Slang_
-**Timekill** - An intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
+**Timekill** - Any intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
 
 **Clockblock** - An intervention which leaves the antagonist predestined to fail or unable have made the displacement attempt in the first place.
+
+**Sync** - A shorthand for Causal Synchronization.
+
+**Desync** - Losing your synchronization with the local frame. The result of excessive Timeshift or improper displacement. Agents that become desynced are facing increased chance of paradox.
+
+**Shift** - To perform a Timeshift.
 
 **Split** - An accidental "duplication" of an Agent in a meta-timeframe. No case of Splitting has been officially recorded, but some veteran Agents claim to have observed it in the field. Anecdotal accounts suggest Splitting to to be a result of unstable time loops, and require the Timekill of the duplicate or the original in order to avoid paradox.
 
@@ -14,7 +20,7 @@
 * **Doctor** - An adventure-seeking Traveller. A particularly reckless Sam or Peabody. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_
-**Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
+**Causal Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events that have no causal importance are events that do not effect anything besides themselves. The causal unimportance of a black box system, like the Schrodinger's Cat hypothetical, is a good example of desync: because the state of the system cannot be known until it is observed, causal probability allows for either state to be equally as likely in the case of paradox. This is undesirable if you imagine a Schrodinger Time Traveller who does not wish to be "dead" in the event of any minor paradox that is best solved by having had the Time Traveller not exist. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
 
 **Displacement** - The transmission of "information" from one Timeframe to another is called Displacement. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
 
