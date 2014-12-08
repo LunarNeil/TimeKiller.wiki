@@ -5,7 +5,7 @@
 
 **Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occured at all.
 
-**Clockblock** - A successful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Any displacement which negates enemy action by merit of causality engineering rather than Timekill or confrontation.
+**Clockblock** - A skillful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Any displacement which negates enemy action by merit of causality engineering rather than Timekill or confrontation.
 
 **Sync** - A shorthand for Causal Synchronization.
 
