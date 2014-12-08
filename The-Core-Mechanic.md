@@ -20,7 +20,7 @@ This rule ensures the _TimeKiller_ remains a game that can be won or lost accord
 ### _Hand-Waving_
 _Handwaving_ is the term applied to acts of narrative convenience, and refers to the way the Handler can ignore trivial concerns for the sake of expediency. Whenever a question is less important than the time it will take to determine the right answer, just use the more interesting or convenient answer.
 
-### _Because Quantum_
+### _"Because Quantum"_
 The phrase "Because... Quantum" refers to the habit of science fiction to treat Quantum Mechanics not as a field of study but as a convenient space magic capable of sealing plot holes because... _quantum_. This is the science fiction version of "A Wizard Did It" and _TimeKiller_ knowingly adopts this cliche in several places. When simple hand-waving is not enough a Handler is fully entitled to respond to any questions with "Because Quantum" in order to restore the flow of play.
 
 ### _The Focus Bonus_
