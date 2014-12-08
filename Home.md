@@ -1,7 +1,7 @@
 >_"We only kill unimportant people."_
 ---
-
-TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
+## [[Introduction to the Universe]]
+Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
 ### [[Chief Walken's Time Travel Primer]]
 * _"Listen up you rookie! What I have here is the only information you will ever need to know about time travel, altering the past and what we do here at the agency."_
@@ -11,9 +11,6 @@ TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a r
 
 ### [[Tech, Time Concepts, and Agency Slang]]
 * _"Learn the lingo."_
-
-###**[[Introduction to the Call of Cthulhu Setting]]**
-Read this if you're not sure what Call of Cthulhu's setting is all about. Who is this H. P. Lovecraft guy anyway?
 
 ###**[[Game System Overview]]**
 Good enough to review! How to play the game, with full details. Eventually each of the sections in here will be broken out into its own section, and the Overview will shrink down to, hopefully, about two pages worth of rules good enough to get a passer-by at a Convention able to play just a minute or two after they sit down.
