@@ -14,7 +14,6 @@ If your Handler has not yet decided on the details of the campaign, you may want
 ### _**Select an Investigator Archetype**_
 Archetypes are generic character concepts that describe an Investigator in terms of their place in the story, not strictly their profession. They give Investigators a basic foundation of appropriate skills for playing while remaining broad enough that you don't need to make major character decisions right now.
 
-#### _Note about the Information Section and Investigator Character Development_
 Agents start out in _Timekiller_ like any new character in a book or television show: you don't know much about them the first time you see them, and their interesting stories come out only once the character has had time to develop.
 
 Players are discouraged from making an elaborate background for a character who has just been created. The Information Section is a useful guide to planting important elements of a new Agent without defining too much about them. Players are free to imagine a potential background, but should take a "show, not tell" approach to revealing character information.
