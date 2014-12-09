@@ -1,7 +1,7 @@
 ##_Agency Slang_
 **Timekill** - Any intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
 
-**Cosmos** - The universe and rules of time in a personified context. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
+**Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
 
 **Critical Existence Failure** - Total erasure from observable history. The result of Timekill. Also, the collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset.
 
