@@ -1,5 +1,9 @@
 ##_Agency Slang_
-**Timekill** - Any intentional erasure of an antagonist from their own timeline, usually by paradox or desynchronization.
+**Timekill** - Any intentional erasure of an antagonist from their own timeline, including the past, for the entirety of observable history. Usually achieved by paradox or desynchronization, and prevents retrieval or intervention on behalf of the target.
+
+**Timelock** - Being unable to perform time travel because of retroactive causality. Like the "gun jam" solution to the Grandfather Paradox, encountering Timelock is a form of "time travel jam" which prevents one from encountering paradox. Can occur in the field as equipment failure or occur in a more severe fashion as being retconned out of a mission entirely.
+
+**Retcon** - Retroactive continuity. See "retroactive continuity" in technical terms for more.
 
 **Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
 
@@ -35,6 +39,8 @@
 **Shifter** - The technology that enables movement, or Timeshift, along a locked Timeline into the future or past of the Local Timeframe. Before a Timeshift may be performed the Shifter must first put down "markers" in the Timeline. This does not alter the Timeframe.
 
 **Timeshift** - The instant traversal of a timeline within a Local Timeframe.  In practical terms Timeshift offers an Agent a small window of time within which they may rewind and repeat actions, make decisions with knowledge of events yet to occur, or prevent their own death as an emergency measure.
+
+**Retroactive Continuity** - An effect of natural paradox resolution on the past and present of a timeline. Also known as retroactive causality or backwards causality. If an Agent encounters an unresolvable paradox they may experience timekill (which is the retroactive erasure of an entity from the timeline of observable history) or they may instead experience timelock (which is the retroactive failure of time travel). Where in timekill an entity is removed entirely, in timelock a new continuity is created to fit the "most probable" outcome to the present. This is similar to the time traveller "gun jam" scenario which resolves a Grandfather Paradox, except can result in a retroactive continuity where the time machine itself "jammed" and the traveller was never able to return to the past at all. The results can be extremely disorienting when the individuals involved have shifters and displacers that enable them to "remember" the old timeline.
 
 **Order Theory** - The field of study concerning the physical determinism of the Universe when viewed from a Meta-Time perspective. Order Theory studies systems of causality with sensitive variables in order to understand the mathematical systems that lead to the robustness of a timeline. Popularly, the predictions of Order Theory are understood to explain why one cannot simply shoot a dictator in order to avert a war, and why certain moments of Spacetime show such resilience and resistance to displacement. The understanding of Order Theory is essential for a proper understanding of time travel.
 
