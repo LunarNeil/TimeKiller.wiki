@@ -1,15 +1,15 @@
 ##_Agency Slang_
 **Timekill** - Any intentional erasure of an antagonist from their own timeline, including the past, for the entirety of observable history. Usually achieved by paradox or desynchronization, and prevents retrieval or intervention on behalf of the target.
 
+**Critical Existence Failure** - Total erasure from observable history. The result of Timekill. Also, the collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset.
+
 **Timelock** - Being unable to perform time travel because of retroactive causality. Like the "gun jam" solution to the Grandfather Paradox, encountering Timelock is a form of "time travel jam" which prevents one from encountering paradox. Can occur in the field as equipment failure or occur in a more severe fashion as being retconned out of a mission entirely.
 
 **Retcon** - Retroactive continuity. See "retroactive continuity" in technical terms for more.
 
 **Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
 
-**Critical Existence Failure** - Total erasure from observable history. The result of Timekill. Also, the collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset.
-
-**Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occured at all.
+**Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occurred at all.
 
 **Clockblock** - A skillful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Any displacement which negates enemy action by merit of causality engineering rather than Timekill or confrontation.
 
