@@ -21,6 +21,8 @@
 
 **Split** - An accidental "duplication" of an Agent in a meta-timeframe. No case of Splitting has been officially recorded, but some veteran Agents claim to have observed it in the field. Anecdotal accounts suggest Splitting to to be a result of unstable time loops, and require the Timekill of the duplicate or the original in order to avoid paradox.
 
+**Wells Law** - The principle that...?
+
 **Traveller** - A generic term for any amateur non-Agency individuals involved in time displacement, either intentionally or accidentally. Travellers are usually ill-equipped to handle causality violation and need to be escorted out of Remote Timeframes, but not always. Travellers are referred to in a variety of ways depending on their disposition:
 * **Biff** - A belligerent or antagonistic Traveller, usually going back in time to attain personal advancement. Petty time criminal. Hired thug.
 * **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox. 
