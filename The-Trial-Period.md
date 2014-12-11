@@ -19,16 +19,3 @@ The Final Touches include the following perks:
 
 **Attribute Exchange**
 > _**Swap:** With Handler approval, the player can exchange one of their Archetype Skills, Traits or Obsessions for a similar attribute of less value. This means that if you trade an Archetype Skill for one of your choosing the Handler may drop the swapped Skill level._
-
-#### _Terrible Secrets_
-This final approval stage is also an opportunity for player to ask for a Terrible Secret, or for the Handler to offer one.
-
-Terrible Secrets are usually both _Terrible_ and _Secret_ because they refer to some outside influence that tempts the holder of the Secret to perform a foul deed upon their fellow Agents. The group will naturally object to this, so the discovery of a Terrible Secret can lead to summary execution by your fellow players.
-
-Even if your Terrible Secret has no such stipulation, this book _right here_ states that they _usually do_ and there is _no way of knowing_ if the holder of the Secret is lying, which they have every reason to do and probably had been until they were caught. The group will have no reason to believe you after reading this, so you better keep your Secret safely hidden. 
-
-> _**It's not paranoia if the Rulebook tells you to kill them now.**_
-
-Terrible Secrets almost never come with a card to explain what you are concealing from the group, if you even know for sure yourself. You will not be able to show them to prove your innocence.
-
-As you progress you may investigate your Secret, either to avoid it or realize its full potential. This will require you to make Journal entries. These are allowed to be cryptic and well hidden, you are required to document your Secret _somewhere_ but the more obscure and unusual you are the better.–
