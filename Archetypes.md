@@ -2,7 +2,7 @@ The term _Archetype_ refers to a typical example of something or common theme to
 
 Investigator Archetypes fulfill a similar function. Archetypes are not based on what a character can do, they are not a _Class_ or a _Profession_ in that way. Archetypes are more about personality and ethos, _why and how_ they do what they do, and what role in a group they will tend to occupy.
 
-In this game each Archetype has three Skills, one Short Story, one Long Story, and a small number of Possessions. Occasionally these amounts will differ, but those are the basics.
+In this game each Archetype has three Skills, one Short Story, and a small number of Possessions. Occasionally these amounts will differ, but those are the basics.
 
 If you're still confused, don't worry about it! Just pick an Archetype you find interesting.
 
