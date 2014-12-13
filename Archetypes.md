@@ -13,7 +13,7 @@ Fortunately the answer is _**No**._ There is no compelling reason everyone shoul
 
 Effective groups aren't the ones with the broadest mixture of Archetypes, but the Archetypes most appropriate to the players at the table. Investigator performance is heavily dependent on roleplaying, so players should be more confident when everyone picks Archetypes they are excited to play. Playing against interest will lead to less creative and more defeatist choices, which raises the chances of everyone dying.
 
-The only thing an intentional varying of Archetype brings is Skill and Story variety. Even this is unnecessary though, as each Investigator has a choice of three additional Skills and starts one more Short Story at the end of their Trial Period anyway. Investigators that survive three sessions may look remarkably like individuals even if they were all the same blank Archetype at the beginning of the campaign.
+The only thing an intentional varying of Archetype brings is Skill and Story variety. Even this is unnecessary though, as each Investigator has a choice of three additional Skills and starts a Long Story at the end of their Trial Period anyway. Investigators that survive three sessions may look remarkably like individuals even if they were all the same blank Archetype at the beginning of the campaign.
 
 ### _The Investigator Archetypes_
 Here are the basic Archetypes that come with the _Realms of Mythos and Madness_ core materials. You will also find a printable version of each Archetype, with a character sheet already configured, in the Game Materials Chapter at the end of this book.
