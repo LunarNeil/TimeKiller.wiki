@@ -14,6 +14,9 @@ The Final Touches include the following perks:
 **+20 Quantum Points**
 > _**Bonus:** These additional Quantum Points can be spent on any skill the player chooses._
 
+**+1 Long Story**
+> _**Bonus:** This extra Good Trait should exemplify some unique aspect of their character concept._
+
 **+1 Good Trait**
 > _**Bonus:** This extra Good Trait should exemplify some unique aspect of their character concept._
 
