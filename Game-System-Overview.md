@@ -1,11 +1,8 @@
-The genre of Call of Cthulhu is _Horror_ with overtones of helplessness and futility, where human life has no value in the great scheme of the universe, and our existence is so transient and pitiful that our world is not even our own to command. Maintaining the level of oppressive horror requires the Keeper to challenge players with a world that is dangerous, mysterious, and often unfair.
+The genre of **_Timekiller_** is _Adventure_ with a science fiction setting and a high degree of personal narrative control. Maintaining the high tension of heroic struggles against impossible odds requires the Handler to challenge players with a world that is dangerous, mysterious, and often unfair.
 
-Many things can happen in The Call of Cthulhu, and you'll need every tool at your disposal to beat back the horrors that threaten to invade and destroy out world. Luckily for you, the game provides you with a system for handling these threats in a fair way, even when nobody can agree on what happens next. This bundle of rules is referred to as the "Game System," and refers to all the extra stuff that happens in a game aside from the talking and storytelling. Game Systems work as a kind of agreement between players and the Keeper that both sides will stick to a set of codified rules when something important to the Investigator is at stake.
+Luckily for you, the game provides you with a system for handling these threats in a fair way, even when nobody can agree on what happens next. This bundle of rules is referred to as the "Game System," and refers to all the extra stuff that happens in a game aside from the talking and storytelling. The Game System works as a kind of agreement between players and the Handler that both sides will stick to a set of codified rules whenever something important to the Operative is at stake.
 
 The following helps define what those game-altering rules are and how to use them. 
-
-## **_Game System_**
-So naturally we're throwing out nearly all the rules. We'd lose sanity points just from rolling all those dice!
 
 #### _-What You Need To Play_
 * This Rule Booklet
