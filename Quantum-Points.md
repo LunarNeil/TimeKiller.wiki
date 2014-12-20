@@ -1,6 +1,8 @@
-Quantum Points, otherwise known as Q or Qubits, are the basic currency for improving your Operative. Qubits are not an actual in-character resource, but they do correlate to the mental energy or focus your Operative has during their mission. Spending your Qubits means you start focusing elsewhere, which is normal in the frantic world of tactical time travel. Operatives need to earn and burn Qubits as they play to keep themselves in peak form, but hanging onto a few also allows Players to invest into skill improvement during the downtime between sessions.
+Quantum Points, otherwise known as Q or Qubits, are the basic currency for improving your Operative. Qubits are not an actual in-character resource, but they do correlate to the mental energy or focus your Operative has during their mission. Spending your Qubits means you are allocating some of your focus elsewhere, and gaining Qubits by defeating a major foe means you are restoring some mental calm.
 
-Qubits do not persist across sessions, and any unspent points of Quantum must be allocated before the start of the next play session. In normal play, each player is allocated **4 Quantum Points** at the beginning of a session, to be used when they see fit. Quantum Points may also be awarded during play. Players can usually expect to spend **6 Qubits** on a normal game day.
+Operatives begin a game session with a number of Quantum Points, but Qubits do not persist across sessions. Any unspent points of Quantum must be allocated before the start of the next play session.
+
+In normal play, each player is allocated **4 Quantum Points** at the beginning of a session, to be used when they see fit. Quantum Points may also be awarded during play. Players can expect to spend **6 Qubits** on a normal game day.
 
 Quantum Point costs of usage are summarized below:
 
