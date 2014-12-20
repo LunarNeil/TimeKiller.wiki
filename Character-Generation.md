@@ -1,8 +1,8 @@
-To play _TimeKiller_ you need to create a character. Player-controlled characters in the game are called "Agents", as they are operatives of the Agency. Creating your Agent is so easy that you can grab a sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
+To play _TimeKiller_ you need to create a character. Player-controlled characters in the game are called "Operatives", as they are operatives of the Agency. Creating your Operative is so easy that you can grab a sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
 
-Every Agent begins life as an Archetype, which is a kind of generic character concept with three Skills and Storylines that give them a starting boost. Once an Archetype has been chosen, the player adds three extra skills and allocates 100 Qubits of Starting Quantum to upgrade them so that their Agent has a bit of individual flair.
+Every Operative begins life as an Archetype, which is a kind of generic character concept with three Skills and Storylines that give them a starting boost. Once an Archetype has been chosen, the player adds three extra skills and allocates 100 Qubits of Starting Quantum to upgrade them so that their Operative has a bit of individual flair.
 
-Once this simple task has been finished the Agent is ready to play. Players will get one more opportunity to make major alterations to their character at the end of their character Trial Period, a few sessions of play later.
+Once this simple task has been finished the Operative is ready to play. Players will get one more opportunity to make major alterations to their character at the end of their character Trial Period, a few sessions of play later.
 
 The following is the procedure for character generation:
 
@@ -14,12 +14,12 @@ If your Handler has not yet decided on the details of the campaign, you may want
 ### _**Select an Investigator Archetype**_
 Archetypes are generic character concepts that describe an Investigator in terms of their place in the story, not strictly their profession. They give Investigators a basic foundation of appropriate skills for playing while remaining broad enough that you don't need to make major character decisions right now.
 
-Agents start out in _Timekiller_ like any new character in a book or television show: you don't know much about them the first time you see them, and their interesting stories come out only once the character has had time to develop.
+Operatives start out in _Timekiller_ like any new character in a book or television show: you don't know much about them the first time you see them, and their interesting stories come out only once the character has had time to develop.
 
-Players are discouraged from making an elaborate background for a character who has just been created. The Information Section is a useful guide to planting important elements of a new Agent without defining too much about them. Players are free to imagine a potential background, but should take a "show, not tell" approach to revealing character information.
+Players are discouraged from making an elaborate background for a character who has just been created. The Information Section is a useful guide to planting important elements of a new Operative without defining too much about them. Players are free to imagine a potential background, but should take a "show, not tell" approach to revealing character information.
 
 ### _**Pick Three Additional Skills and spend Starting Quantum**_
-Once the Player has decided on an Archetype, they will be able to give their Agent a personal spin by adding three new Skills to their sheet. These new Skills represent the other interests and areas of expertise your Agent has and that other characters from the same Archetype may not.
+Once the Player has decided on an Archetype, they will be able to give their Operative a personal spin by adding three new Skills to their sheet. These new Skills represent the other interests and areas of expertise your Operative has and that other characters from the same Archetype may not.
 
 You can improve those three Skills (and only those three) using the _Starting Quantum_ your Handler assigns as a new character bonus. Make sure to read the section on Quantum Points in the previous How to Play chapter, and for more information on Skills see the Skill Progression section of Character Advancement.
 
@@ -31,10 +31,10 @@ The standard amount for an "Adventurous Campaign"  be **100** Quantum Points, en
 * _When you have spent all Starting Quantum, give your sheet to your Handler for checking._
 
 ### _**Get Checked by the Handler**_
-Handlers need to take a quick look at every new Agent to make sure the character generation instructions were followed properly. If you picked a playable Archetype and spent all your points, then you're ready to play!
+Handlers need to take a quick look at every new Operative to make sure the character generation instructions were followed properly. If you picked a playable Archetype and spent all your points, then you're ready to play!
 
-Handlers will also try to make sure your Agent concept fits with the tone of the game, but will withhold concerns over character concepts for the time. The appropriate period for that would be at the end of the Trial Period.
+Handlers will also try to make sure your Operative concept fits with the tone of the game, but will withhold concerns over character concepts for the time. The appropriate period for that would be at the end of the Trial Period.
 
 --
 
-_**That's it!** You now have an Agent who is ready to play. If you have any problems with this process or just want to clarify some of the rules, ask your Handler and fellow players._
+_**That's it!** You now have an Operative who is ready to play. If you have any problems with this process or just want to clarify some of the rules, ask your Handler and fellow players._
