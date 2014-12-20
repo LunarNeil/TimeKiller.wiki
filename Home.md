@@ -34,7 +34,6 @@ _Table of Contents:_
 * [[Arbitrated Attribute Development]]
 * [[Traumatic Attribute Development]]
 
-#### [[Investigator Journals]]
 #### [[Operative Personal Logs]]
 * [[Maintaining Journals]]
 * [[Adding Journal Entries]]
