@@ -1,6 +1,6 @@
-In **_TimeKiller_** the term _Archetype_ refers to the broad categories that starting characters fall into. Archetypes are not strictly defined by what a character can do, they are not a _Class_ or a _Profession_ in that way. Archetypes are more about personality and ethos than a specific skillset, the _why and how_ they do what they do is much more important.
+In **_TimeKiller_** the term _Archetype_ refers to the broad categories that new Operatives naturally fall into. Archetypes are not a _Class_ or a _Profession_ the way they are in many games: every Operative is trained for time travel and comes with many similar skills. Archetypes are more about the unique personality and ethos of the character than just a skillset and weapon preference. The _why and how_ they do what they do is much more important.
 
-In this game each Archetype has three Skills, one Short Story, and a small number of Possessions. Occasionally these amounts will differ, but those are the basics.
+In this game each Archetype begins with three major Skills, one Short Story, and a small number of Possessions.
 
 If you're still confused, don't worry about it! Just pick an Archetype you find interesting.
 
