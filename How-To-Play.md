@@ -7,7 +7,7 @@ The following helps define what those game-altering rules are and how to use the
 #### _What You Need_
 * This Rule Booklet
 * Two 10-Sided Dice
-* Pencils, Paperclips and a Notebook or a Binder
+* Pencils, Paperclips and a Notebook, Tablet, or Smartphone.
 * Two or More People to Play
 
 ### _Setting The Stage_
