@@ -35,6 +35,7 @@ _Table of Contents:_
 * [[Traumatic Attribute Development]]
 
 #### [[Investigator Journals]]
+#### [[Operative Personal Logs]]
 * [[Maintaining Journals]]
 * [[Adding Journal Entries]]
 * [[Items and Inventory]]
