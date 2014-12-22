@@ -28,10 +28,9 @@ This bundle of rules is referred to as the "Game System," and refers to all the 
 The following helps define what those game-altering rules are and how to use them:
 
 #### [[How To Play]]
-* [[The Core Mechanic]]
-* [[Quantum Points]]
 
 #### [[Character Generation]]
+* [[Quantum Points]]
 * [[The Trial Period]]
 * [[Archetypes]]
 * [[Attributes]]
