@@ -15,9 +15,9 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * _"Learn the lingo."_
 
 # **[[Game System Overview]]**
-Good enough to review! How to play the game, with full details. Eventually each of the sections in here will be broken out into its own section, and the Overview will shrink down to, hopefully, about two pages worth of rules good enough to get a passer-by at a Convention able to play just a minute or two after they sit down.
+Luckily for you, the game provides you with a system for handling these threats in a fair way, even when nobody can agree on what happens next. This bundle of rules is referred to as the "Game System," and refers to all the extra stuff that happens in a game aside from the talking and storytelling. The Game System works as a kind of agreement between players and the Handler that both sides will stick to a set of codified rules whenever something important to the Operative is at stake.
 
-_Table of Contents:_
+The following helps define what those game-altering rules are and how to use them:
 
 #### [[How To Play]]
 * [[The Core Mechanic]]
