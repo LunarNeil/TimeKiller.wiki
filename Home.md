@@ -15,7 +15,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * _"Learn the lingo."_
 
 # **[[Game System Overview]]**
-The genre of **_Timekiller_** is _Adventure_ with a science fiction setting and a high degree of personal narrative control. Maintaining the high tension of heroic struggles against impossible odds requires the Handler to challenge players with a world that is dangerous, mysterious, and often unfair.
+The genre of **_TimeKiller_** is _Adventure_ with a science fiction setting and a high degree of personal narrative control. Maintaining the high tension of heroic struggles against impossible odds requires the Handler to challenge players with a world that is dangerous, mysterious, and often unfair.
 
 #### _What You Need_
 * This Rule Booklet
