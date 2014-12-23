@@ -30,10 +30,10 @@ The following helps define what those game-altering rules are and how to use the
 #### [[How To Play]]
 
 #### [[Character Generation]]
-* [[Quantum Points]]
-* [[The Trial Period]]
 * [[Archetypes]]
 * [[Attributes]]
+* [[Quantum Points]]
+* [[The Trial Period]]
 * [[The Character Sheet]]
 
 #### [[Character Advancement]]
