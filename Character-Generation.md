@@ -5,7 +5,3 @@ Every Operative begins life as an Archetype, which is a generic character concep
 Building an Archetype gives you a foundation to work from, and it also gives other characters a "starting point" towards understanding who you are. As the game continues your character will grow from a larger than life Archetypal character into a nuanced individual shaped by the adventures they have been on and the friends and foes they have met.
 
 Once you create your Archetype the Operative is ready to start play. Players will get one more opportunity to make major alterations to their character at the end of their character Trial Period, a few sessions of play later.
-
---
-
-_**That's it!** You now have an Operative who is ready to play. If you have any problems with this process or just want to clarify some of the rules, ask your Handler and fellow players._
