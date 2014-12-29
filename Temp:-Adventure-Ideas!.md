@@ -7,6 +7,10 @@ Space for general adventure ideas
 
 'An 'Ark of the Covenant' was uncovered in 1928 by British archeologists in Palestine. The Ark actually contains an anomolous object that eminates with an unknown radiation anathema to life. Recover the ark, and ensure that it is put into our Secure Containment Protocol unit of Top Men.
 
-'
+'A Traveller has returned to 640 in Europe, and has styled himself 'Merlin'. He is generating miracles of magic using a flashlight, zippo lighter, .22 pistol and a small nanolathe. Retrieve him.'
 
-'Alien Greys'
+'A Peabody has accidentally foiled the assassination of Julius Cesar by bumping into Brutus in the hall, and delaying the stabbing plot. Cesar will rule for another 20 years, enacting sweeping reforms that maintain the Roman Republic, later Empire, well through the 2100s. A new assassination is not an option, as all calculated outcomes will be similar. You must politically foil his reformations, notably voting reform in 34BC (10 years post assassination)'
+
+'Antagonist Corporation has uncovered an artifact in 1320 they believe is the 'Spear of Destiny'. Stop them.'
+
+'The base's protective field went down for 9 seconds. The adversary may have used this window of opportunity to send a team back to try and damage or destroy our organization. Intercept them'.
