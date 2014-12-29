@@ -1,11 +1,11 @@
-In a game of _TimeKiller_ several players each take control of an Operative, a special time agent that runs, fights and talks their way to victory in a mind-bending adventure through time and space. One player each session will take the role of the Handler, a kind of game referee who also gets to direct the story and play the parts of the other Travellers that oppose the players.
-
-The core mechanic of _TimeKiller_ campaign, or the most important rule for running the game, is something called _Dramatic Arbitration._ This rule states that when there's something you want to do or something at stake in the game, you should first attempt to handle the question of "what happens next?" it in a _dramatic_ and exciting fashion.
-
-* _**TIME TIP:** Operatives are going to be great at things that we, as players, have no idea how to do. If you aren't sure how to seduce a Martian, or play a game of baccarat, or repair a hyperdrive, it is okay to ask to roll the dice and let your character's skills do the work for you. The rule of Dramatic Arbitration is there to make people think about fun ways to make the game interactive and fast, not to punish players for being shy or not understanding how to repair a time machine._
+The basis of a _TimeKiller_ campaign is the system called _Dramatic Arbitration._ This system is designed to make group role playing the central mechanic and social experience without making it scary, embarrassing, or a labor to be avoided and endured. 
 
 ### _Dramatic Arbitration_
+The basic idea behind Dramatic Arbitration is when there's something cool you want to do or something at stake in a moment of conflict, you should first attempt to handle the question of "what happens next?" it in a _dramatic_ and exciting fashion.
+
 Dramatic Arbitration is normally done by telling what your Operative does in a way that fits the tone of the scene and meets with the Handler's approval. You can pretend to be your Operative and say things like "I open the door carefully..." or narrate your actions like if they were in a book, or even get up and show people what you want to do. Anything works! If you cannot solve the problem in a dramatic fashion then grab some dice and see how the fates decide. No matter what, have fun with it and pretend you're telling a story, because you are!
+
+* _**TIME TIP:** Operatives are going to be great at things that we, as players, have no idea how to do. If you aren't sure how to seduce a Martian, or play a game of baccarat, or repair a hyperdrive, it is okay to ask to roll the dice and let your character's skills do the work for you. The rule of Dramatic Arbitration is there to make people think about fun ways to make the game interactive and fast, not to punish players for being shy or not understanding how to repair a time machine._
 
 * _**TIME TIP:** There are other ways to add drama to the game table too. Whenever something major can be solved by doing an interesting challenge at the table, like playing cards rather than rolling a card playing skill check, the Handler may give the players the alternatives... assuming it is safe to do!_
 
