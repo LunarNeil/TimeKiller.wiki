@@ -16,7 +16,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * _"Learn the lingo."_
 
 # **[[Game System Overview]]**
-In a game of _TimeKiller_ several players each take control of an Operative, a special time agent that runs, fights and talks their way to victory in a mind-bending adventure through time and space. One player each session will take the role of the Handler, a kind of game referee who also gets to direct the story and play the parts of the other Travellers that oppose the players.
+In a game of **_TimeKiller_** several players each take control of an Operative, a special time agent that runs, fights and talks their way to victory in a mind-bending adventure through time and space. One player each session will take the role of the Handler, a kind of game referee who also gets to direct the story and play the parts of the other Travellers that oppose the players.
 
 The genre of **_TimeKiller_** is _Adventure_ with a science fiction setting and a high degree of personal narrative control. Maintaining the high tension of heroic struggles against impossible odds requires the Handler to challenge players with a world that is dangerous, mysterious, and often unfair.
 
