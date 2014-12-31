@@ -1,3 +1,12 @@
+In _TimeKiller_ the game is divided into sections of story and conflict. Stories progress as players and the Handler make up what happens to their characters. When story events disagree a conflict emerges. Conflicts progress according to rules and rolls of the dice. The Players are the ones who decide what is worth a conflict, what the stakes of the conflict are, and what stories they want to tell.
+
+In the middle ground between pure story and pure conflict is where the most exciting things happen. Players can use the chance nature dice to help tell parts of the story, or use stories and descriptions to tip the balance of a minor conflict roll in their favor. Handlers can even change the nature of play for a short while to give players a chance to feel the stakes in a new way. Players should always be pushing the limits of what the Handler will let them do, and the Handler should always be trying to challenge the players to confront choices in new and inventive ways.
+
+### _Narrative Stakes and Conflict Stakes_
+Players looking to identify "what is at stake" is central to both the storytelling and the dicerolling portions of the game. In a conflict the stakes define what you want to have happen versus what your opponent wants to have happen. The focus will be the _results_ of a single _event or action_ which is occurring. Think of it as two parties trying to decide what happens next: the better your roll, the less you need to compromise with your opponent.
+
+
+
 The basis of a _TimeKiller_ campaign is the system called _Dramatic Arbitration._ This system is designed to make group role playing the central mechanic and social experience without making it scary, embarrassing, or a labor to be avoided and endured. 
 
 The basic idea behind Dramatic Arbitration is when there's something cool you want to do or something at stake in a moment of conflict, you should first attempt to handle the question of "what happens next?" it in a _dramatic_ and exciting fashion. If you think up the ways this can be done (from most to least complex) then it might look something like this.
