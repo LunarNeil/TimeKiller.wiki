@@ -1,8 +1,5 @@
 An Adventure in _TimeKiller_ can be divided into sections of story and conflict. Stories progress as players and the Handler make up and narrate the events that happen to their characters. When story events disagree a conflict emerges. Conflicts progress towards resolution according to rolls of the dice. 
 
-The middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend both storytelling and conflict resolution to overcome the challenges that the Handler will put before them.
-
-## _Storytelling_
 Players will be asked to tell stories about their character during the game, both in and out of conflict. The simplest form of storytelling is just saying what you want your character to do. You may also narrate the scene around your character, or even act it out yourself.
 
 Players are not limited to telling the story of their own character though. In some special circumstances a player will be able to describe the activity of other player characters, or invent characters or situations in the environment around them, or even narrate the actions of their opponents!
@@ -10,6 +7,8 @@ Players are not limited to telling the story of their own character though. In s
 More information on what you can normally do in a storytelling moment, and when you can break the normal rules and describe things besides your character, can be found in the Storytelling chapter on page Fnargle
 
 ## _Conflicts_
+The middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend both storytelling and conflict resolution to overcome the challenges that the Handler will put before them.
+
 When everyone likes a piece of story, and nobody wants to challenge it, the Handler can nod and let the game continue. There are normally several stories being told at once, as different players weave their actions and desired results into the scene. When these stories come into conflict, or when the Handler wants to challenge the players, a conflict may result. Conflicts are exciting moments where "what happens next" all depends on a crucial roll of the dice.
 
 Players can negotiate with the Handler to avoid a conflict, or to secure favorable circumstances before making a roll, but conflicts are a normal and inevitable part of resolving scene progression and creating moments of real character growth.
