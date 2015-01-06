@@ -20,7 +20,7 @@ In a game of **_TimeKiller_** several players each take control of an Operative,
 
 The genre of **_TimeKiller_** is _Adventure_ with a science fiction setting and a high degree of personal narrative control. Maintaining the high tension of heroic struggles against impossible odds requires the Handler to challenge players with a world that is dangerous, mysterious, and often unfair.
 
-#### _What You Need_
+#### _What You Need: The Basics_
 * This Rule Booklet
 * Two 10-Sided Dice
 * Pencils, Paperclips and a Notebook, Tablet, or Smartphone.
