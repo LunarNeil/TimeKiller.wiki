@@ -1,11 +1,9 @@
-An Adventure in _TimeKiller_ can be divided into sections of story and conflict. Stories progress as players and the Handler make up what happens to their characters. When story events disagree a conflict emerges. Conflicts progress towards resolution according to rolls of the dice. The Players are the ones who decide what is worth a conflict, what the stakes of the conflict are, and what stories they want to tell. The Handler manages the team, arbitrates conflicts, and keeps the story exciting with unexpected challenges and twists.
+An Adventure in _TimeKiller_ can be divided into sections of story and conflict. Stories progress as players and the Handler make up and narrate the events that happen to their characters. When story events disagree a conflict emerges. Conflicts progress towards resolution according to rolls of the dice. 
 
-The middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The Players are encouraged to blend both storytelling and conflict resolution to overcome the challenges that the Handler will put before them.
+The middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend both storytelling and conflict resolution to overcome the challenges that the Handler will put before them.
 
 ### _Narrative Stakes and Conflict Stakes_
 Players looking to identify "what is at stake" is central to both the storytelling and the dicerolling portions of the game. In a conflict the stakes define what you want to have happen versus what your opponent wants to have happen. The focus will be the _results_ of a single _event or action_ which is occurring. Think of it as two parties trying to decide what happens next: the better your roll, the less you need to compromise with your opponent.
-
-
 
 The basis of a _TimeKiller_ campaign is the system called _Dramatic Arbitration._ This system is designed to make group role playing the central mechanic and social experience without making it scary, embarrassing, or a labor to be avoided and endured. 
 
