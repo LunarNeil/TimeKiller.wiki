@@ -2,19 +2,39 @@ An Adventure in _TimeKiller_ can be divided into sections of story and conflict.
 
 The middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend both storytelling and conflict resolution to overcome the challenges that the Handler will put before them.
 
-### _Narrative Stakes and Conflict Stakes_
-Players looking to identify "what is at stake" is central to both the storytelling and the dicerolling portions of the game. In a conflict the stakes define what you want to have happen versus what your opponent wants to have happen. The focus will be the _results_ of a single _event or action_ which is occurring. Think of it as two parties trying to decide what happens next: the better your roll, the less you need to compromise with your opponent.
+### _Storytelling Collaboration_
+Players will be asked to tell stories about their character during the game, both in and out of conflict. The simplest form of storytelling is just saying what you want your character to do. You may also narrate the scene around your character, or even act it out yourself.
 
-The basis of a _TimeKiller_ campaign is the system called _Dramatic Arbitration._ This system is designed to make group role playing the central mechanic and social experience without making it scary, embarrassing, or a labor to be avoided and endured. 
+Players are not limited to telling the story of their own character though. In some special circumstances a player will be able to describe the activity of other player characters, or invent characters or situations in the environment around them, or even narrate the actions of their opponents!
 
-The basic idea behind Dramatic Arbitration is when there's something cool you want to do or something at stake in a moment of conflict, you should first attempt to handle the question of "what happens next?" it in a _dramatic_ and exciting fashion. If you think up the ways this can be done (from most to least complex) then it might look something like this.
+When everyone likes a piece of story, and nobody wants to challenge it, the Handler can nod and let the game continue. There are normally several stories being told at once, as different players weave their actions and desired results into the scene. When these stories come into conflict, or when the Handler wants to challenge the players, a conflict may result. Conflicts are exciting moments where "what happens next" all depends on a crucial roll of the dice.
 
-* **1) Fake The Real Thing:** Get an Engineering buddy to help you solder some batteries and buzzers to a fake Temporal Implosion Device for the players to defuse or bring along some Nerf Guns that they can use during the tense hostage situation later on. The outcome of these games can help give shape to what happens next.
-* **2) Use Minigames:** When a believable fake situation is impossible then you can represent it with another table game. You can represent the Temporal Implosion Device with a game of Operation or Jenga instead, if you want to inject a bit of tension into the situation.
-* **3) Describe It:** The old fashioned way is to pretend to be a narrator and describe, in whatever level of hammy detail you like, exactly what is happening in the situation. If the Handler and the players all agree to a certain chain of events then no dice or minigame is needed.
-* **4) Roll Dice:** If the situation is exciting or important but nobody can come up with a narrative that the players and the Handler both accept then the dice can be used. Normally this happens during combat, where there is both an interesting and important conflict between two parties. Dice are really just a way to let things feel fair at the table. Dice can also be used when the player of an ace marksman chooses not to let their own Nerf skills dictate the result of an important shootout in the game. Players and Handlers should always try to come to an agreement, but when they cannot agree any further they can always use the dice to decide what happens next.
+Players can negotiate with the Handler to avoid a conflict, or to secure favorable circumstances before making a roll, but conflicts are a normal and inevitable part of resolving scene progression and creating moments of real character growth.
 
-The only rule of Dramatic Arbitration is that the Handler has final authority on what happens, no matter what anything else says. This means that the Handler has the right to ignore the rulebook, disregard scenario materials, and even override the objections of the players. This should be done in the spirit of fairness to keep the game consistent as well as enjoyable.
+### _Dice_
+TimeKiller uses basic ten-sided dice for all conflict resolution rolls. In nearly all conflicts, players will roll two of these dice together and add the results. This roll is called an "attempt" and the higher the total the better it is. Players will often have a supply of extra dice for use in special circumstances, which you will learn about later on.
+
+### _Difficulty_
+During a conflict roll, the total of an attempt is compared against a Difficulty rating to determine how successful the character is. Difficulty ratings are set by the Handler. If your attempt meets or exceeds the Difficulty rating then you have accomplished what you set out to do. This is why bigger rolls are better. If your roll falls short then you have failed in your stated goal, but may have achieved some marginal level of success.
+
+### _Margin of Success_
+Attempts may still yield helpful or interesting results even when they failed to achieve everything you hoped for. In fact, the majority of attempts will fail by some degree. Improvising with the results of imperfect attempts is a major facet of conflict resolution in a TimeKiller game.
+
+You can determine how close you came to accomplishing your attempt by referring to the Margin of Success slider on your character sheet. It is reproduced here for reference: 
+
+                                 rolled under:    [10 9 8 7][6 5 4][3 2][1][0]  <-- this is a success
+                              rating reference:        F       D     C   B  A   <-- this is a success
+The closer an attempt came to success, the fewer concessions to your opponent you will have to make. If you were attempting to shoot an opponent, and you were off by a margin of 3, you may want to argue that your shot went wide and blew up a wall adjacent to your target. The shock of scattering debris and a plume of acrid smoke will disrupt their next shot, certainly! These kind of dramatic concessions make for exciting conflicts, and players can exercise greater control over their results by making sure they identify what is at stake before their attempt is made.
+
+### Set the Stakes_
+In a conflict situation the "stakes" of an attempt define what you want to have happen versus what your opponent wants to have happen, as well as the dramatic implications of that attempt. The stakes get higher as your attempt gets more complex, specific, or dramatically important. Stakes should be negotiated between the player and the Handler before the attempt is made, and are a major factor in determining the Difficulty rating of an attempt.
+
+Keeping the stakes low can help your character contribute in an interesting way even when they are out of their element. Setting the stakes high can also give skilled characters a chance to shine. But even a low skilled character can set the stakes high and trust to their luck in a moment of desperation. No matter how you roll, the results are bound to be interesting.
+
+### _Determining Results_
+The Handler will take the lead in determining the results of a roll, but may at any point give the player a chance to negotiate with them. Commonly a failure will result in the opponent getting something of what they want, something which the Handler determined back when the stakes were set, before the player has a chance to describe how they squeeze some minor or moral victory out of the exchange. This second negotiation is granted only when the Handler chooses, and in mass conflict they may decide to narrate all results for expediency.
+
+If the conflict was combat then damage or destruction may be the result. Other conflicts may also leave a mess behind, but usually only combat leads to fatalities. For more information on the results of combat and the special stakes of violent confrontation, please turn to page Fnargle.
 
 ### _The Fair Play Rule_
 The Fair Play rule states that the Handler should not infringe upon the rights of players to have real consequences for success and failure.
