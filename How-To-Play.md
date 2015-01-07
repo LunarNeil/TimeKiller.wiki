@@ -2,7 +2,7 @@ An Adventure in _TimeKiller_ is conducted as a series of stories told between th
 
 This middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend storytelling and conflict resolution mechanics to overcome the challenges that the Handler will put before them.
 
-## _Conflicts_
+## _Basics of Play_
 During the course of player narration the Handler may choose to challenge the characters with obstacles or opponents. Conflicts begin by determining intent and setting the stakes. This is done as a process of negotiation between the players and the Handler. The players will give their intent as a group, which is to say they state what they hope to accomplish in this conflict, and the Handler will respond by telling them each the risks involved. When the players accept the risks the Handler privately sets a difficulty rating and allows the players to determine the result by throwing the dice.
 
 ### _Rolling the Dice_
