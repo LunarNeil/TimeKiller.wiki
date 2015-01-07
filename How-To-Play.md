@@ -16,8 +16,8 @@ Attempts that fail may still yield helpful or interesting results. In fact, the 
 
 You can determine how close you came to accomplishing your attempt by referring to the Margin of Success slider on your character sheet. It is reproduced here for reference: 
 
-                                 rolled under:    [10 9 8 7][6 5 4][3 2][1][0]  
-                              rating reference:        F       D     C   B  A   
+                      rolled under:    [10 9 8 7][6 5 4][3 2][1][0]  
+                   rating reference:        F       D     C   B  A   
 Let's say you were attempting to shoot an opponent, and you were off by a margin of 3. You may want to suggest, as a concession, that your shot went wide and blew up a wall adjacent to your target. But the shock of scattering debris and a plume of acrid smoke will disrupt their next shot, certainly! These kind of dramatic concessions make for exciting conflicts, and players can exercise greater control over their results by making sure they identify what is at stake before their attempt is made.
 
 ### Set the Stakes_
