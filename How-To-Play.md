@@ -5,6 +5,7 @@ This middle ground between pure story and pure conflict is where the most exciti
 ## _Conflicts_
 There are normally several stories being told at once, as different players weave their actions and desired results into the scene. When these stories come into conflict, or when the Handler wants to challenge the players, a conflict may result. Conflicts progress towards resolution according to rolls of dice. These are exciting moments where "what happens next" all depends on a crucial throw of the dice.
 
+### _Negotiating Intent_
 Conflicts begin by determining intent and setting the stakes. This is done as a process of negotiation between the players and the Handler. The players will give their intent as a group, which is to say they state what they hope to accomplish in this conflict, and the Handler will respond by telling them each the risks involved. When the players accept the risks the Handler privately sets a difficulty rating and allows the players to determine the result by throwing the dice.
 
 Most conflicts are over after a single throw, but some continue for several throws. You will learn more about these complex conflicts, as well as the escalation rules that make them especially exciting, in a later chapter on Conflict Resolution.
