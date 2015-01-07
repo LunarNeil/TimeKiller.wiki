@@ -87,6 +87,12 @@ Navigation, Space
 Economics, Modern
 Economics, Historical
 Economics, Illicit
+Philosophy, Religion
+Philosophy, Ancient
+Philosophy, Esoteric
+Disguise, Body
+Disguise, Clothing
+Disguise, Acting
 
 
 
