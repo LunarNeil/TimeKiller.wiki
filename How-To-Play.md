@@ -18,12 +18,12 @@ You can determine how close you came to accomplishing your attempt by referring 
 
                       rolled under:    [10 9 8 7][6 5 4][3 2][1][0]  
                    rating reference:        F       D     C   B  A   
-Let's say you were attempting to shoot an opponent, and you were off by a margin of 3. You may want to suggest, as a concession, that your shot went wide and blew up a wall adjacent to your target. But the shock of scattering debris and a plume of acrid smoke will disrupt their next shot, certainly! These kind of dramatic concessions make for exciting conflicts, and players can exercise greater control over their results by making sure they identify what is at stake before their attempt is made.
+These kind of dramatic failures make for exciting conflicts, and players can exercise greater control over their results by making sure they identify what is at stake before their attempt is made.
 
-### Set the Stakes_
+### _Set the Stakes_
 In a conflict situation the "stakes" of an attempt define what you want to have happen versus what your opponent wants to have happen, as well as the dramatic implications of that attempt. The stakes get higher as your attempt gets more complex, specific, or dramatically important. Stakes should be negotiated between the player and the Handler before the attempt is made, and are a major factor in determining the Difficulty rating of an attempt.
 
-Keeping the stakes low can help your character contribute in an interesting way even when they are out of their element. Setting the stakes high can also give skilled characters a chance to shine. But even a low skilled character can set the stakes high and trust to their luck in a moment of desperation. No matter how you roll, the results are bound to be interesting.
+Keeping the stakes low can help your character contribute in an interesting way even when they are out of their element. Setting the stakes high can also give skilled characters a chance to shine. But even a low skilled character is allowed to set the stakes high and trust to their luck in a moment of sheer desperation. No matter how you roll, the results are bound to be interesting.
 
 ### _Determining Results_
 The Handler will take the lead in determining the results of a roll, but may at any point give the player a chance to negotiate with them. Commonly a failure will result in the opponent getting something of what they want, something which the Handler determined back when the stakes were set, before the player has a chance to describe how they squeeze some minor or moral victory out of the exchange. This second negotiation is granted only when the Handler chooses, and in mass conflict they may decide to narrate all results for expediency.
