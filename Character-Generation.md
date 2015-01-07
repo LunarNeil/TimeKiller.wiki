@@ -1,6 +1,8 @@
-To play _TimeKiller_ you need to create a character. Player-controlled characters in the game are called "Operatives" and work as agents of the Office of Strategic Chronology that is tasked with defending Earth and human interests throughout time and space. Creating your Operative is so easy that you can grab a sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
+Player-controlled characters in the game are called "Operatives" and work as agents of the Office of Strategic Chronology. It will be your responsibility to defend Earth and human interests throughout time and space.
 
-The following is the procedure for character generation:
+Making a new Operative is different than making a new character in most games. Operatives begin the game with a handful of impressive skills and awesome abilities, and will have access to powerful technology on the mission you play. Like a newly introduced character in a book or movie, what a new Operative lacks is the detailed personal story and subtle character traits that an established Operative has developed. Those elements of rich characterization will emerge as you play, changing the character over time, in a more natural way than trying to choose them all now.
+
+New Operatives are basically templates that get refined during your first few sessions, before they begin advancing their personal stories. These rough template characters are called Archetypes, and making your own Archetype is so easy that you can grab an empty character sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
 
 ### _**Building an Operative Archetype**_
 Every Operative begins life as an Archetype, which is a generic character concept based upon established fictional character types. Your character Archetype is created by combining a Profession, an Attitude and a Twist. The Profession and the Attitude describe best how someone would see you the first time they meet you. The Twist is usually something which makes you special or drives you to be heroic.
