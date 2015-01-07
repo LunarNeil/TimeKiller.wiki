@@ -47,11 +47,6 @@ The following helps define what those game-altering rules are and how to use the
 * [[Arbitrated Attribute Development]]
 * [[Traumatic Attribute Development]]
 
-#### [[Operative Personal Logs]]
-* [[Maintaining Journals]]
-* [[Adding Journal Entries]]
-* [[Items and Inventory]]
-
 #### [[Contests and Challenges]]
 * [[Conflict Resolution Phases]]
 * [[Stating Intent]]
