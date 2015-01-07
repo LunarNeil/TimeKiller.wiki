@@ -36,8 +36,49 @@ History, Technological Era
 History, Modern Era
 Engineering, Vehicles
 Engineering, Aerospace
-Engineering, High-Energy
 Engineering, Industrial
+Engineering, Chrono
+Engineering, Device
 Computers, Modern
 Computers, Primitive
+Leadership, Military
+Leadership, Business
+Leadership, Political
+Leadership, Cultural
+Modern Firearms, Military
+Modern Firearms, Concealable
+Modern Firearms, Heavy
+Modern Firearms, Precision
+Primitive Ranged, Firearms
+Primitive Ranged, Bows
+Primitive Ranged, Thrown
+Melee Weapons, Modern
+Melee Weapons, Non-Lethal
+Melee Weapons, Primitive Techniques
+Unarmed, Offensive Martial Arts
+Unarmed, Non-Lethal
+Unarmed, Historical Martial Arts
+Science, Physics
+Science, Chemistry
+Science, Biology
+Science, Nanotech
+Science, Ancient
+Science, Mathematics
+Science, Space
+Science, Chrono
+Medicine, Modern
+Medicine, Nanotech
+Medicine, First Aid
+Medicine, Primitive
+Piloting, Vehicle
+Piloting, Aerospace
+Piloting, Primitive
+Psychology, Human
+Psychology, Alien
+Psychology, Animal
+Psychology, Chrono
+Investigation, Criminal
+Investigation, Temporal
+Investigation, Reconstructive
+
 
