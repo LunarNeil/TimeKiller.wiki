@@ -4,21 +4,23 @@ Making a new Operative is different than making a new character in most games. O
 
 New Operatives are basically templates that get refined during your first few sessions, before they begin advancing their personal stories. These rough template characters are called Archetypes, and making your own Archetype is so easy that you can grab an empty character sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
 
-### _**Building an Operative Archetype**_
+### _**Basic Overview of Archetype Creation**_
 Every Operative begins life as an Archetype, which is a generic character concept based upon established fictional character types. Your character Archetype is created by combining your professional focus, your general attitude, and your defining characteristic. Within the game these categories are called Section, Psyche, and History.
 
-**Section** states where you work in the Office of Strategic Chronology. Sections are divided by technical focus and tactical specialization, so pick the Section that best matches the kind of thing your character is good at. Section classification is visible to other characters, most of the time, as part of your uniform.
+**Section** states where you work in the Office of Strategic Chronology. Sections are divided by technical focus and tactical specialization, and your chosen Section will define your major skills. Section classification is visible to other characters, most of the time, as part of your uniform.
 
-**Psyche** lists particularly strong or unusual personality traits that effect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and the details of your Psyche are visible only to the Handler and your in-game superiors.
+**Psyche** lists particularly strong or unusual personality traits that effect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your Psyche will give you a number of quirks and minor skills. The details of your Psyche are visible only to the Handler and your in-game superiors.
 
-**History** is a grab bag of interesting twists or plot hooks that give a direction to future character development. What you pick for History will not define your character, but it will define what kind of early struggles you have to endure before your character really begins to develop. History is also hidden to everyone but the Handler, and revealing your History item is usually a small but important character moment.
+**History** is a grab bag of interesting twists or plot hooks that give a path towards future character development. What you pick for History will not define your character, but it will define what kind of early struggles you have to endure before your character really begins to develop. History is also hidden to everyone but the Handler, and revealing your initial History item is usually a small but important character moment.
 
-### _**The Trial Period**_
-Every new Operative goes through a _Trial Period_ before Archetype changes are final. This is a chance for the Handler to talk with the Player about their character concept, how they want to fit into the game, and address any group conflicts. This is also an opportunity to learn the game and make alterations to your character before you lock in your choices. Once you are happy and the Handler approves, you're ready to put the Final Touches on!
+### _**The Pilot Episode**_
+Every new Operative goes through a trial period where changes can be made or unmade before they are considered final. This is called the Pilot Episode, and allows players to introduce their character to the group as well as experiment with the archetype and character concept before deciding they are ready.
 
-Once the player understands the _TimeKiller_ game system better and their Operative concept has been tested, revised, and approved, the Handler will allow the player to make some _Final Touches_ that improve their survival chances and add extra individuality.
+Pilot Episodes usually only last one or two play sessions, during which the player can expect to have additional challenges thrown their way. When the episode is finished the player and the Handler will discuss how it went. If everything went smoothly and the player is excited about their character then the Handler will approve them for some Final Touches.
 
 ### _**Adding the Final Touches**_
-The Final Touches are the last big changes you get to make for free -- after this, all your character growth is going to have to be earned the hard way. During this final approval process you are given a few advanced character design options that build upon your new knowledge of the game, and you may also petition your Handler to help tweak aspects of your Operative that did not fit the concept you were working towards.
+The Final Touches are the last changes you make before your core concept is finalized. By this point you should know your character well enough to add some basic goals and character conflicts. The Final Touches are also the right time to tweak your mechanical benefits, like traits and skills.
 
-When your Final Touches are applied and approved the Handler will consider them finalized, and no more alterations to the Archetype will be accepted.
+Later in this chapter there are important guidelines to making sure everyone gets a fair amount of Final Touches, and the Handler will assist you during this process as well. 
+
+When this process is over your character should have matured from a simple archetype into a well developed basic character concept. From this point onwards your character will develop mostly along the lines set by their goals, motivations, and any plot hooks from their History. Skill scores will rarely change, but the character traits you develop will increase your ability to overcome obstacles and defeat dangerous opponents. Best of all, when you decide to finally retire your character, they will be more than just a block of stats: everything your character becomes will be a reflection of all the adventures you have made with the best of friends at your side.
