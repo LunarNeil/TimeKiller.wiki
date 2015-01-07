@@ -80,5 +80,13 @@ Psychology, Chrono
 Investigation, Criminal
 Investigation, Temporal
 Investigation, Reconstructive
+Investigation, Data Gathering
+Navigation, Land
+Navigation, Sea
+Navigation, Space
+Economics, Modern
+Economics, Historical
+Economics, Illicit
+
 
 
