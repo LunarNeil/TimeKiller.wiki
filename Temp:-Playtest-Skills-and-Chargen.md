@@ -1,7 +1,9 @@
 Players generate a character with the following:
 
 3x Trait Picks
+
 6x Skill Picks
+
 2x Expertise Picks
 
 'All Positive' traits cost 2, while mixed bag traits cost 1
@@ -30,73 +32,76 @@ Traits: (Cost), Name - Description
 
 Skills and Expertises:
 
-History, Prehistory Era
-History, Ancient Era
-History, Technological Era
-History, Modern Era
-Engineering, Vehicles
-Engineering, Aerospace
-Engineering, Industrial
-Engineering, Chrono
-Engineering, Device
-Computers, Modern
-Computers, Primitive
-Leadership, Military
-Leadership, Business
-Leadership, Political
-Leadership, Cultural
-Modern Firearms, Military
-Modern Firearms, Concealable
-Modern Firearms, Heavy
-Modern Firearms, Precision
-Primitive Ranged, Firearms
-Primitive Ranged, Bows
-Primitive Ranged, Thrown
-Melee Weapons, Modern
-Melee Weapons, Non-Lethal
-Melee Weapons, Primitive Techniques
-Unarmed, Offensive Martial Arts
-Unarmed, Non-Lethal
-Unarmed, Historical Martial Arts
-Science, Physics
-Science, Chemistry
-Science, Biology
-Science, Nanotech
-Science, Ancient
-Science, Mathematics
-Science, Space
-Science, Chrono
-Medicine, Modern
-Medicine, Nanotech
-Medicine, First Aid
-Medicine, Primitive
-Piloting, Vehicle
-Piloting, Aerospace
-Piloting, Primitive
-Psychology, Human
-Psychology, Alien
-Psychology, Animal
-Psychology, Chrono
-Investigation, Criminal
-Investigation, Temporal
-Investigation, Reconstructive
-Investigation, Data Gathering
-Navigation, Land
-Navigation, Sea
-Navigation, Space
-Economics, Modern
-Economics, Historical
-Economics, Illicit
-Philosophy, Religion
-Philosophy, Ancient
-Philosophy, Esoteric
-Disguise, Body
-Disguise, Clothing
-Disguise, Acting
-Negotiation, Legal
-Negotiation, Business
-Negotiation, Government
-Negotiation, Criminal
+- History, Prehistory Era
+- History, Ancient Era
+- History, Technological Era
+- History, Modern Era
+- Engineering, Vehicles
+- Engineering, Aerospace
+- Engineering, Industrial
+- Engineering, Chrono
+- Engineering, Device
+- Computers, Modern
+- Computers, Primitive
+- Leadership, Military
+- Leadership, Business
+- Leadership, Political
+- Leadership, Cultural
+- Modern Firearms, Military
+- Modern Firearms, Concealable
+- Modern Firearms, Heavy
+- Modern Firearms, Precision
+- Explosives, Modern
+- Explosives, Primitive
+- Explosives, Ordinance
+- Primitive Ranged, Firearms
+- Primitive Ranged, Bows
+- Primitive Ranged, Thrown
+- Melee Weapons, Modern
+- Melee Weapons, Non-Lethal
+- Melee Weapons, Primitive Techniques
+- Unarmed, Offensive Martial Arts
+- Unarmed, Non-Lethal
+- Unarmed, Historical Martial Arts
+- Science, Physics
+- Science, Chemistry
+- Science, Biology
+- Science, Nanotech
+- Science, Ancient
+- Science, Mathematics
+- Science, Space
+- Science, Chrono
+- Medicine, Modern
+- Medicine, Nanotech
+- Medicine, First Aid
+- Medicine, Primitive
+- Piloting, Vehicle
+- Piloting, Aerospace
+- Piloting, Primitive
+- Psychology, Human
+- Psychology, Alien
+- Psychology, Animal
+- Psychology, Chrono
+- Investigation, Criminal
+- Investigation, Temporal
+- Investigation, Reconstructive
+- Investigation, Data Gathering
+- Navigation, Land
+- Navigation, Sea
+- Navigation, Space
+- Economics, Modern
+- Economics, Historical
+- Economics, Illicit
+- Philosophy, Religion
+- Philosophy, Ancient
+- Philosophy, Esoteric
+- Disguise, Body
+- Disguise, Clothing
+- Disguise, Acting
+- Negotiation, Legal
+- Negotiation, Business
+- Negotiation, Government
+- Negotiation, Criminal
 
 
 
