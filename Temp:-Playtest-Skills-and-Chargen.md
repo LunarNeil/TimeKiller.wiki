@@ -10,7 +10,22 @@ A skill allows rolling at no penalty 2d10 for associated tasks. Untrained users 
 Expertise allows a user to roll at a +1 mod, meaning 3d10 and keep the highest two die.
 
 Traits: (Cost), Name - Description
-
-
+(2) Peak Shape
+(2) Agile
+(2) Clever
+(2) Prime Physique
+(2) Tough as Nails
+(2) Shrewd Negotiator
+(2) Fast Learner
+(2) Genius
+(2) Iron Will
+(1) Abrasive
+(1) Savant
+(1) Single-Minded
+(1) Logical
+(1) Forked Tongue
+(1) Confident
+(1) Stubborn
+(1) Hardened
 
 Skills and Expertises:
