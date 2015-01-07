@@ -14,3 +14,5 @@ Space for general adventure ideas
 'Antagonist Corporation has uncovered an artifact in 1320 they believe is the 'Spear of Destiny'. Stop them.'
 
 'The base's protective field went down for 9 seconds. The adversary may have used this window of opportunity to send a team back to try and damage or destroy our organization. Intercept them'.
+
+'Use a Timeship to travel to a distance location in the Oort cloud and displace back to investigate an ancient alien civilization.
