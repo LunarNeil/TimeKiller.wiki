@@ -1,7 +1,9 @@
 * _"We only kill unimportant people."_
 
 [[Designer misc. Notes]]
+
 [[Temp: Adventure Ideas!]]
+
 [[Temp: Playtest Skills and Chargen]]
 
 # [[Introduction to the Universe]]
