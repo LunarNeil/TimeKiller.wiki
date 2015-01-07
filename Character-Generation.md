@@ -7,13 +7,13 @@ Making a new Operative is different than making a new character in most games. O
 The philosophy of this game is that characters should develop before our eyes, not before we see them. Those elements of rich characterization will emerge as you play, changing the character over time, in a more natural way than trying to choose them all now.
 
 ### _**Basic Overview of Archetype Creation**_
-Every Operative begins life as an Archetype, which is a generic character concept based upon established fictional character types. Your character Archetype is created by combining your professional focus, your general attitude, and your defining characteristic. Within the game these categories are called Section, Psyche, and History.
+Every Operative begins life as an Archetype created by combining your professional focus, your general attitude, and your defining characteristic. This gives you a basic concept and all the skills, traits and story hooks you need to start the game. Within the game these three character elements are called Section, Psyche, and History.
 
-**Section** states where you work in the Office of Strategic Chronology. Sections are divided by technical focus and tactical specialization, and your chosen Section will define your major skills. Section classification is visible to other characters, most of the time, as part of your uniform.
+**Section** states where you work in the Office of Strategic Chronology. Sections are departments of technical and tactical specialization, and your chosen Section will define your major skills. Section classification is known to other characters, most of the time.
 
-**Psyche** lists particularly strong or unusual personality traits that effect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your Psyche will give you a number of quirks and minor skills. The details of your Psyche are visible only to the Handler and your in-game superiors.
+**Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skills. The details of your Psyche are visible only to the Handler and your in-game superiors.
 
-**History** is a grab bag of interesting twists or plot hooks that give a path towards future character development. What you pick for History will not define your character, but it will define what kind of early struggles you have to endure before your character really begins to develop. History is also hidden to everyone but the Handler, and revealing your initial History item is usually a small but important character moment.
+**History** is a grab bag of interesting twists or plot hooks that give a path towards future character development. What you pick for History will not define your character, but it will shape the kind of early struggles you must endure before your character really begins to develop. History is hidden to everyone but the Handler, and revealing your initial History item is usually a small but important character moment.
 
 ### _**The Pilot Episode**_
 Every new Operative goes through a trial period where changes can be made or unmade before they are considered final. This is called the Pilot Episode, and allows players to introduce their character to the group as well as experiment with the archetype and character concept before deciding they are ready.
