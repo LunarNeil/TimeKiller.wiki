@@ -93,6 +93,11 @@ Philosophy, Esoteric
 Disguise, Body
 Disguise, Clothing
 Disguise, Acting
+Negotiation, Legal
+Negotiation, Business
+Negotiation, Government
+Negotiation, Criminal
+
 
 
 
