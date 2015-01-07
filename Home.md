@@ -19,15 +19,6 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * _"Learn the lingo."_
 
 # **[[Game System Overview]]**
-TimeKiller is a game of Adventure and Subterfuge in the far future of humanity. Several players each take control of an Operative, a special time agent that runs, guns, and thinks their way to victory on a mind-bending mission through time and space. One player each session will take the role of the Handler, a kind of game referee who also gets to direct the story and play the parts of all the side characters and major antagonists.
-
-#### _All You Need:_
-* This Rule Booklet
-* Two 10-Sided Dice
-* Pencils, Paperclips, and a Notebook
-* Two or More People to Play
-
-The game is best played with a five players sitting at a table together, rotating the role of Handler at the end of each mission. Each player should ideally have their own copy of the Rule Booklet and around five of their own color of 10-sided dice. Handlers may also want to use a computing device for tracking time travel events, but the rules are designed to be simple enough for quick paper notes.
 
 #### [[How To Play]]
 
