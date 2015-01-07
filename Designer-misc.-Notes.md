@@ -39,6 +39,7 @@ Localizer - An agent with extensive period historical knowledge and specialized 
 ---------------
 
 This is a very simplified view of the game, as you will come to see. The stories you will tell don't need to be simple action narration. Players will be able to insert new characters, invent new features of their surroundings, inspire new conflicts, and of course, to describe their characters performing incredible heroics. The conflicts will be more than rolls to hit, they will be gambles rich with dramatic and narrative context.
+
 -----------
 
 The basis of a _TimeKiller_ campaign is the system called _Dramatic Arbitration._ This system is designed to make group role playing the central mechanic and social experience without making it scary, embarrassing, or a labor to be avoided and endured. 
