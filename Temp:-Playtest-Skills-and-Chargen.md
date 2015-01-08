@@ -107,7 +107,9 @@ Skills and Expertises:
 - Creativity, Physical Art
 - Creativity, Illustration
 - Creativity, Musical
-- Analysis, Artifact
-- Analysis, Non-Human
+- Survival, Arctic
+- Survival, Barren
+- Survival, Jungle
+- Survival, Space
 
 
