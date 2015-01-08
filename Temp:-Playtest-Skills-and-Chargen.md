@@ -14,6 +14,9 @@ Players generate a character with the following:
 
 * Clearance (level)
 
+-- these all go on your 'character ID card'. 
+Other cards will include: quick reference, various gear items, and undercover identity or field-briefing cards.
+
 
 3x Trait Picks
 
