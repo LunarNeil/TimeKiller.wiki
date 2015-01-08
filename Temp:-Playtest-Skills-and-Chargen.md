@@ -1,5 +1,20 @@
 Players generate a character with the following:
 
+* Name
+
+* Section
+
+* Psyche
+
+* History
+
+* Traits
+
+* Skills
+
+
+
+
 3x Trait Picks
 
 6x Skill Picks
