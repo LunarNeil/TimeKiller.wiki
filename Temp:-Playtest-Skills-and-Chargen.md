@@ -12,7 +12,7 @@ Players generate a character with the following:
 
 * Skills
 
-
+* Clearance (level)
 
 
 3x Trait Picks
