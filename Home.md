@@ -23,7 +23,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 #### [[How To Play]]
 
 #### [[Character Generation]]
-* [[Archetypes]]
+* [[Create an Archetype]]
 * [[Attributes]]
 * [[Quantum Points]]
 * [[The Trial Period]]
