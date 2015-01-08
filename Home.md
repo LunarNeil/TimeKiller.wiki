@@ -6,6 +6,8 @@
 
 [[Temp: Playtest Skills and Chargen]]
 
+[[Temp: 'Classes', active abilities, and timeshift game rules]]
+
 # [[Introduction to the Universe]]
 Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Action-RPG set in the far future, when time-travel is a reality, a blessing, and a curse for all human-kind. 
 
