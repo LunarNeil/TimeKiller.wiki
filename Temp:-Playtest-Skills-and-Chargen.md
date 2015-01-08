@@ -1,22 +1,28 @@
 Players generate a character with the following:
 
 * Name
+This is your general handle that the agency and fellow teammates know you by.
 
 * Section
+This is the agency section you nominally belong to, and designates your special training.
 
 * Psyche
+This describes your general personality profile and traits.
 
 * History
+This describes your history.
 
 * Traits
+These describe your physical and character traits that inform your abilities.
 
 * Skills
+These describe your skills and expertises.
 
 * Clearance (level)
+This describes your (current) level of clearance in the Agency. Higher clearance allows advanced equipment, and special training (active abilities), and eventually more skills/expertises.
 
 -- these all go on your 'character ID card'. 
 Other cards will include: quick reference, various gear items, and undercover identity or field-briefing cards.
-
 
 3x Trait Picks
 
@@ -139,5 +145,5 @@ Skills and Expertises:
 - Survival, Barren
 - Survival, Jungle
 - Survival, Space
-- 
+
 
