@@ -33,16 +33,23 @@ Traits: (Cost), Name - Description
 Skills and Expertises:
 
 - History, Prehistory Era
-- History, Ancient Era
-- History, Technological Era
-- History, Modern Era
+- History, Ancient Era (1000BC to 1800AD)
+- History, Technological Era (1800AD to 2030AD)
+- History, Modern Era (2030AD to Present)
+- Region, Americas
+- Region, Eurasia
+- Region, Africa
+- Region, Asia
 - Engineering, Vehicles
 - Engineering, Aerospace
 - Engineering, Industrial
 - Engineering, Chrono
 - Engineering, Device
+- Engineering, Robotics
+- Engineering, Primitive
 - Computers, Modern
 - Computers, Primitive
+- Computers, AI
 - Leadership, Military
 - Leadership, Business
 - Leadership, Political
@@ -73,6 +80,7 @@ Skills and Expertises:
 - Science, Mathematics
 - Science, Space
 - Science, Chrono
+- Science, Medicine
 - Medicine, Modern
 - Medicine, Nanotech
 - Medicine, First Aid
