@@ -8,12 +8,12 @@ TimeKiller is a game of Adventure and Subterfuge in the far future of humanity. 
 
 The game is best played with a five players sitting at a table together, rotating the role of Handler at the end of each mission. Each player should ideally have their own copy of the Rule Booklet and around five of their own color of 10-sided dice. Handlers may also want to use a computing device for tracking time travel events, but the rules are designed to be simple enough for quick paper notes.
 
-## _Flow of the Game_
-An Adventure in _TimeKiller_ is conducted as a series of stories told between the players and the game referee called the Handler. These stories progress as players and the Handler describe events in the game world and narrate the responses made by their characters. There is often a major objective for the players to accomplish, and the expectation that several conflicts will need to be resolved before the objective is completed. These conflicts usually require the use of dice and additional mechanics, but will still benefit from your narration and character insights.
+## _Advancing the Story_
+Adventures in _TimeKiller_ are conducted as a story told between the players and the game referee called the Handler. Each character has their own interests that their player is trying to advance, as well as a major objective that the team is trying to complete together. These stories progress as the Handler describes events in the game world and players narrate the actions taken their characters.
 
-This middle ground between pure story and pure conflict is where the most exciting things happen. In fact, the rules are designed to help you blur the lines between the two. The players are encouraged to blend storytelling and conflict resolution mechanics to overcome the challenges that the Handler will put before them.
+When the stories of the player are risky and interesting then the Handler may challenge them to a test of skill and luck. Dice will determine if the player succeeds or if they fail. Either way, the players have a new twist in their story, and the game continues as the players struggle against even greater odds to achieve their desires and complete the mission.
 
-## _Conflict Basics_
+## _Resolving a Conflict_
 During the course of player narration the Handler may choose to challenge the characters with obstacles or opponents. Conflicts begin by determining intent and setting the stakes. This is done as a process of negotiation between the players and the Handler. The players will give their intent as a group, which is to say they state what they hope to accomplish in this conflict, and the Handler will respond by telling them each the risks involved. When the players accept the risks the Handler privately sets a difficulty rating and allows the players to determine the result by throwing the dice.
 
 ### _Rolling the Dice_
