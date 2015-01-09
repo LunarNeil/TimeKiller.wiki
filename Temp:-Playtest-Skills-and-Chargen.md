@@ -37,17 +37,38 @@ Expertise allows a user to roll at a +1 mod, meaning 3d10 and keep the highest t
 
 Traits: (Cost), Name - Description
 - (2) Peak Shape
+You are extremely physically fit. +1die bonus to any task focused around physical endurance.
+
 - (2) Agile
-- (2) Clever
+You are unusually agile and fast. +1die bonus to any task involving quick reflexes and speed of movement
+
+- (2) Adaptable
+You have a sharp wit and are able to come up with novel solutions. Any task requiring a specific skill that you possess a skill from the same family may be attempted as if you had the skill, for the cost of 1 Quantum.
+
 - (2) Prime Physique
+You are extremely strong. +1die bonus to any situation resolved through raw physical strength
+
 - (2) Tough as Nails
+You are a hardened survivor. Ignore all penalties from wounds or incapacitating physical states.
+
 - (2) Shrewd Negotiator
-- (2) Fast Learner
+You are a master of interaction and motives. +1 die bonus to all direct face to face interaction with others.
+
 - (2) Genius
+Your mind is unmatched. +1 die bonus to tasks requiring exceptional human intelligence in addition to it's other requirements.
+
 - (2) Iron Will
+Nothing can break your resolve. Ignore all penalties from mental states, time-shock, or enemy deceit.
+
 - (1) Abrasive
+You have very strong opinions. -1die to constructive negotiations with parties (compromise, appeasement, diplomacy), +1die to hostile interactions (threats, intimidation, blackmail) 
+
 - (1) Savant
+You are exceptional in what you know, and only in what you know. You have 4 expertises to start with, and no skills.
+
 - (1) Single-Minded
+You work best on tough tasks when concentrating.
+
 - (1) Logical
 - (1) Forked Tongue
 - (1) Confident
