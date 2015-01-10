@@ -3,7 +3,7 @@ Player-controlled characters in the game are called "Operatives" and work as age
 Making your own Operative is so easy that you can grab an empty character sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
 
 ### _**The Pilot Episode**_
-Every new Operative goes through a trial period where changes can be made or unmade before they are considered final. This is called the Pilot Episode, and allows players to introduce their character to the group as well as experiment with the character concept before deciding they are ready.
+Following character creation, every new Operative goes through a trial period where changes can be made or unmade before they are considered final. This is called the Pilot Episode, and allows players to introduce their character to the group as well as experiment with the character concept before deciding they are ready.
 
 Pilot Episodes usually only last one or two play sessions, during which the player can expect to have additional challenges thrown their way. When the episode is finished the player and the Handler will discuss how it went. If everything went smoothly and the player is excited about their character then the Handler will approve them for some Final Touches.
 
