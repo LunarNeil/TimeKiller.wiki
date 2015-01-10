@@ -2,10 +2,6 @@ Player-controlled characters in the game are called "Operatives" and work as age
 
 Making your own Operative is so easy that you can grab an empty character sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
 
-Making a new Operative is different than making a new character in most games. Operatives begin the game with a handful of impressive skills already, and will have access to powerful technology from the first mission you play. Like a newly introduced character in a book or movie, what a new Operative lacks is the detailed story and subtle personality traits that an established character has developed.
-
-The philosophy of this game is that characters should develop before our eyes, not before you play them. Those elements of rich characterization will emerge as you play, changing the character over time, in a more natural way than trying to choose them all now.
-
 ### _**Operators as Story Elements**_
 It will be the responsibility of your Operative to defend Earth and human interests throughout time and space. It will also be your responsibility, as a player, to assist in creating the story world through the development of your unique character.
 
