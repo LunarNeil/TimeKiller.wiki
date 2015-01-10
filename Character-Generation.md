@@ -1,5 +1,12 @@
 Player-controlled characters in the game are called "Operatives" and work as agents of the Office of Strategic Chronology. Operatives are both the persona you roleplay and the collection of abilities that let them overcome obstacles. These abilities are called by different names depending on what they do, things like skills, traits, motivations and story hooks. Operatives will naturally have some skills and traits that make them good at certain tasks, while they will have gaps in other places.
 
+Making your own Operative is so easy that you can grab an empty character sheet when you arrive at the game and be ready to play before the Handler has finished the opening scene narration.
+
+Making a new Operative is different than making a new character in most games. Operatives begin the game with a handful of impressive skills already, and will have access to powerful technology from the first mission you play. Like a newly introduced character in a book or movie, what a new Operative lacks is the detailed story and subtle personality traits that an established character has developed.
+
+The philosophy of this game is that characters should develop before our eyes, not before you play them. Those elements of rich characterization will emerge as you play, changing the character over time, in a more natural way than trying to choose them all now.
+
+### _**Operators as Story Elements**_
 It will be the responsibility of your Operative to defend Earth and human interests throughout time and space. It will also be your responsibility, as a player, to assist in creating the story world through the development of your unique character.
 
 Story Worlds are different than Game Worlds, most of the time. Game Worlds are often a playground of already-made things for characters to explore and conquer. Story Worlds are created around the character, as a way to bring out the conflicts in that character and let us see their growth. Stories are not interesting if the character is not truly challenged, morally and emotionally and physically, by the world around them. The Story World is not an obstacle course with a reward at the end, but a crucible where the reward is a changed character. 
