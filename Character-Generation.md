@@ -32,7 +32,7 @@ The Final Touches are the last changes you make before your core concept is fina
 
 Later in this chapter there are important guidelines to making sure everyone gets a fair amount of Final Touches, and the Handler will assist you during this process as well. 
 
-### _**Future Advancement**__
+### _**Future Advancement**_
 When this process is over your character should have matured from a simple archetype into a well developed basic character concept. From this point onwards your character will develop mostly along the lines set by their goals, motivations, and any plot hooks from their History. The philosophy of this game is that characters should develop before our eyes, not before you play them.
 
 Best of all, when you decide to finally retire your character, they will be more than just a block of stats: everything your character becomes will be a reflection of all the adventures you have made with the best of friends at your side.
