@@ -20,7 +20,7 @@ In this game each Archetype begins with three major Skills, one Short Story, and
 #### **[[Section: Blue]]**
 > _Explorers are adventurers who seek the challenge of the unknown._
 
-#### **[[Section: Cyan]]**
+#### **[[Section: Cerulean]]**
 > _Explorers are adventurers who seek the challenge of the unknown._
 
 #### **[[Section: Green]]**
