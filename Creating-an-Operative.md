@@ -36,5 +36,6 @@ In this game each Archetype begins with three major Skills, one Short Story, and
 > _Assassins and Espionage Officers, they are problem solvers and counterintelligence agents._
 
 
-**[[Section C: Cerulean]]** > _Headquarters Staff._
-**[[Section Y: Gray]]** > _Internal Security._
+-------------------
+**Section C: Cerulean** > _Headquarters Staff._
+**Section Y: Gray** > _Internal Security._
