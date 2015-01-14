@@ -49,7 +49,7 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 ## _Operative Assessment: Psyche_
 The results of your first Psychological Evaluation will determine what defining character traits your Operative demonstrates. New field agents will have a normative Psyche result with only a few basic traits. This allows the player an opportunity to develop the psyche of their Operative over time, rather than all at once, but still gives some idea of what direction that development will take them. These psyche traits can push the character to act when they are challenged, and your choices in the Psych Eval will define what mental and emotional conflicts your Operative will be tested by.
 
-#### **[[Begin Psychological Evaluation]]**
+#### **[[Begin Psychological Evaluation | Psyche Questions]]**
 > _This series of questions will determine which items to add to the Psyche section of a new Operative character sheet. The player, in the role of the psychologist interviewing their character, should pick the responses that grant the traits they most wish to play, even if the answer itself seems an odd fit. When all questions have been answered the player can generate a psychological assessment. Each answer is added as a trait, and the final assessment is added as the dominant trait._
 
 ## _Operative Assessment: Service Record_
