@@ -17,7 +17,7 @@ This is not to say that the best character is the one without strengths. Strengt
 
 The ideal Operative will be one whose weaknesses create exciting and dramatic obstacles to overcome, and whose strengths are fun to roleplay and occasionally show off with. This allows the character to advance and develop in situations the player themselves find interesting, and will enjoy despite their weakness, rather than making the game only fun in those moments where the character mechanically excels.
 
-## _Sections_
+## _Section_
 Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters, each Section is required to train a number of field agents to perform tasks out on assignment. Operatives are those field agents, and your choice of Section will dictate which specific focus your character has been trained to perform on mission.
 
 #### **[[Section W: White]]**
@@ -44,6 +44,15 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 #### **[[Section X: Black]]**
 > _Assassins and Espionage Officers, they are problem solvers and counterintelligence agents. These are the classic covert killers, striking from the shadows. This is the Daniel Craig version of James Bond with a little bit of Solid Snake to round out the murder spree. They attempt to kill without engagement to the target, so the best targets are the ones they cannot kill, or cannot find, and force them to grapple with logistical and dramatic problems first._
 
+## _Psyche_
+The results of your first Psychological Evaluation determines what notable psychological character traits your Operative begins the game with. These psyche traits are unusual attitudes, motivations, flaws, and quirks that can grant the character advantages and disadvantages when called upon. Operatives will start with a normative Psyche result.
+
+ These first Psychological Evaluation  These motivations are character traits, and like all character traits, will give you some advantages and disadvantages 
+
+Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters, each Section is required to train a number of field agents to perform tasks out on assignment. Operatives are those field agents, and your choice of Section will dictate which specific focus your character has been trained to perform on mission.
+
+## _History_
+Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters, each Section is required to train a number of field agents to perform tasks out on assignment. Operatives are those field agents, and your choice of Section will dictate which specific focus your character has been trained to perform on missi
 
 -------------------
 **Section C: Cerulean** > _Headquarters Staff._
