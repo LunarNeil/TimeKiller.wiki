@@ -53,7 +53,10 @@ The results of your first Psychological Evaluation will determine what defining 
 > _This series of questions will determine which items to add to the Psyche section of a new Operative character sheet. The player, in the role of the psychologist interviewing their character, should pick the responses that grant the traits they most wish to play, even if the answer itself seems an odd fit. When all questions have been answered the player can generate a psychological assessment. Each answer is added as a trait, and the final assessment is added as the dominant trait._
 
 ## _Operative Assessment: Service Record_
-Service Record is the personal work history of the character during their tenure at the Office of Strategic Chronology. Operatives are assumed to begin the game as a new field agent, with a service record restricted to mundane tasks and perhaps one outstanding achievement that prompted their nomination to Operative status. This allows players and characters to learn at the same rate. Some options will allow a player to create a veteran Operative, but not with any actual advantage over new characters. The details of a service record are classified, and your choices will provide the Handler with a number of story hooks and opponents to exploit during play. 
+Service Record is the personal work history of the character during their tenure at the Office of Strategic Chronology. Operatives are assumed to begin the game as a new field agent, with a service record restricted to mundane tasks and perhaps one outstanding achievement that prompted their nomination to Operative status. This allows players and characters to learn at the same rate. Some options will allow a player to create a veteran Operative, but not with any actual advantage over new characters. The details of a service record are classified, and your choices will provide the Handler with a number of story hooks and opponents to exploit during play.
+
+#### **[[Review Service Record | Service Record]]**
+> _Service Record._
 
 -------------------
 **Section C: Cerulean** > _Headquarters Staff._
