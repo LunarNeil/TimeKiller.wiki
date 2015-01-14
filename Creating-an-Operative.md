@@ -1,10 +1,10 @@
-Every Operative begins the game as a concept composite made by choosing your professional focus, your general attitude, and your defining characteristic. Within the game these three character elements are identified as Section, Psyche, and History.
+Every Operative begins the game as a concept composite made by choosing your professional focus, your general attitude, and your important backstory. Within the game these three character elements are identified as Section, Psyche, and Service Record.
 
-**Section** decides where you work in the Office of Strategic Chronology. Sections are individual departments of technical and tactical specialization, and your chosen Section will define your major skills. Section classification is known to other characters, most of the time.
+**Section** decides where you work in the Office of Strategic Chronology. Sections are individual departments of technical and tactical specialization, and your chosen Section will define your major skills.
 
-**Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skills. The details of your Psyche are visible only to the Handler and your in-game superiors.
+**Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skills. 
 
-**History** is a grab bag of interesting twists or plot hooks that give a path towards future character development. What you pick for History will not define your character, but it will shape the kind of early struggles you must endure before your character really begins to develop. History is hidden to everyone but the Handler, and revealing your initial History item is usually a small but important character moment.
+**Service Record** is a grab bag of interesting opponents or plot hooks that will appear along the path towards future character development. What you add to your Service Record will not define every future conflict, but will shape the early struggles your Operative must face.
 
 ## _Designing Dramatic Characters_
 TimeKiller is a game that rewards Operatives for overcoming _important dramatic obstacles_ instead of handing out experience for completing a number of relatively routine tasks. This encourages players to make moments risky, exciting, and important. It also creates a situation where weakness, not strength, is the most important element to character advancement.
