@@ -4,6 +4,8 @@
 
 [[Temp: Adventure Ideas!]]
 
+[[Temp: Understanding Character Advancement]]
+
 [[Temp: Playtest Skills and Chargen]]
 
 [[Temp: 'Classes', active abilities, and timeshift game rules]]
