@@ -118,7 +118,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * [[How to Handle: the Looming Specter of Timekill]]
 * [[How to Handle: the Moments of Pure Stupid Fun]]
 * [[Game Handling Examples]]
-* [[Mission Design Variables Nuts and Bolts]]
+* [[Game Handling Nuts and Bolts]]
 
 
 #### [[Character Generation]]
