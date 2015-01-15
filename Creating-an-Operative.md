@@ -7,13 +7,15 @@ Every Operative begins the game as a concept composite made by choosing your pro
 **Service Record** is a grab bag of interesting opponents or plot hooks that will appear along the path towards future character development. What you add to your Service Record will not define every future conflict, but will shape the early struggles your Operative must face.
 
 ## _Designing Dramatic Characters_
-TimeKiller is a game that rewards Operatives for overcoming _important dramatic obstacles_ instead of handing out experience for completing a number of relatively routine tasks. This encourages players to make moments risky, exciting, and important. It also creates a situation where weakness, not strength, is the most important element to character advancement.
+It is only reasonable for players to build characters designed to succeed at the kind of tasks they will face.
+
+If we skip ahead to the Character Advancement chapter we can see that players are rewarded most when they overcome _dramatic narrative obstacles_ in pursuit of the Needs and Desires of their characters. Desires are the less important external goals and Needs are the very important internal goals. The absolute best rewards come from successfully completing challenges that are risky, exciting, and important. 
+
+It is therefore advised that players design their characters with the primary goal of having _interesting and dramatic weaknesses_. 
 
 This can sound odd at first, but when you think about it, makes perfect sense. Consider movies like Terminator or Alien, where the protagonist has almost no skills suited for dealing with the antagonist. Those movies are more exciting because the protagonist has to struggle to succeed outside of their skill set. That gap between "the skills I have" and "the skills I need" is the room the story has to develop the character. Good stories place the heroes in a position of weakness so they have that chance to struggle, develop, and improve. Good missions in this game will do the same thing, so you may want to think about the situations you find most interesting, and then pick the character _least suited_ to that situation.
 
 This is not to say that the ideal character is the one without strengths. Strengths give you a time to shine, to take over the spotlight and direct the scene while it focuses on you. It is only natural that the Handler challenge your strengths less often, as it would be _un**characteristic**_ for an Operative to fumble there. In a realistic sense your training makes most tasks routine, and certainly not risky, exciting, or important.
-
-If we skip ahead to look at the later chapters we can see that Operative strengths usually reflect the values and Desires of that character. Desires are less important external goals, as opposed to the very important internal goals represented by your Needs. It is not important for you to balance all that now, as this deeper context is designed to emerge during play and not during character generation, but just be aware that strengths will occupy an important part of the game even if they are rarely the focus in the important conflicts.
 
 The best Weaknesses create exciting and dramatic obstacles to overcome, and lead to situations that the player wants to spend their time being challenged by, even if the character would rather avoid them. The worst weaknesses are ones that both the player and the character are frustrated by.
 
