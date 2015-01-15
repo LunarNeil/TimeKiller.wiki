@@ -8,23 +8,6 @@ Every Operative begins the game as a concept composite made by choosing your pro
 
 Operatives will begin the game with a number of strengths and weaknesses that are refined at the end of the Trial Period, usually a few sessions or one completed mission. Until the end of the Trial Period the choices made in character generation are not permanent and may be amended to better suit the concept. Players are encouraged to let their character develop over the duration of play.
 
-## _Designing Dramatic Characters_
-It is only natural for players to build characters designed to succeed at the kind of tasks they will face. No matter what kind of player you are, nobody likes being useless or letting their team down. This section will give new players a brief understanding of how to make a character that will be powerful, successful, and fun.
-
-There are many ways to measure this kind of success, but in most games the important metric is character advancement. Some players like to talk through problems, some like to fight, and others like to cheat. However they tackle the problem, every kind of player enjoys succeeding in the way that yields gold, items, experience, and levels. Rewards show that you did something right.
-
-This game is much the same. If we skip ahead to the Character Development chapter we can see that players are rewarded most when they overcome _dramatic narrative obstacles_ in pursuit of the Needs and Desires of their characters. Desires are the less important external goals and Needs are the very important internal goals. The absolute best rewards come from successfully completing challenges that are risky, exciting, and important. 
-
-These rewards will improve character abilities, unlock new equipment, or even lead to a promotion. Players trying to win the game are therefore advised to design their characters with the primary objective of having _interesting and dramatic weaknesses_. 
-
-This can sound odd at first, but when you think about it, makes perfect sense. Consider movies like Terminator or Alien, where the protagonist has almost no skills suited for dealing with the situation. Those movies are more exciting because the protagonist has to _struggle_ to succeed outside of their skill set. That gap between "the skills I have" and "the skills I need" is the direction the story has to develop. Even in a warrior-filled movie like Predator we are shown how "the skills I have" are wrong for the task at hand, forcing the main character to develop new fighting skills before they can even compete, let alone succeed.
-
-Good stories place the heroes in a position of weakness so they have that chance to struggle, develop, and improve. Good missions in this game will do the same thing, so you may want to think about the situations and challenges you find most interesting, and then pick the character _least suited_ to that situation.
-
-The best Weaknesses create exciting and dramatic obstacles to overcome, and lead to situations that the player wants to spend their time being challenged by, even if the character would rather avoid them. The worst weaknesses are ones that both the player and the character are frustrated by.
-
-The best Strengths create fun and easy roleplaying opportunities, and say something about the desires and values your character as well, even if the game rarely stops to focus on them. The worst strengths are the ones the player fixates on and is frustrated that they never get to employ.
-
 ## _Operative Assessment: Section_
 Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters, each Section is required to train a number of field agents to perform tasks out on assignment. Operatives are those field agents, and your choice of Section will dictate which specific focus your character has been trained to perform on mission.
 
