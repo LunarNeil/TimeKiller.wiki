@@ -26,6 +26,20 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 
 #### [[How To Play]]
 
+#### How To Play
+* [[How To Play Chapter Overview]]
+* [[What You Need To Play Basics]]
+* [[Mission Profile Basics]]
+* [[Operative Character Sheet Breakdown]]
+* [[Operative Design Basics]]
+* [[Conflict Resolution Basics]]
+* [[Quantum Dice Basics]]
+* [[Game Book Chapters Breakdown]]
+
+#### Character Creation
+* [[Character Creation Process Overview]]
+* [[
+
 #### [[Character Generation]]
 * [[Creating an Operative]]
 * [[Attributes]]
