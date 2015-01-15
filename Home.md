@@ -36,6 +36,22 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * [[Quantum Dice Basics]]
 * [[Game Book Chapters Breakdown]]
 
+## _**Setting Guide**_
+* [[Setting Guide Chapter Overview]]
+* [[Theme of the Game World]]
+* [[Time Travel Basics]]
+* [[Office of Strategic Chronology Basics]]
+* [[Theme Dip: History Overview]]
+* [[Theme Dip: Major Players]]
+* [[Theme Dip: Dominant Conflicts]]
+
+* [[How To Create a Character Basics]]
+* [[Step 1: Choose Operative Section]]
+* [[Step 2: Choose Operative Psyche]]
+* [[Step 3: Choose Operative Service Record]]
+* [[Character Creation Examples]]
+* [[Operative Sheet Assembly Nuts and Bolts]]
+
 ## _**Character Creation**_
 * [[Character Creation Chapter Overview]]
 * [[Operative Design Basics Review]]
@@ -169,15 +185,14 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * [[Extended Conflict Resolution Statement of Purpose: Duels and Showdowns]]
 * [[Rolling Dice Pools Review]]
 * [[Dice Modifiers Basics Review]]
-* [[Conflict Resolution Basics Review]]
-* [[Degree of Success, Margin of Failure]]
-* [[How To Resolve Conflict Basics]]
-* [[Step 1: Define Situation and Scope]]
-* [[Step 2: Establish Intent]]
-* [[Step 3: Set Stakes]]
-* [[Step 4: Negotiate the Roll]]
-* [[Step 5: Measure the Margin]]
-* [[Step 6: Escalate]]
+* [[Degree of Success, Margin of Failure Review]]
+* [[How To Extend Conflicts]]
+* [[Step 1: Call Outs and Scene Bids]]
+* [[Step 2: Broaden the Intent]]
+* [[Step 3: Narrow the Scope]]
+* [[Step 4: Falling Towards Escalation]]
+* [[Extended Conflict Resolution Examples]]
+* [[Extended Conflict Resolution Nuts and Bolts]]
 
 
 #### [[Character Generation]]
