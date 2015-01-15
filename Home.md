@@ -26,7 +26,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 
 #### [[How To Play]]
 
-#### How To Play
+## _**How To Play**_
 * [[How To Play Chapter Overview]]
 * [[What You Need To Play Basics]]
 * [[Mission Profile Basics]]
@@ -36,9 +36,77 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * [[Quantum Dice Basics]]
 * [[Game Book Chapters Breakdown]]
 
-#### Character Creation
-* [[Character Creation Process Overview]]
-* [[
+## _**Character Creation**_
+* [[Character Creation Chapter Overview]]
+* [[Operative Design Basics Review]]
+* [[How To Create a Character Basics]]
+* [[Step 1: Choose Operative Section]]
+* [[Step 2: Choose Operative Psyche]]
+* [[Step 3: Choose Operative Service Record]]
+* [[Character Creation Examples]]
+* [[Operative Sheet Assembly Nuts and Bolts]]
+
+## _**Character Development**_
+* [[Character Development Chapter Overview]]
+* [[Character Development Basics]]
+* [[Operative Narrative Advancement Basics]]
+* [[Quantum Dice Basics Review]]
+* [[How To Develop a Character Basics]]
+* [[Step 1: Collect Quantum Dice]]
+* [[Step 2: Overcome Narrative Obstacle]]
+* [[Step 3: Fulfill Character Need]]
+* [[Character Development Examples]]
+* [[Character Development Nuts and Bolts]]
+
+## _**Operative Narratives**_
+* [[Operative Narratives Chapter Overview]]
+* [[Operative Narrative Advancement Basics Review]]
+* [[Operative Design Basics Review]]
+* [[Mission Profile Design Basics]]
+* [[How To Design an Operative Narrative Basics]]
+* [[Step 1: Identify the Weakness and Need]]
+* [[Step 2: Create an External Desire]]
+* [[Step 3: Raise the Stakes]]
+* [[Step 4: Hand it Over]]
+* [[Operative Narratives Examples]]
+* [[Operative Narratives Nuts and Bolts]]
+
+## _**Mission Profile Design**_
+* [[Mission Profile Chapter Overview]]
+* [[Mission Profile Design Basics Review]]
+* [[Mission Profile Variables Basics]]
+* [[How To Design a Mission Profile]]
+* [[Step 1: Identify Team Strengths for Mission Profile]]
+* [[Step 2: Identify Team Needs for Mission Theme]]
+* [[Step 3: Identify Team Weaknesses for Mission Complication]]
+* [[Step 4: Include the Variables: Set Pieces, Side Tracks, and Vents]]
+* [[Mission Profile Examples]]
+* [[Mission Profile Design Nuts and Bolts]]
+
+## _**Advanced Mission Design Methods: Variables**_
+* [[Advanced Mission Design Chapter Overview]]
+* [[Mission Design Variables Basics Review]]
+* [[Game Handling Basics]]
+* [[How To Improve a Mission Profile]]
+* [[Variable 1: Set Pieces and Symbol Matrix]]
+* [[Variable 2: Side Tracks and Character Matrix]]
+* [[Variable 3: Vents and Moral Choice Matrix]]
+* [[Advanced Mission Design Examples]]
+* [[Mission Design Variables Nuts and Bolts]]
+
+## _**Game Handling**_
+* [[Game Handling Chapter Overview]]
+* [[Game Handling Basics Review]]
+* [[Handler Review: Operative Design]]
+* [[Handler Review: Operative Advancement]]
+* [[Handler Review: Mission Profile]]
+* [[Handler Review: Mission Variables]]
+* [[How To Handle the Game]]
+* [[How to Handle the Good Players]]
+* [[How to Handle the Difficult Players]]
+* [[Game Handling Examples]]
+* [[Mission Design Variables Nuts and Bolts]]
+
 
 #### [[Character Generation]]
 * [[Creating an Operative]]
