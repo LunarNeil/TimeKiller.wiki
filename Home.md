@@ -186,6 +186,38 @@
 * [[Extended Conflict Resolution Examples]]
 * [[Extended Conflict Resolution Nuts and Bolts]]
 
+## _**Galactic Operations Guide**_
+* [[Strategic Operations Guide Overview]]
+* [[Effect of Time Travel Interactions Within Mainline Space]]
+* [[Setting Flexibility Review]]
+* [[Expanded Strategic State of Play]]
+* [[Expanded Major Players]]
+* [[Galactic Power Politics]]
+* [[Galactic Map Overview]]
+* [[The Sphere]]
+* [[The Corporate Systems]]
+* [[Sol System]]
+* [[Galactic Places of Interest]]
+* [[Default Dominant Conflicts]]
+
+
+* [[Setting Examples]]
+* [[Setting Nuts and Bolts]]
+
+
+* [[Common Technology Review]]
+* [[Personal Equipment Basics]]
+* [[Gear 1: Tools and Weapons Technology]]
+* [[Gear 2: Suits and Integrated Devices]]
+* [[Gear 3: Displacers and Timeshifters]]
+* [[Gear 4: Drones and Robots]]
+* [[Gear 5: Timeships and Vehicles]]
+* [[Equipment as Function of Mission Profile]]
+* [[Timeship Armory, Schrodinger Boxes]]
+* [[Special Equipment Requests]]
+* [[Time Travel Advanced Techniques Examples]]
+* [[Time Travel Advanced Techniques Nuts and Bolts]]
+
 ## _**Equipment Maintenance Guide**_
 * [[Equipment Maintenance Guide Overview]]
 * [[Common Technology Review]]
