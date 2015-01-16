@@ -105,6 +105,7 @@
 * [[Character Development Chapter Overview]]
 * [[Character Development Basics]]
 * [[Quantum Dice Basics Review]]
+* [[Skill Honing, Character Growth, Adding Hooks]]
 * [[Operative Narrative Advancement Basics]]
 * [[How To Develop a Character Basics]]
 * [[Step 1: Collect Quantum Dice]]
@@ -222,7 +223,7 @@
 
 ------
 
-
+[[Game Rule Schrodinger Box]]
 
 
 
