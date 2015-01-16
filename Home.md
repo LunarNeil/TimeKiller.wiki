@@ -26,6 +26,7 @@
 * [[Theme of the Game World]]
 * [[Theme Dip: Time Travel Changed The World]]
 * [[Theme Dip: The Origin of the Office of Strategic Chronology]]
+* [[Theme Dip: Common Technology]]
 * [[Theme Dip: Timeships]]
 * [[Theme Dip: Operatives]]
 * [[Theme Dip: The Rules of Time]]
@@ -75,9 +76,12 @@
 
 ## _**Conflict Resolution**_
 * [[Conflict Resolution Chapter Overview]]
+* [[Combat as Conflict Resolution]]
 * [[How To Play to Win Review]]
+* [[Roll for Resolution vs Roll for Effect]]
 * [[Rolling Dice Pools]]
 * [[Adding and Subtracting Dice]]
+* [[Going Off Balance in Conflict Resolution]]
 * [[Dice Modifiers Basics]]
 * [[Conflict Resolution Basics Review]]
 * [[Degree of Success, Margin of Failure]]
@@ -186,6 +190,21 @@
 * [[Extended Conflict Resolution Examples]]
 * [[Extended Conflict Resolution Nuts and Bolts]]
 
+## _**Equipment Maintenance Guide**_
+* [[Equipment Maintenance Guide Overview]]
+* [[Common Technology Review]]
+* [[Personal Equipment Basics]]
+* [[Gear 1: Tools and Weapons Technology]]
+* [[Gear 2: Suits and Integrated Devices]]
+* [[Gear 3: Displacers and Timeshifters]]
+* [[Gear 4: Drones and Robots]]
+* [[Gear 5: Timeships and Vehicles]]
+* [[Equipment as Function of Mission Profile]]
+* [[Timeship Armory, Schrodinger Boxes]]
+* [[Special Equipment Requests]]
+* [[Time Travel Advanced Techniques Examples]]
+* [[Time Travel Advanced Techniques Nuts and Bolts]]
+
 ## _**Time Traveller Survival Guide**_
 * [[Time Travel Survival Guide Chapter Overview]]
 * [[Time Travel Changed The World Review]]
@@ -199,6 +218,7 @@
 * [[Time Travel Advanced Techniques]]
 * [[Time Travel Advanced Techniques Examples]]
 * [[Time Travel Advanced Techniques Nuts and Bolts]]
+
 
 ------
 
