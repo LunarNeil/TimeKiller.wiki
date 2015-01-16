@@ -42,6 +42,7 @@ Learn a bit about the world you are about to enter. TimeKiller is a Sci-Fi Actio
 * [[Theme of the Game World]]
 * [[Theme Dip: Time Travel Changed The World]]
 * [[Theme Dip: The Origin of the Office of Strategic Chronology]]
+* [[Theme Dip: Timeships]]
 * [[Theme Dip: Operatives]]
 * [[Theme Dip: The Rules of Time]]
 * [[How To Frame a Game in the Setting]]
