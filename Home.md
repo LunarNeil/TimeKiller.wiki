@@ -39,9 +39,9 @@
 * [[Character Creation Chapter Overview]]
 * [[Operative Design Basics Review]]
 * [[How To Create a Character Basics]]
-* [[Step 1: Choose Operative Section]]
-* [[Step 2: Choose Operative Psyche]]
-* [[Step 3: Choose Operative Service Record]]
+* [[Step 1: Choose Operative Psyche]]
+* [[Step 2: Choose Operative Service Record]]
+* [[Step 3: Choose Operative Section]]
 * [[Character Creation Examples]]
 * [[Operative Sheet Assembly Nuts and Bolts]]
 
