@@ -236,7 +236,7 @@
 * [[Time Travel Advanced Techniques Examples]]
 * [[Time Travel Advanced Techniques Nuts and Bolts]]
 
-## _**Time Traveller Survival Guide**_
+## _**Time Traveler Survival Guide**_
 * [[Time Travel Survival Guide Chapter Overview]]
 * [[Time Travel Changed The World Review]]
 * [[The Rules of Time Travel Explained]]
