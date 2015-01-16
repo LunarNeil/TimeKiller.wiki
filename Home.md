@@ -12,6 +12,7 @@
 * [[Time Travel Basics]]
 * [[Operative Character Sheet Breakdown]]
 * [[Operative Design Basics]]
+* [[Operative Advancement Basics]]
 * [[Conflict Resolution Basics]]
 * [[Quantum Dice Basics]]
 * [[Game Book Chapters Breakdown]]
@@ -43,6 +44,7 @@
 * [[Step 1: Choose Operative Psyche]]
 * [[Step 2: Choose Operative Service Record]]
 * [[Step 3: Choose Operative Section]]
+* [[Operative Advancement Review]]
 * [[Character Creation Examples]]
 * [[Operative Sheet Assembly Nuts and Bolts]]
 
