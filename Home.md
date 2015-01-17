@@ -1,3 +1,5 @@
+[[Game Rule Schrodinger Box]]
+
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
 * [[Temp: Adventure Ideas!]]
@@ -256,7 +258,3 @@
 
 
 ------
-
-[[Game Rule Schrodinger Box]]
-
----
