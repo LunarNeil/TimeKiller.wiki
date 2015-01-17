@@ -7,7 +7,7 @@
 
 ## _**How To Play**_
 * [[How To Play Chapter Overview]]
-* [[The Core Mechanic]]
+* [[Core Mechanic]]
 * [[What You Need To Play Basics]]
 * [[Mission Profile Basics]]
 * [[Time Travel Basics]]
