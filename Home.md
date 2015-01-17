@@ -8,6 +8,7 @@
 * [[Temp: 'Classes', active abilities, and timeshift game rules]]
 
 ## _**How To Play**_
+* [[Forward]]
 * [[How To Play Chapter Overview]]
 * [[Core Mechanic]]
 * [[What You Need To Play Basics]]
