@@ -44,7 +44,7 @@
 ## _**Character Creation**_
 * [[Character Creation Chapter Overview]]
 * [[Operative Design Basics Review]]
-* [[Traits and Themes]]
+* [[Traits and Themes, Focus and Flaws]]
 * [[How To Create a Character Basics]]
 * [[Step 0: Choose Name, Human Type and Character Concepts]]
 * [[Step 1: Psyche]]
