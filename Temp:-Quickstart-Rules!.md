@@ -146,11 +146,13 @@ Abilities are special actions that an Operative can take, or modifications of th
 > Common Ability - Timeshift
 * A timeshift is a basic, short-distance jump in time. It sends a user back or forward up to one day per use normally. An entire party can synchronize their equipment to timeshift up to one year in a single jump.
 Following a timeshift, an unmodified dice test vs 5 must be rolled. Failure results in desync (see Conditions, Desync)
-<
+
+
 
 > Common Ability - Rewind
 * A Rewind is a type of typeshift that can be voluntarily activated during combat. It returns the user two combat turns, and restores their person to the state they were in at that time. The operative plays out the turns immediately, under the assumption that every other event (including the actions of the Operatives and other combatants) occurred exactly as they did before. Standard Operative equipment triggers Rewind automatically if the operative is critically wounded or killed. If the Operative is forced to rewind again at the same point in time (such as from being killed again), safety systems then put the Operative in a state of Limbo. (See conditions, Limbo). 
 Following a rewind, an unmodified dice test vs 7 must be rolled. Failure results in desync. (See conditons, desync) 
+
 
 
 > Common Ability - Recall Displacement
