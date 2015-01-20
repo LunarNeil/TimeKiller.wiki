@@ -47,7 +47,8 @@ Attempting a dice roll using a skill results in a dice roll of 2d10 without any 
 
 Expertises are like skills, but more advanced. A roll requiring an expertise grants a 1-step bonus. Additionally, when spending a Q-Bit to add a 1-step bonus to other skills of the same category as the expertise, the Operative does not lose the Q-Bit unless the dice roll results in failure.
 
-#Skill List
+>Skill List
+>
 *History, Prehistory Era (Pre-2000BC)
 *History, Ancient Era (2000BC to 500AD)
 *History, Postclassical Era (500AD to 1800AD)
