@@ -52,7 +52,7 @@ Operatives will begin the game with a number of strengths and weaknesses that ar
 
 Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. This represents subtle probability manipulation by the mechanics of space-time, support from other operatives or headquarters, or simply blind luck. Q-Bits can be spent over the course of a mission and are replenished between missions.
 
-### Agency Sections
+### Agency Sections for Field Operatives
 * Section W - Code White - Agents, Intelligence Officers
 * Section R - Code Red - Soldiers, Tactical Officers
 * Section A - Code Amber - Theoreticians, Chronotechnical Officers
@@ -61,9 +61,6 @@ Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. 
 * Section B - Code Blue - Investigators, Science Officers
 * Section V - Code Violet - Diplomats, Contact Officers
 * Section X - Code Black - Assassins, Espionage Officers
-* Section Y - Code Grey - Internal Security, Auditors
-* Section C - Code Cyan - Facilities and Support.
-
 
 ##Skills and Expertise
 Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
