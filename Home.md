@@ -7,6 +7,13 @@ This is our mission.
 
 When something goes wrong, when tragedy strikes, when all hope is gone, the Operatives are the last line of defense.
 
+
+((Putting together a new Operative is fast because most of the important stuff happens during the game. In fact, the last two steps of Character Creation are only reached during play. 
+
+
+Operative Design will walk you through the basics of character creation. First you will choose a Section, which defines what role you serve in the Office of Strategic Chronology. Second you create a Psyche based upon the interesting values, beliefs and faults of your character. Third you assemble a rough Service Record for your Operative, containing an overview of their past deeds and major motivations.))
+
+
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
 * [[Temp: Adventure Ideas!]]
