@@ -161,8 +161,9 @@ Holomask costs nothing to activate and takes effect within 1 minute. New Holomas
 > Common Ability - Autotranslate
 Autotranslate is a passive ability all Operatives possess. With retinal implants, throat-strips or smart contact lenses, the Operative can have a basic level of understanding of commonly understood written languages, and can speak a language at a basic level after 10 minutes of listening to a conversation. This does not allow a user to comprehend obscure dialects, particularly cryptic texts, or be able to speak eloquently without further skills or abilities.
 
-> Common Ability - Infodump
-Infodump is an activated ability that grants the user any available common information about the requested subject, transmitted across space-time by headquarters to support the operative. It requires 1 Q-Bit to begin the download, and takes five minutes to accomplish. If the data is accessed before download is complete, then only a partial subset of the information will be available. Particularly obscure data that HQ or modern historical databases do not possess cannot be retrieved by Infodump, though the Q-Bit will be spent.
+<*** Common Ability - Infodump
+
+Infodump is an activated ability that grants the user any available common information about the requested subject, transmitted across space-time by headquarters to support the operative. It requires 1 Q-Bit to begin the download, and takes five minutes to accomplish. If the data is accessed before download is complete, then only a partial subset of the information will be available. Particularly obscure data that HQ or modern historical databases do not possess cannot be retrieved by Infodump, though the Q-Bit will be spent.>
 
 ###Special Abilities
 >
