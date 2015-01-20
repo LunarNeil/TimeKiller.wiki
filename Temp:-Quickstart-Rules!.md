@@ -8,8 +8,22 @@ When something goes wrong, when tragedy strikes, when all hope is gone, the Oper
 
 ##Setting
 
+It is the near future. Science has entered a new golden age of discovery, with Quantum Electronics, Space Travel, and Robotics entering common use. The quality of life has never been higher for the average human. It is also the time of Time Travel, where many nation-states and megacorporation have the ability to send Travellers back in time.
+
+This incidentally, means that it is the most precarious period in recorded civilization, and very possibly the last period in recorded civilization. Assuming of course, the records remain in existence.
+
+After the abortive Intertemporal War between Earth and the Extrasolar Megacorporations first revealed the devastating power of weaponized Time Travel, a state of Temporal Cold War has existed. Worse yet, some terrorist and criminal organizations may too have limited time travel capabilities. 
+
+To combat this threat, the Office of Strategic Chronology was created to intervene, both conducting authorized scientific expeditions and defeating any threats to the integrity of the timeline. With a headquarters protected from temporal alteration, the Agency as it is known is at the forefront of Temporal Research and Operations. However, the Agency knows that time has been successfully altered by it's enemies in the past, resulting in subtle changes in the world beyond the shielded branches of the Agency. 
+
+Because the history in which the Agency originated has in itself been altered, the Agency operates with a wide degree of latitude. This has lead to 'Time Cowboyism' as coined by one representative of the International Funding Council, to threaten the funding of this crucial organization. The Agency must walk a fine line to accomplish it's mandate, uncover the secrets of the past, and maintain it's immense budget.
+
+At the forefront of the time conflict are the Agency's elite Operatives. Embarking on dangerous missions of research, recovery and interdiction, they risk their very existence every day. The exact number of lost Operatives can never be known, as the cost of failure is literal erasure from time itself. 
+
+To the Operatives themselves, they usually sport fatalistic, irreverent attitudes, especially when dealing with hostile Time Travelers. Their motto is, 'We only kill unimportant people'. After all, if the target has been erased from time itself, who's left to remember them? And just how important is someone that no one remembers?
+
 ##Dice Resolution and basic mechanics.
-<Assuming you're an experienced roleplayer, we can cut the crap>
+<Assuming you're an experienced roleplayer, we can cut the basic boilerplate crap>
 
 When the outcome of an action is not certain, a dice roll is rolled using 2d10 and compared to a difficulty number between 1-20. If the test meets or exceeds the number, it is considered successful. If it fails to meet the number, it's a failure. It's up to the Handler to determine the effects of success or failure.
 
@@ -158,17 +172,23 @@ Following a rewind, an unmodified dice test vs 7 must be rolled. Failure results
 > Common Ability - Recall Displacement
 * Recall Displacement is a space-time Displacement that returns the Operative back to their home timeframe. This can be either back to Agency Headquarters, or to a local staging area (such as a Timeship). Performing Recall Displacement empties an Operative's Q-Bit reserves.
 
+#
 
 > Common Ability - Holomask
 * Holomask is a common ability that categorizes a number of common technological disguise techniques to rapidly alter an Operative's appearance. Holomask alters the Operative's image to better blend in. Because it is a high-fidelity hologram, the user's clothing is intangible and will not fool someone who touches the user. Additionally, Holomask can be disrupted by heavy rain, smoke, or electromagnetic disturbance.
 Holomask costs nothing to activate and takes effect within 1 minute. New Holomask appearances can be programmed by a user with the Disguise skill, at a base 10 difficulty.
 
+#
 
 > Common Ability - Autotranslate
 * Autotranslate is a passive ability all Operatives possess. With retinal implants, throat-strips or smart contact lenses, the Operative can have a basic level of understanding of commonly understood written languages, and can speak a language at a basic level after 10 minutes of listening to a conversation. This does not allow a user to comprehend obscure dialects, particularly cryptic texts, or be able to speak eloquently without further skills or abilities.
 
+#
+
 > Common Ability - Infodump
 * Infodump is an activated ability that grants the user any available common information about the requested > > subject, transmitted across space-time by headquarters to support the operative. It requires 1 Q-Bit to begin the download, and takes five minutes to accomplish. If the data is accessed before download is complete, then only a partial subset of the information will be available. Particularly obscure data that HQ or modern historical databases do not possess cannot be retrieved by Infodump, though the Q-Bit will be spent.
+
+#
 
 ###Special Abilities
 > Doppleganger - As with Rewind, but the user's original body continues with it's actions, and the user's frame of reference is from a time and place adjacent to the original. The original time-space copy disappears into time-space after the 2 turn rewind period.
@@ -185,13 +205,6 @@ Holomask costs nothing to activate and takes effect within 1 minute. New Holomas
 > Whirlpool - Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
 
 > Recovery Protocol - Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
-
-
-''OSC Section Codes
-
-
-##Time Travel Mechanics
--Timekill, basic causality, etc, 
 
 ##Combat
 Combat is a fast and brutal affair. Despite the finest in training, augmentations and chronotechnical equipment, even primitive weapons are extremely deadly. 
