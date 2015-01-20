@@ -19,9 +19,9 @@ For example, a roll with a 2-step bonus results in four dice being rolled. An ex
 
 >Difficulty Values
 >
-* 5 - Almost Assured - This task is trivial, even someone without training has a good shot at accomplishing it
-* 8 - Easy - This is an easy task for any trained Operative, though the unskilled may have difficulty
-* 11 - Normal - This is about an even chance for a trained operative 
+* 5 - Almost Assured - This task is trivial, even untrained Operatives have a good shot at success
+* 8 - Easy - This is an easy task for any trained Operative.
+* 11 - Normal - This is about an even chance for a trained Operative 
 * 14 - Difficult - This is difficult for an operative without special expertise.
 * 17 - Virtually impossible - Even experts may have trouble accomplishing this.
 
