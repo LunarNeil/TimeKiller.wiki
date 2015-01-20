@@ -1,5 +1,9 @@
 [[Game Rule Schrodinger Box]]
 
+The Office of Strategic Chronology represents the best hope for the trillions of humans seeking a safe and peaceful coexistence with the cosmos. Only the smallest fraction of those we defend will ever know of our existence. Most of those few can be found working for the Office itself, providing aid and assistance across the far reaches of space, and conducting peaceful missions of discovery through time.
+
+This is our mission.
+
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
 * [[Temp: Adventure Ideas!]]
