@@ -19,9 +19,9 @@ For example, a roll with a 2-step bonus results in four dice being rolled. An ex
 
 >Difficulty Values
 >
-* 5 - Almost Assured - This task is trivial, even untrained Operatives have a good shot at success
+* 5 - Trivial - Even untrained Operatives have a good chance of success.
 * 8 - Easy - This is an easy task for any trained Operative.
-* 11 - Normal - This is about an even chance for a trained Operative 
+* 11 - Normal - This is about an even chance for a trained Operative.
 * 14 - Difficult - This is difficult for an operative without special expertise.
 * 17 - Virtually impossible - Even experts may have trouble accomplishing this.
 
@@ -46,6 +46,98 @@ One Q-Bit can be spent to add a 1-step bonus to any dice roll, but can only be a
 Attempting a dice roll using a skill results in a dice roll of 2d10 without any inherent bonuses or penalties, though others may be applied based on circumstances making the task unusually easy or unusually hard.
 
 Expertises are like skills, but more advanced. A roll requiring an expertise grants a 1-step bonus. Additionally, when spending a Q-Bit to add a 1-step bonus to other skills of the same category as the expertise, the Operative does not lose the Q-Bit unless the dice roll results in failure.
+
+#Skill List
+*History, Prehistory Era (Pre-2000BC)
+*History, Ancient Era (2000BC to 500AD)
+*History, Postclassical Era (500AD to 1800AD)
+*History, Scientific Era (1800AD to 2030AD)
+*History, Modern Era (2030AD to Present)
+*Region, Americas
+*Region, Eurasia
+*Region, Africa
+*Region, Asia
+*Engineering, Vehicles
+*Engineering, Aerospace
+*Engineering, Industrial
+*Engineering, Chrono
+*Engineering, Device
+*Engineering, Robotics
+*Engineering, Primitive
+*Computers, Modern
+*Computers, Primitive
+*Computers, AI
+*Leadership, Military
+*Leadership, Business
+*Leadership, Political
+*Leadership, Cultural
+*Leadership, Criminal
+*Leadership, Scientific
+*Modern Firearms, Military
+*Modern Firearms, Concealable
+*Modern Firearms, Heavy
+*Modern Firearms, Precision
+*Explosives, Modern
+*Explosives, Primitive
+*Explosives, Ordinance
+*Primitive Ranged, Firearms
+*Primitive Ranged, Bows
+*Primitive Ranged, Thrown
+*Melee Weapons, Modern
+*Melee Weapons, Non-Lethal
+*Melee Weapons, Primitive Techniques
+*Unarmed, Offensive Martial Arts
+*Unarmed, Non-Lethal
+*Unarmed, Historical Martial Arts
+*Science, Physics
+*Science, Chemistry
+*Science, Biology
+*Science, Nanotech
+*Science, Historic
+*Science, Mathematics
+*Science, Space
+*Science, Chrono
+*Science, Medicine
+*Medicine, Modern
+*Medicine, Nanotech
+*Medicine, First Aid
+*Medicine, Primitive
+*Piloting, Vehicle
+*Piloting, Aerospace
+*Piloting, Primitive
+*Psychology, Human
+*Psychology, Alien
+*Psychology, Animal
+*Psychology, Chrono
+*Investigation, Criminal
+*Investigation, Temporal
+*Investigation, Reconstructive
+*Investigation, Data Gathering
+*Investigation, Archeology
+*Navigation, Land
+*Navigation, Sea
+*Navigation, Space
+*Economics, Modern
+*Economics, Historical
+*Economics, Illicit
+*Philosophy, Religion
+*Philosophy, Ancient
+*Philosophy, Esoteric
+*Disguise, Body and Face
+*Disguise, Clothing
+*Disguise, Acting
+*Negotiation, Legal
+*Negotiation, Business
+*Negotiation, Government
+*Negotiation, Criminal
+*Creativity, Literature
+*Creativity, Physical Art
+*Creativity, Illustration
+*Creativity, Musical
+*Survival, Arctic
+*Survival, Barren
+*Survival, Jungle
+*Survival, Space
 
 ##Abilities
 --General abilities
