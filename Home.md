@@ -13,6 +13,7 @@ When something goes wrong, when tragedy strikes, when all hope is gone, the Oper
 * [[Temp: Understanding Character Advancement]]
 * [[Temp: Playtest Skills and Chargen]]
 * [[Temp: 'Classes', active abilities, and timeshift game rules]]
+* [[Temp: Quickstart Rules!]]
 
 ## _**How To Play**_
 * [[Foreword]]
