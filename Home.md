@@ -4,6 +4,9 @@ The Office of Strategic Chronology represents the best hope for the trillions of
 
 This is our mission.
 
+
+When something goes wrong, when tragedy strikes, when all hope is gone, the Operatives are the last line of defense.
+
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
 * [[Temp: Adventure Ideas!]]
