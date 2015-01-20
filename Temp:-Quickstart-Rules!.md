@@ -52,6 +52,19 @@ Operatives will begin the game with a number of strengths and weaknesses that ar
 
 Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. This represents subtle probability manipulation by the mechanics of space-time, support from other operatives or headquarters, or simply blind luck. Q-Bits can be spent over the course of a mission and are replenished between missions.
 
+### Agency Sections
+* Section W - Code White - Agents, Intelligence Officers
+* Section R - Code Red - Soldiers, Tactical Officers
+* Section A - Code Amber - Theoreticians, Chronotechnical Officers
+* Section O - Code Gold - Tacticians, Command Officers
+* Section G - Code Green - Mechanics, Engineering Officers
+* Section B - Code Blue - Investigators, Science Officers
+* Section V - Code Violet - Diplomats, Contact Officers
+* Section X - Code Black - Assassins, Espionage Officers
+* Section Y - Code Grey - Internal Security, Auditors
+* Section C - Code Cyan - Facilities and Support.
+
+
 ##Skills and Expertise
 Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
 
@@ -202,6 +215,8 @@ Holomask costs nothing to activate and takes effect within 1 minute. New Holomas
  
 > Clockstopper - Freeze time for 1 turn. Affects User only.
 
+> Retroactive Visibility - Become 'Invisible' as you transpose an image of an earlier spot over where you are.
+
 > Whirlpool - Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
 
 > Recovery Protocol - Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
@@ -225,6 +240,8 @@ Status Conditions are states in which a character (Operative or NPC) are somehow
 * Physical Impairment - Physical Impairment includes physical exhaustion, wounds or similar ailments. It results in a 1-step Penalty to all rolls involving a major physical component. 
 * Mental Impairment - Mental Impairment includes any loss of concentration, extraordinary stress or concussion that may affect a character's mind. Mental Impairment results in a 1-step Penalty to all rolls involving trained knowledge, concentration, problem solving or social finesse.
 * Sensory Impairment - Sensory Impairment includes blinding, loss of balance, hearing loss and nausea. Sensory Impairment results in a 1-step penalty to all rolls requiring fine motor control, detailed perception and timing.
+
+#
 
 > Desync
 * Desync is a state where a Traveller's existence is at a conflict with local spacetime, resulting in them suffering physical, mental and sensory distress as local space-time attempts to reconcile possible paradox by erasing them. A character can be desynched multiple times. When a desynch occurs, roll on the table below for effects with 1d10.
@@ -259,8 +276,6 @@ Reroll if the character is already suffering from the same Desync Impairment or 
 **Retcon** - Retroactive continuity. See "retroactive continuity" in technical terms for more.
 
 **Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
-
-**Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occurred at all.
 
 **Chronowake** - An detectable spacetime artifact created when a remote timeline displaces local time. See "Gale-Zemeckis Wavefront" for technical definition.
 
