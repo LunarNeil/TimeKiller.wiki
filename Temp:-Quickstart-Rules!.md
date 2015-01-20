@@ -141,13 +141,37 @@ Expertises are like skills, but more advanced. A roll requiring an expertise gra
 * Survival, Space
 
 ##Abilities
---General abilities
+Abilities are special actions that an Operative can take, or modifications of their normal capabilities. Sometimes they have a cost or special conditions to activate. Common Abilities are available to all Operatives, while others are only available to Operatives of a specific clearance, section, psych or service history.
+
+> Common Ability - Timeshift
+A timeshift is a basic, short-distance jump in time. It sends a user back or forward up to one day per use normally. An entire party can synchronize their equipment to timeshift up to one year in a single jump.
+Following a timeshift, an unmodified dice test vs 5 must be rolled. Failure results in desync (see Conditions, Desync)
+
+> Common Ability - Rewind
+A Rewind is a type of typeshift that can be voluntarily activated during combat. It returns the user two combat turns, and restores their person to the state they were in at that time. The operative plays out the turns immediately, under the assumption that every other event (including the actions of the Operatives and other combatants) occurred exactly as they did before. Standard Operative equipment triggers Rewind automatically if the operative is critically wounded or killed. If the Operative is forced to rewind again at the same point in time (such as from being killed again), safety systems then put the Operative in a state of Timelock. (See conditions, Timelock). 
+Following a rewind, an unmodified dice test vs 7 must be rolled. Failure results in desync. (See conditons, desync) 
+
+> Common Ability - Recall Displacement
+Recall Displacement is a space-time Displacement that returns the Operative back to their home timeframe. This can be either back to Agency Headquarters, or to a local staging area (such as a Timeship). Performing Recall Displacement empties an Operative's Q-Bit reserves.
+
+> Common Ability - Holomask
+Holomask is a common ability that categorizes a number of common technological disguise techniques to rapidly alter an Operative's appearance. Holomask alters the Operative's image to better blend in. Because it is a high-fidelity hologram, the user's clothing is intangible and will not fool someone who touches the user. Additionally, Holomask can be disrupted by heavy rain, smoke, or electromagnetic disturbance.
+Holomask costs nothing to activate and takes effect within 1 minute. New Holomask appearances can be programmed by a user with the Disguise skill, at a base 10 difficulty.
+
+> Common Ability - Autotranslate
+Autotranslate is a passive ability all Operatives possess. With retinal implants, throat-strips or smart contact lenses, the Operative can have a basic level of understanding of commonly understood written languages, and can speak a language at a basic level after 10 minutes of listening to a conversation. This does not allow a user to comprehend obscure dialects, particularly cryptic texts, or be able to speak eloquently without further skills or abilities.
+
+> Common Ability - Infodump
+Infodump is an activated ability that grants the user any available common information about the requested subject, transmitted across space-time by headquarters to support the operative. It requires 1 Q-Bit to begin the download, and takes five minutes to accomplish. If the data is accessed before download is complete, then only a partial subset of the information will be available. Particularly obscure data that HQ or modern historical databases do not possess cannot be retrieved by Infodump, though the Q-Bit will be spent.
+
+###Special Abilities
+>
 ''OSC Section Codes
 
 
 ##Time Travel Mechanics
 -Timekill, basic causality, etc
 
-##Combat?
+##Combat and Conditions
 
 ##Appendix: Agency Slang and Jargon
