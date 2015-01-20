@@ -203,23 +203,68 @@ Holomask costs nothing to activate and takes effect within 1 minute. New Holomas
 
 #
 
-###Special Abilities
-> Doppleganger - As with Rewind, but the user's original body continues with it's actions, and the user's frame of reference is from a time and place adjacent to the original. The original time-space copy disappears into time-space after the 2 turn rewind period.
-> Biomask - An enhanced alternative to Holomask. The user resculpts their body with nanotechnology, greatly enhancing the believability of the disguise. Takes 30 minutes to apply, though major changes (gender, physical height and size) are not possible.
-> Skilldump - Skilldump is an info-transfer system that allows the user to receive temporary information at real-time on how to accomplish an action, as if they were trained in the required skill. It allows the user to spend qbits on completely untrained skills, instead of just skills sharing a family with a skill or expertise they possess.
-> Interuptor - Causes the target's next Timeshift or Displacement to fail, with automatic Desync. The target cannot Timeshift for 3 combat turns, or perform a Displacement for 5 minutes.
-> Eraser - Enables use of the Eraser, a powerful ranged weapon designed to Timekill rogue travellers. A target hit by an Eraser suffers two Desync effects. The Eraser is the Agency's most powerful weapon. It is a small compact handgun that unfolds itself from spacetime into it's full form, and takes a full combat turn to arm before use.
-> Calculate Future - Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
+###Special Abilities <Rework Wording in Future>
+Special Abilities are only available to certain agents of specific clearances and sections. The availability is labelled by the letter code associated with the section (Ie, Code 'R' means an ability is available for Section R Operatives) 
 
-> Stasis Bubble - Creates a nearly impenetrable spherical or hemispherical shield of frozen space-time 5 meters in diameter for 5 turns. Artillery, Powerful Explosives and Modern Energy weapons can penetrate it on a dice test of difficulty 14. An Eraser will completely dispel the Stasis Bubble. Physical matter cannot enter or leave the bubble. Requires 1 Q-Bit to activate.
+> Doppleganger - Code A
+* As with Rewind, but the user's original body continues with it's actions, and the user's frame of reference is from a time and place adjacent to the original. The original time-space copy disappears into time-space after the 2 turn rewind period.
+
+#
+
+> Biomask - Code W, X, V
+* An enhanced alternative to Holomask. The user resculpts their body with nanotechnology, greatly enhancing the believability of the disguise. Takes 30 minutes to apply, though major changes (gender, physical height and size) are not possible.
+
+#
+
+> Artifact Mask - Code G
+* Similar to Holomask, but used to disguise objects of up to human size.
+
+#
+
+> Skilldump - Code W, G, B, V
+* Skilldump is an info-transfer system that allows the user to receive temporary information at real-time on how to accomplish an action, as if they were trained in the required skill. It allows the user to spend qbits on completely untrained skills, instead of just skills sharing a family with a skill or expertise they possess.
+
+#
+
+> Interuptor - Code A, X
+Causes the target's next Timeshift or Displacement to fail, with automatic Desync. The target cannot Timeshift for 3 combat turns, or perform a Displacement for 5 minutes.
+
+#
+
+> Eraser - Code R, X
+Enables use of the Eraser, a powerful ranged weapon designed to Timekill rogue travellers. A target hit by an Eraser suffers two Desync effects. The Eraser is the Agency's most powerful weapon. It is a small compact handgun that unfolds itself from spacetime into it's full form, and takes a full combat turn to arm before use.
+
+#
+
+> Calculate Future - Code A, O, B
+Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
+
+#
+
+> Stasis Bubble - Code A, V, B
+Creates a nearly impenetrable spherical or hemispherical shield of frozen space-time 5 meters in diameter for 5 turns. Artillery, Powerful Explosives and Modern Energy weapons can penetrate it on a dice test of difficulty 14. An Eraser will completely dispel the Stasis Bubble. Physical matter cannot enter or leave the bubble. Requires 1 Q-Bit to activate.
  
-> Clockstopper - Freeze time for 1 turn. Affects User only.
+#
 
-> Retroactive Visibility - Become 'Invisible' as you transpose an image of an earlier spot over where you are.
+> Clockstopper - Code G, A
+Freeze time for 1 turn. Affects User only.
 
-> Whirlpool - Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
+#
 
-> Recovery Protocol - Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
+> Retroactive Visibility - Code W, B
+Become 'Invisible' as you transpose an image of an earlier spot over where you are.
+
+#
+
+> Whirlpool - Code A
+Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
+
+#
+
+> Recovery Protocol - Code G, B
+Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
+
+#
 
 ##Combat
 Combat is a fast and brutal affair. Despite the finest in training, augmentations and chronotechnical equipment, even primitive weapons are extremely deadly. 
