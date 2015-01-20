@@ -18,11 +18,12 @@ Penalties or bonuses can be applied based on if circumstances are favorable or u
 For example, a roll with a 2-step bonus results in four dice being rolled. An example result is 3, 4, 6, 9. In this case because of the 2-step bonus, the two lowest dice are dropped resulting in a final roll of 15. If it was a 2-step penalty instead, the final result would be a 7. 
 
 >Difficulty Values
->5 - Almost Assured - This task is trivial, even someone without training has a good shot at accomplishing it
->8 - Easy - This is an easy task for any trained Operative, though the unskilled may have difficulty
->11 - Normal - This is about an even chance for a trained operative 
->14 - Difficult - This is difficult for an operative without special expertise.
->17 - Virtually impossible - Even experts may have trouble accomplishing this.
+>
+>*5 - Almost Assured - This task is trivial, even someone without training has a good shot at accomplishing it
+>*8 - Easy - This is an easy task for any trained Operative, though the unskilled may have difficulty
+>*11 - Normal - This is about an even chance for a trained operative 
+>*14 - Difficult - This is difficult for an operative without special expertise.
+>*17 - Virtually impossible - Even experts may have trouble accomplishing this.
 
 ##Creating an Operative
 Every Operative begins the game as a concept composite made by choosing your professional focus, your general attitude, and your important backstory. Within the game these three character elements are identified as Section, Psyche, and Service Record.
