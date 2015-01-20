@@ -203,7 +203,7 @@ Holomask costs nothing to activate and takes effect within 1 minute. New Holomas
 ###Special Abilities <Rework Wording in Future>
 Special Abilities are only available to certain agents of specific clearances and sections. The availability is labelled by the letter code associated with the section (Ie, Code 'R' means an ability is available for Section R Operatives) 
 
-> Doppleganger - Code A
+> Doppleganger - Code A, W
 * As with Rewind, but the user's original body continues with it's actions, and the user's frame of reference is from a time and place adjacent to the original. The original time-space copy disappears into time-space after the 2 turn rewind period.
 
 #
@@ -224,42 +224,42 @@ Special Abilities are only available to certain agents of specific clearances an
 #
 
 > Interuptor - Code A, X
-Causes the target's next Timeshift or Displacement to fail, with automatic Desync. The target cannot Timeshift for 3 combat turns, or perform a Displacement for 5 minutes.
+* Causes the target's next Timeshift or Displacement to fail, with automatic Desync. The target cannot Timeshift for 3 combat turns, or perform a Displacement for 5 minutes.
 
 #
 
-> Eraser - Code R, X
-Enables use of the Eraser, a powerful ranged weapon designed to Timekill rogue travellers. A target hit by an Eraser suffers two Desync effects. The Eraser is the Agency's most powerful weapon. It is a small compact handgun that unfolds itself from spacetime into it's full form, and takes a full combat turn to arm before use.
+> Eraser - Code R, X, O
+* Enables use of the Eraser, a powerful ranged weapon designed to Timekill rogue travellers. A target hit by an Eraser suffers two Desync effects. The Eraser is the Agency's most powerful weapon. It is a small compact handgun that unfolds itself from spacetime into it's full form, and takes a full combat turn to arm before use.
 
 #
 
 > Calculate Future - Code A, O, B
-Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
+* Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
 
 #
 
 > Stasis Bubble - Code A, V, B
-Creates a nearly impenetrable spherical or hemispherical shield of frozen space-time 5 meters in diameter for 5 turns. Artillery, Powerful Explosives and Modern Energy weapons can penetrate it on a dice test of difficulty 14. An Eraser will completely dispel the Stasis Bubble. Physical matter cannot enter or leave the bubble. Requires 1 Q-Bit to activate.
+* Creates a nearly impenetrable spherical or hemispherical shield of frozen space-time 5 meters in diameter for 5 turns. Artillery, Powerful Explosives and Modern Energy weapons can penetrate it on a dice test of difficulty 14. An Eraser will completely dispel the Stasis Bubble. Physical matter cannot enter or leave the bubble. Requires 1 Q-Bit to activate.
  
 #
 
 > Clockstopper - Code G, A
-Freeze time for 1 turn. Affects User only.
+* Freeze time for 1 turn. Affects User only.
 
 #
 
 > Retroactive Visibility - Code W, B
-Become 'Invisible' as you transpose an image of an earlier spot over where you are.
+* Become 'Invisible' as you transpose an image of an earlier spot over where you are. Lasts 3 combat turns, or until your first interaction with another character (such as an attack)
 
 #
 
 > Whirlpool - Code A
-Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
+* Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters). Lasts up to one day, if the user actively maintains it. Requires one Q-Bit to activate.
 
 #
 
 > Recovery Protocol - Code G, B
-Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
+* Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit from either the user or the Operative being affected by Recovery Protocol. The Operative must roll a dice test vs 11 or be affected by Desync.
 
 #
 
