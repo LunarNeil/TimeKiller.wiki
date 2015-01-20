@@ -221,23 +221,32 @@ If an attack is successful, the defender may roll 2d10 at a difficulty based on 
 ##Status Conditions
 Status Conditions are states in which a character (Operative or NPC) are somehow affected by their environment, circumstances or personal state..
 
+> Impairment
 * Physical Impairment - Physical Impairment includes physical exhaustion, wounds or similar ailments. It results in a 1-step Penalty to all rolls involving a major physical component. 
 * Mental Impairment - Mental Impairment includes any loss of concentration, extraordinary stress or concussion that may affect a character's mind. Mental Impairment results in a 1-step Penalty to all rolls involving trained knowledge, concentration, problem solving or social finesse.
 * Sensory Impairment - Sensory Impairment includes blinding, loss of balance, hearing loss and nausea. Sensory Impairment results in a 1-step penalty to all rolls requiring fine motor control, detailed perception and timing.
-* Desync - Desync is a state where a Traveller's existence is at a conflict with local spacetime, resulting in them suffering physical, mental and sensory distress as local space-time attempts to reconcile possible paradox by erasing them. A character can be desynched multiple times. When a desynch occurs, roll on the table below for effects with 1d10.
-1-2 Mental Desync Impairment
-3-4 Physical Desync impairment
-5-6 Sensory Desync Impairment
-7-9 Lose 1 Q-Bit
-10 Roll twice on the Desync Table
+
+> Desync
+* Desync is a state where a Traveller's existence is at a conflict with local spacetime, resulting in them suffering physical, mental and sensory distress as local space-time attempts to reconcile possible paradox by erasing them. A character can be desynched multiple times. When a desynch occurs, roll on the table below for effects with 1d10.
+* 1-2 Mental Desync Impairment
+* 3-4 Physical Desync impairment
+* 5-6 Sensory Desync Impairment
+* 7-9 Lose 1 Q-Bit
+* 10 Roll twice on the Desync Table
 
 Reroll if the character is already suffering from the same Desync Impairment or has no Q-Bits left to lose. Unlike normal Impairments, a Desync Impairment cannot be restored until the character returns to their home Timeframe (abandoning the mission to serve support roles). If a character suffers all three Desync Impairments, they instead are Timekilled.
 
-* Limbo
-A character in Limbo is stuck in a time-frozen state, out of perceptable existence in the current space-time. They can only be retrieved by base and thus Recalled to Headquarters or a Timeship, or be revived by an agent using the Recovery Protocol Ability.
+#
 
-* Timekilled
-A character that is Timekilled has been erased from the main Timeline. Gone. Only the Travellers who came to the same Remote Timeframe as the character will remember anything about them. Even Agency Headquarters will lose records of who was Timekilled when events catch up to them. Also known as Critical Existence Failure.
+> Limbo
+* A character in Limbo is stuck in a time-frozen state, out of perceptable existence in the current space-time. They can only be retrieved by base and thus Recalled to Headquarters or a Timeship, or be revived by an agent using the Recovery Protocol Ability.
+
+#
+
+> Timekilled
+* A character that is Timekilled has been erased from the main Timeline. Gone. Only the Travellers who came to the same Remote Timeframe as the character will remember anything about them. Even Agency Headquarters will lose records of who was Timekilled when events catch up to them. Also known as Critical Existence Failure.
+
+#
 
 ##Appendix: Agency Slang and Jargon
 ##_Agency Slang_
