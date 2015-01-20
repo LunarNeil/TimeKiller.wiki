@@ -144,11 +144,11 @@ Expertises are like skills, but more advanced. A roll requiring an expertise gra
 Abilities are special actions that an Operative can take, or modifications of their normal capabilities. Sometimes they have a cost or special conditions to activate. Common Abilities are available to all Operatives, while others are only available to Operatives of a specific clearance, section, psych or service history.
 
 > Common Ability - Timeshift
-A timeshift is a basic, short-distance jump in time. It sends a user back or forward up to one day per use normally. An entire party can synchronize their equipment to timeshift up to one year in a single jump.
+* A timeshift is a basic, short-distance jump in time. It sends a user back or forward up to one day per use normally. An entire party can synchronize their equipment to timeshift up to one year in a single jump.
 Following a timeshift, an unmodified dice test vs 5 must be rolled. Failure results in desync (see Conditions, Desync)
 
 > Common Ability - Rewind
-A Rewind is a type of typeshift that can be voluntarily activated during combat. It returns the user two combat turns, and restores their person to the state they were in at that time. The operative plays out the turns immediately, under the assumption that every other event (including the actions of the Operatives and other combatants) occurred exactly as they did before. Standard Operative equipment triggers Rewind automatically if the operative is critically wounded or killed. If the Operative is forced to rewind again at the same point in time (such as from being killed again), safety systems then put the Operative in a state of Timelock. (See conditions, Timelock). 
+* A Rewind is a type of typeshift that can be voluntarily activated during combat. It returns the user two combat turns, and restores their person to the state they were in at that time. The operative plays out the turns immediately, under the assumption that every other event (including the actions of the Operatives and other combatants) occurred exactly as they did before. Standard Operative equipment triggers Rewind automatically if the operative is critically wounded or killed. If the Operative is forced to rewind again at the same point in time (such as from being killed again), safety systems then put the Operative in a state of Limbo. (See conditions, Limbo). 
 Following a rewind, an unmodified dice test vs 7 must be rolled. Failure results in desync. (See conditons, desync) 
 
 > Common Ability - Recall Displacement
@@ -165,13 +165,110 @@ Autotranslate is a passive ability all Operatives possess. With retinal implants
 > Infodump is an activated ability that grants the user any available common information about the requested > > subject, transmitted across space-time by headquarters to support the operative. It requires 1 Q-Bit to begin the download, and takes five minutes to accomplish. If the data is accessed before download is complete, then only a partial subset of the information will be available. Particularly obscure data that HQ or modern historical databases do not possess cannot be retrieved by Infodump, though the Q-Bit will be spent.
 
 ###Special Abilities
->
+> Doppleganger - As with Rewind, but the user's original body continues with it's actions, and the user's frame of reference is from a time and place adjacent to the original. The original time-space copy disappears into time-space after the 2 turn rewind period.
+> Biomask - An enhanced alternative to Holomask. The user resculpts their body with nanotechnology, greatly enhancing the believability of the disguise. Takes 30 minutes to apply, though major changes (gender, physical height and size) are not possible.
+> Skilldump - Skilldump is an info-transfer system that allows the user to receive temporary information at real-time on how to accomplish an action, as if they were trained in the required skill. It allows the user to spend qbits on completely untrained skills, instead of just skills sharing a family with a skill or expertise they possess.
+> Interuptor - Causes the target's next Timeshift or Displacement to fail, with automatic Desync. The target cannot Timeshift for 3 combat turns, or perform a Displacement for 5 minutes.
+> Eraser - Enables use of the Eraser, a powerful ranged weapon designed to Timekill rogue travellers. A target hit by an Eraser suffers two Desync effects. The Eraser is the Agency's most powerful weapon. It is a small compact handgun that unfolds itself from spacetime into it's full form, and takes a full combat turn to arm before use.
+> Calculate Future - Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
+
+> Stasis Bubble - Creates a nearly impenetrable spherical or hemispherical shield of frozen space-time 5 meters in diameter for 5 turns. Artillery, Powerful Explosives and Modern Energy weapons can penetrate it on a dice test of difficulty 14. An Eraser will completely dispel the Stasis Bubble. Physical matter cannot enter or leave the bubble. Requires 1 Q-Bit to activate.
+ 
+> Clockstopper - Freeze time for 1 turn. Affects User only.
+
+> Whirlpool - Sucks in time travellers attempting to travel or shift to this exact timeframe and relative space (approx 100 meters).
+
+> Recovery Protocol - Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit. The Operative must roll a dice test vs 11 or be affected by Desync.
+
+
 ''OSC Section Codes
 
 
 ##Time Travel Mechanics
--Timekill, basic causality, etc
+-Timekill, basic causality, etc, 
 
-##Combat and Conditions
+##Combat
+Combat is a fast and brutal affair. Despite the finest in training, augmentations and chronotechnical equipment, even primitive weapons are extremely deadly. 
+
+For the most part, combat is resolved as a set of dice rolls with modifiers reflecting special circumstances. Combat is broken into Combat Turns, which are approximately 10 second periods of activity. During a combat turn, an Operative or NPC has two Combat Actions they can perform.
+
+Combat Actions include movement, use of a weapon, using one of their Abilities. A Move action represents up to five seconds of hard running, crawling, climbing or similar movement. Attacking is abstracted to a single roll, representing engaging an adversary with a ranged or close combat weapon and then making a roll using the appropriate skill.
+
+Bonuses can be applied to an attack roll for when the attacker has elected to forfeit one action to aim or focus their attack, if they have an advantageous position or have a target exposed and in the open. Other bonuses include if the target is unaware.
+Penalties are applied if the target is in cover, there is poor visiblity or footing, or if the defender has any particular advantages at not being hurt by an attack.
+
+If an attack is successful, the defender may roll 2d10 at a difficulty based on what worn personal protection they have. If successful, the attack is negated. Some weapons however will overpower personal protection, such as if a modern energy pistol is used against a knight's platemail. If personal protection does not negate the attack, the target of the attack either gains the Physical Impairment state, or is killed outright.
+
+##Status Conditions
+Status Conditions are states in which a character (Operative or NPC) are somehow affected by their environment, circumstances or personal state..
+
+* Physical Impairment - Physical Impairment includes physical exhaustion, wounds or similar ailments. It results in a 1-step Penalty to all rolls involving a major physical component. 
+* Mental Impairment - Mental Impairment includes any loss of concentration, extraordinary stress or concussion that may affect a character's mind. Mental Impairment results in a 1-step Penalty to all rolls involving trained knowledge, concentration, problem solving or social finesse.
+* Sensory Impairment - Sensory Impairment includes blinding, loss of balance, hearing loss and nausea. Sensory Impairment results in a 1-step penalty to all rolls requiring fine motor control, detailed perception and timing.
+* Desync - Desync is a state where a Traveller's existence is at a conflict with local spacetime, resulting in them suffering physical, mental and sensory distress as local space-time attempts to reconcile possible paradox by erasing them. A character can be desynched multiple times. When a desynch occurs, roll on the table below for effects with 1d10.
+1-2 Mental Desync Impairment
+3-4 Physical Desync impairment
+5-6 Sensory Desync Impairment
+7-9 Lose 1 Q-Bit
+10 Roll twice on the Desync Table
+
+Reroll if the character is already suffering from the same Desync Impairment or has no Q-Bits left to lose. Unlike normal Impairments, a Desync Impairment cannot be restored until the character returns to their home Timeframe (abandoning the mission to serve support roles). If a character suffers all three Desync Impairments, they instead are Timekilled.
+
+* Limbo
+A character in Limbo is stuck in a time-frozen state, out of perceptable existence in the current space-time. They can only be retrieved by base and thus Recalled to Headquarters or a Timeship, or be revived by an agent using the Recovery Protocol Ability.
+
+* Timekilled
+A character that is Timekilled has been erased from the main Timeline. Gone. Only the Travellers who came to the same Remote Timeframe as the character will remember anything about them. Even Agency Headquarters will lose records of who was Timekilled when events catch up to them. Also known as Critical Existence Failure.
 
 ##Appendix: Agency Slang and Jargon
+##_Agency Slang_
+**Timekill** - Any intentional erasure of an antagonist from their own timeline, including the past, for the entirety of observable history. Usually achieved by paradox or desynchronization, and prevents retrieval or intervention on behalf of the target.
+
+**Critical Existence Failure** - Total erasure from observable history. The result of Timekill. Also, the collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset.
+
+**Timelock** - Being unable to perform time travel because of retroactive causality. Like the "gun jam" solution to the Grandfather Paradox, encountering Timelock is a form of "time travel jam" which prevents one from encountering paradox. Can occur in the field as equipment failure or occur in a more severe fashion as being retconned out of a mission entirely.
+
+**Retcon** - Retroactive continuity. See "retroactive continuity" in technical terms for more.
+
+**Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
+
+**Reset Button** - See above. The collapse of a timeline resulting from Timekill of the initial Traveller, resulting in total reset. To all observers except the Agents it would appear as if no displacement had occurred at all.
+
+**Chronowake** - An detectable spacetime artifact created when a remote timeline displaces local time. See "Gale-Zemeckis Wavefront" for technical definition.
+
+**Clockblock** - A skillful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Any displacement which negates enemy action by merit of causality engineering rather than Timekill or confrontation.
+
+**Sync** - A shorthand for Causal Synchronization.
+
+**Desync** - Losing your synchronization with the local frame. The result of excessive Timeshift or improper displacement. Agents that become desynced are facing increased chance of paradox.
+
+**Shift** - To perform a Timeshift.
+
+**Split** - An accidental "duplication" of an Agent in a meta-timeframe. No case of Splitting has been officially recorded, but some veteran Agents claim to have observed it in the field. Anecdotal accounts suggest Splitting to to be a result of unstable time loops, and require the Timekill of the duplicate or the original in order to avoid paradox.
+
+**Traveller** - A generic term for any amateur non-Agency individuals involved in time displacement, either intentionally or accidentally. Travellers are usually ill-equipped to handle causality violation and need to be escorted out of Remote Timeframes, but not always. Travellers are referred to in a variety of ways depending on their disposition:
+* **Biff** - A belligerent or antagonistic Traveller, usually going back in time to attain personal advancement. Petty time criminal. Hired thug.
+* **Fry** - An incompetent or accidental Traveller, especially one who requires extraction from messy paradox. 
+* **Peabody** - An investigative Traveller conducting research for academic purposes. Generally refers to one who does so without oversight or control team.
+* **Harvey** - An intentionally disruptive Traveller attempting to alter time to advance a political or national agenda. Also a term for any amateur time assassin.
+* **Sam** - A well intentioned Traveller attempting to alter time to correct "mistakes" in history. Implies a lack of success and little understanding of Order Theory.
+* **Doctor** - An adventure-seeking Traveller. A particularly reckless Sam or Peabody. Also refers to any Traveller who uses time travel to collect romantic partners.
+
+##_Technical Terminology_
+**Causal Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events that have no causal importance are events that do not effect anything besides themselves. The causal unimportance of a black box system, like the Schrodinger's Cat hypothetical, is a good example of desync: because the state of the system cannot be known until it is observed, causal probability allows for either state to be equally as likely in the case of paradox. This is undesirable if you imagine a Schrodinger Time Traveller who does not wish to be "dead" in the event of any minor paradox that is best solved by having had the Time Traveller not exist. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
+
+**Displacement** - The transmission of "information" from one Timeframe to another is called Displacement. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
+
+**Displacer** - The transmitter capable of displacing "information" into Remote Timeframes. These can be huge facilities meant to transport Timeships into the past or the small devices every Agent wears to protect them from shifts in Local Time and enable them to Displace into the past safely. The Displacers used by Agents will nearly always contain an integrated Shifter to allow rapid traversal back and forth along the timeline of the Local Timeframe they have been Displaced to.
+
+**Shifter** - The technology that enables movement, or Timeshift, along a locked Timeline into the future or past of the Local Timeframe. Before a Timeshift may be performed the Shifter must first put down "markers" in the Timeline. This does not alter the Timeframe.
+
+**Timeshift** - The instant traversal of a timeline within a Local Timeframe.  In practical terms Timeshift offers an Agent a small window of time within which they may rewind and repeat actions, make decisions with knowledge of events yet to occur, or prevent their own death as an emergency measure.
+
+**Retroactive Continuity** - An effect of natural paradox resolution on the past and present of a timeline. Also known as retroactive causality or backwards causality. If an Agent encounters an unresolvable paradox they may experience timekill (which is the retroactive erasure of an entity from the timeline of observable history) or they may instead experience timelock (which is the retroactive failure of time travel). Where in timekill an entity is removed entirely, in timelock a new continuity is created to fit the "most probable" outcome to the present. This is similar to the time traveller "gun jam" scenario which resolves a Grandfather Paradox, except can result in a retroactive continuity where the time machine itself "jammed" and the traveller was never able to return to the past at all. The results can be extremely disorienting when the individuals involved have shifters and displacers that enable them to "remember" the old timeline.
+
+**Order Theory** - The field of study concerning the physical determinism of the Universe when viewed from a Meta-Time perspective. Order Theory studies systems of causality with sensitive variables in order to understand the mathematical systems that lead to the robustness of a timeline. Popularly, the predictions of Order Theory are understood to explain why one cannot simply shoot a dictator in order to avert a war, and why certain moments of Spacetime show such resilience and resistance to displacement. The understanding of Order Theory is essential for a proper understanding of time travel.
+
+**Gale-Zemeckis Wavefront** - An observable timelike interference wave created when local time is displaced by a remote timeline. The Gale-Zemeckis Wavefront can be understood as the "echo" of the previous timeline as local and remote times (considered to be in superposition to one another) are brought into destructive synchronization. The resulting decoherence of local time can be observed as the collapse of a Gale-Zemeckis Wavefront, commonly referred to as the "Chronowake" of a displacement event, because the aberrations follow the event and diminish in intensity over time, like the fluid surface of a lake after a boat passes. Once both timelines have achieved an equilibrium there is no fundamental distinction between local and remote time. Temporal intervention is thus impossible, and the previous timeline may be unrecoverable.
+
+**Static Timeframe** - Some moments in a timeline are focal points of causality and it can be extremely difficult, if not functionally impossible, to effect a meaningful alteration of the timeline within that Timeframe. These moments are referred to as Static Timeframes because they appear "fixed" moments in a timeline, like a knot in causality. Travellers will experience much more substantial resistance to change in these Timeframes than in any other. Human-scale examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. True Static Timeframes have such a causal significance that the energy requirements rapidly approach infinite during displacement. Effecting the displacement of a Static Timeframe requires careful work in the distant past of an event, rather than hands-on work within the timeframe.
