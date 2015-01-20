@@ -42,103 +42,103 @@ Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. 
 Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
 
 Attempting a dice roll related to a skill an agent does not have involves a 1-step Penalty.
-One Q-Bit can be spent to add a 1-step bonus to any dice roll, but can only be applied once per roll.
 Attempting a dice roll using a skill results in a dice roll of 2d10 without any inherent bonuses or penalties, though others may be applied based on circumstances making the task unusually easy or unusually hard.
+One Q-Bit can be spent to add a 1-step bonus to a dice roll, but can only be applied once per roll and only if the Operative has a skill or expertise from the same family as the roll being made.
 
 Expertises are like skills, but more advanced. A roll requiring an expertise grants a 1-step bonus. Additionally, when spending a Q-Bit to add a 1-step bonus to other skills of the same category as the expertise, the Operative does not lose the Q-Bit unless the dice roll results in failure.
 
 >Skill List
 >
-*History, Prehistory Era (Pre-2000BC)
-*History, Ancient Era (2000BC to 500AD)
-*History, Postclassical Era (500AD to 1800AD)
-*History, Scientific Era (1800AD to 2030AD)
-*History, Modern Era (2030AD to Present)
-*Region, Americas
-*Region, Eurasia
-*Region, Africa
-*Region, Asia
-*Engineering, Vehicles
-*Engineering, Aerospace
-*Engineering, Industrial
-*Engineering, Chrono
-*Engineering, Device
-*Engineering, Robotics
-*Engineering, Primitive
-*Computers, Modern
-*Computers, Primitive
-*Computers, AI
-*Leadership, Military
-*Leadership, Business
-*Leadership, Political
-*Leadership, Cultural
-*Leadership, Criminal
-*Leadership, Scientific
-*Modern Firearms, Military
-*Modern Firearms, Concealable
-*Modern Firearms, Heavy
-*Modern Firearms, Precision
-*Explosives, Modern
-*Explosives, Primitive
-*Explosives, Ordinance
-*Primitive Ranged, Firearms
-*Primitive Ranged, Bows
-*Primitive Ranged, Thrown
-*Melee Weapons, Modern
-*Melee Weapons, Non-Lethal
-*Melee Weapons, Primitive Techniques
-*Unarmed, Offensive Martial Arts
-*Unarmed, Non-Lethal
-*Unarmed, Historical Martial Arts
-*Science, Physics
-*Science, Chemistry
-*Science, Biology
-*Science, Nanotech
-*Science, Historic
-*Science, Mathematics
-*Science, Space
-*Science, Chrono
-*Science, Medicine
-*Medicine, Modern
-*Medicine, Nanotech
-*Medicine, First Aid
-*Medicine, Primitive
-*Piloting, Vehicle
-*Piloting, Aerospace
-*Piloting, Primitive
-*Psychology, Human
-*Psychology, Alien
-*Psychology, Animal
-*Psychology, Chrono
-*Investigation, Criminal
-*Investigation, Temporal
-*Investigation, Reconstructive
-*Investigation, Data Gathering
-*Investigation, Archeology
-*Navigation, Land
-*Navigation, Sea
-*Navigation, Space
-*Economics, Modern
-*Economics, Historical
-*Economics, Illicit
-*Philosophy, Religion
-*Philosophy, Ancient
-*Philosophy, Esoteric
-*Disguise, Body and Face
-*Disguise, Clothing
-*Disguise, Acting
-*Negotiation, Legal
-*Negotiation, Business
-*Negotiation, Government
-*Negotiation, Criminal
-*Creativity, Literature
-*Creativity, Physical Art
-*Creativity, Illustration
-*Creativity, Musical
-*Survival, Arctic
-*Survival, Barren
-*Survival, Jungle
-*Survival, Space
+* History, Prehistory Era (Pre-2000BC)
+* History, Ancient Era (2000BC to 500AD)
+* History, Postclassical Era (500AD to 1800AD)
+* History, Scientific Era (1800AD to 2030AD)
+* History, Modern Era (2030AD to Present)
+* Region, Americas
+* Region, Eurasia
+* Region, Africa
+* Region, Asia
+* Engineering, Vehicles
+* Engineering, Aerospace
+* Engineering, Industrial
+* Engineering, Chrono
+* Engineering, Device
+* Engineering, Robotics
+* Engineering, Primitive
+* Computers, Modern
+* Computers, Primitive
+* Computers, AI
+* Leadership, Military
+* Leadership, Business
+* Leadership, Political
+* Leadership, Cultural
+* Leadership, Criminal
+* Leadership, Scientific
+* Modern Firearms, Military
+* Modern Firearms, Concealable
+* Modern Firearms, Heavy
+* Modern Firearms, Precision
+* Explosives, Modern
+* Explosives, Primitive
+* Explosives, Ordinance
+* Primitive Ranged, Firearms
+* Primitive Ranged, Bows
+* Primitive Ranged, Thrown
+* Melee Weapons, Modern
+* Melee Weapons, Non-Lethal
+* Melee Weapons, Primitive Techniques
+* Unarmed, Offensive Martial Arts
+* Unarmed, Non-Lethal
+* Unarmed, Historical Martial Arts
+* Science, Physics
+* Science, Chemistry
+* Science, Biology
+* Science, Nanotech
+* Science, Historic
+* Science, Mathematics
+* Science, Space
+* Science, Chrono
+* Science, Medicine
+* Medicine, Modern
+* Medicine, Nanotech
+* Medicine, First Aid
+* Medicine, Primitive
+* Piloting, Vehicle
+* Piloting, Aerospace
+* Piloting, Primitive
+* Psychology, Human
+* Psychology, Alien
+* Psychology, Animal
+* Psychology, Chrono
+* Investigation, Criminal
+* Investigation, Temporal
+* Investigation, Reconstructive
+* Investigation, Data Gathering
+* Investigation, Archeology
+* Navigation, Land
+* Navigation, Sea
+* Navigation, Space
+* Economics, Modern
+* Economics, Historical
+* Economics, Illicit
+* Philosophy, Religion
+* Philosophy, Ancient
+* Philosophy, Esoteric
+* Disguise, Body and Face
+* Disguise, Clothing
+* Disguise, Acting
+* Negotiation, Legal
+* Negotiation, Business
+* Negotiation, Government
+* Negotiation, Criminal
+* Creativity, Literature
+* Creativity, Physical Art
+* Creativity, Illustration
+* Creativity, Musical
+* Survival, Arctic
+* Survival, Barren
+* Survival, Jungle
+* Survival, Space
 
 ##Abilities
 --General abilities
