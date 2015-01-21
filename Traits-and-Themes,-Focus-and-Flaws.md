@@ -1,9 +1,12 @@
 Before we look at character design, let us explore the four mechanical components that make an Operative work. These are Talents, Traits, Flaws and Focus.
 
 #### _Talents and Traits_
-* **Talents** are skills and natural aptitudes. These are like tools in your tool kit. Operatives can improve their Talent Levels or gain new Talents to get better tools for solving problems and resolving conflicts.
+* **Talents** are your skills and natural aptitudes. In the game, these are like the tools in a character tool kit. Operatives rely on their Talents to solve problems and win conflicts. Talents will grow in rating and number aso the game continues 
 
-* **Traits** are defining aspects of your character. These are like special rules that you get to enforce. Operatives can use Traits to their advantage, but will also suffer from them at times. There are no minor Traits in this game, every Trait you have is a major defining characteristic.
+* **Traits** are your defining aspects and iconic features. In the game, these are like your theme music: always there in the background to add your style to the action. Operatives are defined by their major Traits.
+
+
+  also run into situations where their Traits. There are no minor Traits in this game, every Trait you have is a major defining characteristic.
 
 #### _Flaws and Focus_
 * **Flaws** are negative impulses that represent the weaknesses that you have. 
