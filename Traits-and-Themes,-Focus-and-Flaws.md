@@ -8,3 +8,5 @@ Before we look at character design, let us explore the four mechanical component
 
 * **Focus** is a central need or belief that leads you into conflict. In the game, these are like the end goal of a long personal quest. Players choose a Focus in order to tell the Handler what kind of game they want to play. Operatives can be driven to pursue their Focus like an obsession. Focus will change as the character succeeds or fails in their attempts, but an Operative can only have one Focus at a time.
 
+These four components create an interlocking machine of conflict and character growth. 
+
