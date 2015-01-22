@@ -56,10 +56,24 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Setting Examples]]
 * [[Setting Nuts and Bolts]]
 
-## _**Character Creation**_
+## _**Character Components**_
 * [[Character Creation Chapter Overview]]
 * [[Operative Design Basics Review]]
 * [[Traits and Themes, Focus and Flaws]]
+* [[How To Create a Character Basics]]
+* [[Step 0: Choose Name, Human Type and Character Concepts]]
+* [[Step 1: Operative Section]]
+* [[Step 2: Psyche]]
+* [[Step 3: Service Record]]
+* [[Operative Advancement Review]]
+* [[Step 4: Contacts and Opponents]]
+* [[Step 5: Theme]]
+* [[Character Creation Examples]]
+* [[Operative Sheet Assembly Nuts and Bolts]]
+
+## _**Character Creation**_
+* [[Character Creation Chapter Overview]]
+* [[Operative Design Basics Review]]
 * [[How To Create a Character Basics]]
 * [[Step 0: Choose Name, Human Type and Character Concepts]]
 * [[Step 1: Operative Section]]
