@@ -1,0 +1,9 @@
+Operatives grow and develop by engaging in conflict. The bigger the moment of conflict, the greater the potential reward. This is like how other games give rewards or experience for defeating monsters. Big and challenging monsters give better rewards than weak monsters. In those games, if you want a big reward you look for a Dragon or a Dark Lord and stop killing big rats and goblins.
+
+In this game, the Dragon you look for is the big conflict that challenges your character in a dramatic and significant way. Conflicts are always bigger, tougher, and more significant when they are relevant to the personal growth of the hero. Dark Lords and Dragons often represent some dark side of the hero. Defeating such a foe is proving you have grown beyond what they represent.
+
+One of the best ways to set up these significant conflicts is through a good dramatic weakness. Without a good weakness the Dark Lord can only challenge you to a fight. With a good weakness the Dark Lord can force you to make a hard choice between your friends or your mission, lure you into a fight before you are ready, defeat you handily, and then reveal he is your father as a final dramatic consequence.
+
+That is a good example of character development resulting from a hard fought conflict rich with personal and narrative significance. Characters who go through such an important conflict become tougher, more determined, and more resourceful, with bonuses on their sheet to reflect this. Operatives who face such challenges and succeed are also more likely to receive promotions and service awards.
+
+Succeed or fail, players who challenge their characters will see them grow and develop into true heroes.
