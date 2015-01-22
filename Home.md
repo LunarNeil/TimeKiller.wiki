@@ -28,11 +28,11 @@ Operative Design will walk you through the basics of character creation. First y
 * [[How To Play Basics]]
 * [[What You Need To Play Basics]]
 * [[Operative Design Basics]]
+* [[Operative Advancement Basics]]
 * [[Operative Character Sheet Breakdown]]
 * [[Conflict Resolution Basics]]
 * [[Time Travel Basics]]
 * [[Mission Profile Basics]]
-* [[Operative Advancement Basics]]
 * [[Quantum Dice Basics]]
 * [[Game Book Chapters Breakdown]]
 
