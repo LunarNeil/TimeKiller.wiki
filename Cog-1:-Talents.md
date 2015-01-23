@@ -1,4 +1,8 @@
-Talents are notable skills or natural aptitudes. These abilities improve with time and effort, and Operatives can learn new skills as well. Talents are most commonly referenced in Conflict Resolution, where they effect the dice  being used.
+Talents are notable skills or natural aptitudes. Operatives have their Talents rated for proficiency. Higher ratings imply a greater degree of ability. 
+
+Operatives may apply each Talent toward appropriate tasks, with the Handler having final authority on the relevancy of a Talent to the task at hand. 
+
+Talents are most commonly referenced in Conflict Resolution, where they effect the dice being used. Talent Ratings equal the benefit they provide in Conflict Resolution. 
 
 Operatives that lack a Talent are not incapable of attempting a related task, they merely display an unremarkable level of ability. Talents are only listed when they are significant, so even a minor talent should be interpreted as markedly better than average.  
 
