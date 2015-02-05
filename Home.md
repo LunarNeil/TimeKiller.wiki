@@ -252,7 +252,7 @@ Operative Design will walk you through the basics of character creation. First y
 * [[The Void Review]]
 * [[Humans, Transhumans, Non-Human Sophonts]]
 * [[How To Make First Contact]]
-* [[Alien 1: Nuked]]
+* [[Alien 1: Nuked Kilrathi]]
 * [[Alien 2: Penguin People]]
 * [[Alien 3: Scanner Probes]]
 * [[Alien 4: Old Monsters]]
