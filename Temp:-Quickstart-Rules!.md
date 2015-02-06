@@ -2,9 +2,11 @@
 
 The Office of Strategic Chronology represents the best hope for the trillions of humans seeking a safe and peaceful coexistence with the cosmos. Only the smallest fraction of those we defend will ever know of our existence. Most of those few can be found working for the Office itself, providing aid and assistance across the far reaches of space, and conducting peaceful missions of discovery through time.
 
-This is our mission.
+This is our mission. When something goes wrong, when tragedy strikes, when all hope is gone, the Operatives are the last line of defense. 
 
-When something goes wrong, when tragedy strikes, when all hope is gone, the Operatives are the last line of defense. At least, that's what the brochure says.
+At least, that's what the brochure says. In practice, space-time is a lot more robust than one might expect. It's almost certainly established fact that the Timeline has already been irrevocably damaged at multiple points in the past. Be it the rogue dinosaur incident in Qin China, the unexpected breakdown of the Soviet Union in 2033, or the Introduction of New Coke, the Agency isn't omnipotent or even entirely benevolent.
+
+Loose cannon agents, personal agendas, rivalries, and even deep set personal deficiencies means that the Agency doesn't care how a job gets done or what the agents do... only that headquarters still exists in the morning, and the funding comes in.
 
 ##Setting
 
@@ -245,7 +247,7 @@ Special Abilities are only available to certain agents of specific clearances an
 #
 
 > Clockstopper - Code G, A
-* Freeze time for 1 turn. Affects User only.
+* Freeze time for all other individuals for the following turn, except for the user of this ability. The user can affect objects or individuals in the meanwhile. Requires 1 Q-Bit to activate.
 
 #
 
@@ -304,7 +306,7 @@ Reroll if the character is already suffering from the same Desync Impairment or 
 #
 
 > Timekilled
-* A character that is Timekilled has been erased from the main Timeline. Gone. Only the Travellers who came to the same Remote Timeframe as the character will remember anything about them. Even Agency Headquarters will lose records of who was Timekilled when events catch up to them. Also known as Critical Existence Failure.
+* A character that is Timekilled has been erased from the main Timeline. Gone. Only the Travellers who came to the same Remote Timeframe as the character will remember anything about their existence. Even Agency Headquarters will lose records of who was Timekilled when events catch up to them. Also known as Critical Existence Failure.
 
 #
 
@@ -316,11 +318,9 @@ Reroll if the character is already suffering from the same Desync Impairment or 
 
 **Timelock** - Being unable to perform time travel because of retroactive causality. Like the "gun jam" solution to the Grandfather Paradox, encountering Timelock is a form of "time travel jam" which prevents one from encountering paradox. Can occur in the field as equipment failure or occur in a more severe fashion as being retconned out of a mission entirely.
 
-**Retcon** - Retroactive continuity. See "retroactive continuity" in technical terms for more.
-
 **Cosmos** - The universe and rules of time in a personified context. "The will of the Cosmos" is an example of usage. Generally used as short-hand for frustrating self-correcting causality that can be interpreted as conscious interference.
 
-**Chronowake** - An detectable spacetime artifact created when a remote timeline displaces local time. See "Gale-Zemeckis Wavefront" for technical definition.
+**Chronowake** - An detectable spacetime artifact created when a remote timeline displaces local time. Used to predict scope of timeline changes, and estimated local time until changes become permanent. See "Gale-Zemeckis Wavefront" for technical definition.
 
 **Clockblock** - A skillful intervention which results in failure for the antagonist target, especially when it results in a "Reset Button" resolution. Any displacement which negates enemy action by merit of causality engineering rather than Timekill or confrontation.
 
@@ -340,7 +340,7 @@ Reroll if the character is already suffering from the same Desync Impairment or 
 * **Sam** - A well intentioned Traveller attempting to alter time to correct "mistakes" in history. Implies a lack of success and little understanding of Order Theory.
 * **Doctor** - An adventure-seeking Traveller. A particularly reckless Sam or Peabody. Also refers to any Traveller who uses time travel to collect romantic partners.
 
-##_Technical Terminology_
+##_Technical Terminology_ 
 **Causal Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events that have no causal importance are events that do not effect anything besides themselves. The causal unimportance of a black box system, like the Schrodinger's Cat hypothetical, is a good example of desync: because the state of the system cannot be known until it is observed, causal probability allows for either state to be equally as likely in the case of paradox. This is undesirable if you imagine a Schrodinger Time Traveller who does not wish to be "dead" in the event of any minor paradox that is best solved by having had the Time Traveller not exist. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
 
 **Displacement** - The transmission of "information" from one Timeframe to another is called Displacement. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
