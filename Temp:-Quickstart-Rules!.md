@@ -61,6 +61,7 @@ Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. 
 * Section B - Code Blue - Investigators, Science Officers
 * Section V - Code Violet - Diplomats, Contact Officers
 * Section X - Code Black - Assassins, Espionage Officers
+* Section C - Code Cerulean - Accountants, Facilities, Analysts, Office/Support Staff
 
 ##Skills and Expertise
 Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
