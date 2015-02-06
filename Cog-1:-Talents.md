@@ -1,6 +1,8 @@
 Talents are you notable skills or natural aptitudes. These are the simplest description of what your character does and cares about. As a well trained professional, Operatives are required to maintain a certain level of skill in their own area of expertise, and are monitored for improvement over the course of their career. As individuals, an Operative will also have a number of Talents that they have developed on their own or simply have a remarkable natural aptitude for.
 
-Operatives have their Talents rated for proficiency. Higher ratings imply a greater degree of ability than lower rated Talents, but any Talent rating implies some ability above the average level of their own time. Operatives without a Talent rating are assumed to perform those tasks as well as the average individual from their era. Players may use a high Talent Rating to justify more elaborate scene characterization or use a low one to call for something simple.
+Operatives have their Talents rated for proficiency. Higher ratings imply a greater degree of ability than lower rated Talents, but any Talent rating implies some ability above the average level of their own time.
+
+Operatives without a Talent rating are assumed to perform those tasks as well as the average individual from their era. Players may use a high Talent Rating to justify more elaborate scene characterization or use a low one to call for something simple.
 
 Talent Ratings also determine the size of dice pool used during Conflict Resolution. Handlers will have final say on which Talents are appropriate for the task at hand. Operatives are encouraged to find creative solutions compatible with their Talents rather than attempt to use Talents in an inappropriate manner just because they are your strongest skills.
 
