@@ -67,6 +67,7 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Operative Advancement Review]]
 * [[Cog 5: Opponents and Contacts]]
 * [[Cog 6: Theme]]
+* [[Cog 7: Obligations]]
 * [[Character Components Examples]]
 * [[Character Components Nuts and Bolts]]
 
