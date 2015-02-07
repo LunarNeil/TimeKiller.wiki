@@ -2,7 +2,7 @@ Talents are you notable skills or natural aptitudes. These are the simplest desc
 
 Operatives have their Talents rated for proficiency. Higher ratings imply a greater degree of ability than lower rated Talents, but any Talent rating implies some ability above the average level of their own time. Operatives without a Talent rating are assumed to perform those tasks as well as the average individual from their era. 
 
-_**Scene Crafting:_ Players may call on a high Talent Rating to add related details to the scene. These additional scene details can be used as hooks for roleplaying or for any Conflict Resolution that follows. This may be interpreted as each Operative picking up on details that only matter to them. 
+_**Scene Crafting:**_ Players may call on a high Talent Rating to add related details to the scene. These additional scene details can be used as hooks for roleplaying or for any Conflict Resolution that follows. This may be interpreted as each Operative picking up on details that only matter to them. 
 
 _**Conflict Resolution:**_  Talent Ratings determine the size of dice pools used during Conflict Resolution and other contests. Handlers can either challenge a specific Talent or prompt them to find their own solution to the task at hand. Players are encouraged to find creative solutions compatible with their Talents.
 
