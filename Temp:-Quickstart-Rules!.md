@@ -236,7 +236,7 @@ Special Abilities are only available to certain agents of specific clearances an
 
 #
 
-> Calculate Future - Code A, O, B
+> Calculate Future - Code A, O, B, C
 * Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
 
 #
@@ -263,6 +263,21 @@ Special Abilities are only available to certain agents of specific clearances an
 
 > Recovery Protocol - Code G, B
 * Restores an Operative from a Limbo condition. Requires 5 minutes and 1 Q-Bit from either the user or the Operative being affected by Recovery Protocol. The Operative must roll a dice test vs 11 or be affected by Desync.
+
+#
+
+> Temporal Accounting - Code C
+* The user conducts projections of statistical impact of a particular event over the course of ten minutes. The projection becomes more accurate over time. This can be used to accurately predict a company's finances after a major event, or the stock market.
+
+#
+
+> Loophole - Code C
+* Using detailed micro-infodumps, the user can find a loophole in almost any codified ruleset within minutes of examination. The nature of the loophole may be explicit, or it may be a point of ambiguity depending on how extreme of a legal or contractual exemption the user is attempting.
+
+#
+
+> Postcognitive Requisition - Code C
+* The user was able to leave a requisition request in a manner as to have indeterminate quantum properties to those not on the main timeline. Thus, he or she is able to bring a black box with them on the mission. Within the box, at the time of opening, will be an object extremely relevant to the current situation. Only one Postcognitive Requisition may be brought per mission per user.
 
 #
 
@@ -341,20 +356,4 @@ Reroll if the character is already suffering from the same Desync Impairment or 
 * **Doctor** - An adventure-seeking Traveller. A particularly reckless Sam or Peabody. Also refers to any Traveller who uses time travel to collect romantic partners.
 
 ##_Technical Terminology_ 
-**Causal Synchronization** - The causal importance of an event or entity to Meta-Time is called Synchronization. Events that have no causal importance are events that do not effect anything besides themselves. The causal unimportance of a black box system, like the Schrodinger's Cat hypothetical, is a good example of desync: because the state of the system cannot be known until it is observed, causal probability allows for either state to be equally as likely in the case of paradox. This is undesirable if you imagine a Schrodinger Time Traveller who does not wish to be "dead" in the event of any minor paradox that is best solved by having had the Time Traveller not exist. Events and entities in their home timeframe are considered to be perfectly in sync. Time Travellers in a remote timeframe risk de-sync because of their causal unimportance and improbability. High levels of desync make an Agent vulnerable to Timekill in the case of paradox and lower their overall displacement capability.
-
-**Displacement** - The transmission of "information" from one Timeframe to another is called Displacement. This is what safe "Time Travel" generally consists of: the physical information (body and mind) of a Time Traveller is displaced from their Home Timeframe to a Remote Timeframe where they can effect changes in the relative past. Displacement cannot transmit information into the relative future, which includes the Home Timeframe, and so a Time Traveller will need other means of transportation in order to make a safe return trip. This important technical term can confuse rookie Travellers because it treats the concept of time, place, and action as expressions of the same system within a 4D coordinate spacetime.
-
-**Displacer** - The transmitter capable of displacing "information" into Remote Timeframes. These can be huge facilities meant to transport Timeships into the past or the small devices every Agent wears to protect them from shifts in Local Time and enable them to Displace into the past safely. The Displacers used by Agents will nearly always contain an integrated Shifter to allow rapid traversal back and forth along the timeline of the Local Timeframe they have been Displaced to.
-
-**Shifter** - The technology that enables movement, or Timeshift, along a locked Timeline into the future or past of the Local Timeframe. Before a Timeshift may be performed the Shifter must first put down "markers" in the Timeline. This does not alter the Timeframe.
-
-**Timeshift** - The instant traversal of a timeline within a Local Timeframe.  In practical terms Timeshift offers an Agent a small window of time within which they may rewind and repeat actions, make decisions with knowledge of events yet to occur, or prevent their own death as an emergency measure.
-
-**Retroactive Continuity** - An effect of natural paradox resolution on the past and present of a timeline. Also known as retroactive causality or backwards causality. If an Agent encounters an unresolvable paradox they may experience timekill (which is the retroactive erasure of an entity from the timeline of observable history) or they may instead experience timelock (which is the retroactive failure of time travel). Where in timekill an entity is removed entirely, in timelock a new continuity is created to fit the "most probable" outcome to the present. This is similar to the time traveller "gun jam" scenario which resolves a Grandfather Paradox, except can result in a retroactive continuity where the time machine itself "jammed" and the traveller was never able to return to the past at all. The results can be extremely disorienting when the individuals involved have shifters and displacers that enable them to "remember" the old timeline.
-
-**Order Theory** - The field of study concerning the physical determinism of the Universe when viewed from a Meta-Time perspective. Order Theory studies systems of causality with sensitive variables in order to understand the mathematical systems that lead to the robustness of a timeline. Popularly, the predictions of Order Theory are understood to explain why one cannot simply shoot a dictator in order to avert a war, and why certain moments of Spacetime show such resilience and resistance to displacement. The understanding of Order Theory is essential for a proper understanding of time travel.
-
-**Gale-Zemeckis Wavefront** - An observable timelike interference wave created when local time is displaced by a remote timeline. The Gale-Zemeckis Wavefront can be understood as the "echo" of the previous timeline as local and remote times (considered to be in superposition to one another) are brought into destructive synchronization. The resulting decoherence of local time can be observed as the collapse of a Gale-Zemeckis Wavefront, commonly referred to as the "Chronowake" of a displacement event, because the aberrations follow the event and diminish in intensity over time, like the fluid surface of a lake after a boat passes. Once both timelines have achieved an equilibrium there is no fundamental distinction between local and remote time. Temporal intervention is thus impossible, and the previous timeline may be unrecoverable.
-
-**Static Timeframe** - Some moments in a timeline are focal points of causality and it can be extremely difficult, if not functionally impossible, to effect a meaningful alteration of the timeline within that Timeframe. These moments are referred to as Static Timeframes because they appear "fixed" moments in a timeline, like a knot in causality. Travellers will experience much more substantial resistance to change in these Timeframes than in any other. Human-scale examples include the formation of important countries, discovery of world-changing technologies, or beginning of major wars. True Static Timeframes have such a causal significance that the energy requirements rapidly approach infinite during displacement. Effecting the displacement of a Static Timeframe requires careful work in the distant past of an event, rather than hands-on work within the timeframe.
+<Removed due to extreme verbiosity>
