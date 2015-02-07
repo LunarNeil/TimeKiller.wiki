@@ -56,14 +56,14 @@ Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. 
 
 ### Agency Sections for Field Operatives
 * Section W - Code White - Agents, Intelligence Officers
-* Section R - Code Red - Soldiers, Tactical Officers
-* Section A - Code Amber - Theoreticians, Chronotechnical Officers
-* Section O - Code Gold - Tacticians, Command Officers
-* Section G - Code Green - Mechanics, Engineering Officers
+* Section R - Code Red - Soldiers, Combat Officers
+* Section A - Code Amber - Theoreticians, Chronotechnical Experts
+* Section O - Code Gold - Tacticians, Field Commanders
+* Section G - Code Green - Mechanics, Engineering Specialists
 * Section B - Code Blue - Investigators, Science Officers
 * Section V - Code Violet - Diplomats, Contact Officers
-* Section X - Code Black - Assassins, Espionage Officers
-* Section C - Code Cerulean - Accountants, Facilities, Analysts, Office/Support Staff
+* Section X - Code Black - Assassins, Black Operations
+* Section C - Code Cerulean - Analysts, Office/Support Staff
 
 ##Skills and Expertise
 Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
