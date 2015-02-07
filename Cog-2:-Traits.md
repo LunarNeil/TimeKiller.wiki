@@ -2,7 +2,7 @@ Traits are your defining characteristics. These are a description of who your ch
 
 Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
 
-Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when their actions reinforce their Traits, something which is both useful and dangerous if those Traits can get them into trouble.
+_**Scene Crafting:**_ Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when their actions reinforce their Traits, something which is both useful and dangerous if those Traits can get them into trouble.
 
 _**Conflict Resolution:**_ Traits are not normally part of Conflict Resolution because Traits are normally not subject to contest. Players may still work to leverage their Traits to try and gain an advantage, but no mechanic exists to assess a bonus in this case, it is entirely up to the Handler.
 
