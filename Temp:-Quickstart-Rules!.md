@@ -236,8 +236,8 @@ Special Abilities are only available to certain agents of specific clearances an
 
 #
 
-> Calculate Future - Code A, O, B, C
-* Calculates the course of events currently in motion, and their chronological impact all up until the Traveller's Home Timeframe in rough detail. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
+> Calculate Future - Code A, O, B
+* Calculates the course of events currently in motion, and their very rough chronological impact all up until the Traveller's Home Timeframe. Takes approximately 5 minutes for the first report, and increasing detail for up to one day. By spending 1 Q-Bit, a user may instead program a 'what-if' question, and receive projected results of what would happen. All results vary in accuracy from 80 to 95% likelihood of occurance.
 
 #
 
@@ -267,7 +267,7 @@ Special Abilities are only available to certain agents of specific clearances an
 #
 
 > Temporal Accounting - Code C
-* The user conducts projections of statistical impact of a particular event over the course of ten minutes. The projection becomes more accurate over time. This can be used to accurately predict a company's finances after a major event, or the stock market.
+* The user conducts projections of statistical impact of a particular event or potential choice over the course of ten minutes. The projection becomes more accurate over time. This can be used to accurately predict a company's finances after a major event, population numbers, or the stock market. Can also be used to look 'backwards' in time to determine what caused a current economic or statistical state. Requires one Q-Bit to activate.
 
 #
 
