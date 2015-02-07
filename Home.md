@@ -56,9 +56,10 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Setting Examples]]
 * [[Setting Nuts and Bolts]]
 
-## _**Character Components**_
-* [[Character Components Chapter Overview]]
+## _**Character Creation**_
+* [[Character Creation Chapter Overview]]
 * [[Operative Character Sheet Breakdown Review]]
+* [[Operative Design Basics Review]]
 * [[Traits and Themes, Focus and Flaws]]
 * [[Cog 1: Talents]]
 * [[Cog 2: Traits]]
@@ -68,12 +69,6 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Cog 5: Opponents and Contacts]]
 * [[Cog 6: Theme]]
 * [[Cog 7: Obligations]]
-* [[Character Components Examples]]
-* [[Character Components Nuts and Bolts]]
-
-## _**Character Creation**_
-* [[Character Creation Chapter Overview]]
-* [[Operative Design Basics Review]]
 * [[How To Create a Character Basics]]
 * [[Step 0: Choose Name, Human Type and Character Concepts]]
 * [[Step 1: Operative Section]]
@@ -84,6 +79,15 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Step 5: Theme]]
 * [[Character Creation Examples]]
 * [[Operative Sheet Assembly Nuts and Bolts]]
+
+## _**Character Components**_
+* [[Character Components Chapter Overview]]
+* [[Component List: Human Types]]
+* [[Component List: Operative Sections]]
+* [[Component List: Psychological Evaluations]]
+* [[Component List: Service Records]]
+* [[Character Components Examples]]
+* [[Character Components Nuts and Bolts]]
 
 ## _**Challenges and Obstacles**_
 * [[Challenges and Obstacles Chapter Overview]]
