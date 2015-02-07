@@ -1,6 +1,12 @@
 Traits are your defining characteristics. These are a description of who your character seems to be according to the way they normally act and present themselves. This first impression perspective is often misleading in real life, but within fiction a character will often communicate a great deal through presentation and performance. This is even true when the intention is to mislead the audience by displaying Traits that do not reflect the real nature or intentions of the character.
 
-Operatives have their Talents rated for proficiency. Higher ratings imply a greater degree of ability than lower rated Talents, but any Talent rating implies some ability above the average level of their own time. Operatives without a Talent rating are assumed to perform those tasks as well as the average individual from their era. Players may use a high Talent Rating to justify more elaborate scene characterization or use a low one to call for something simple.
+Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
+
+Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when performing actions that reinforce their Traits, which can be both useful and dangerous if that Trait expresses something negative that the character wishes to move past.
+
+Traits are not normally part of Conflict Resolution because Traits are normally not subject to contest. Players may still work to leverage their Traits to try and gain an advantage, but no mechanic exists to assess a bonus in this case, it is entirely up to the Handler.
+
+The one major exception to this guideline appears when you consider an enemy who knows how to manipulate the Traits of the Operatives to their own advantage, forcing the Operative to struggle against their own nature. The player will never be forced to push their Operative into stupid situations, but they may be 
 
 Talent Ratings also determine the size of dice pool used during Conflict Resolution. Handlers will have final say on which Talents are appropriate for the task at hand. Operatives are encouraged to find creative solutions compatible with their Talents rather than attempt to use Talents in an inappropriate manner just because they are your strongest skills.
 
