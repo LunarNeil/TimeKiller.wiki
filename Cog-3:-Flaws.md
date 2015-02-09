@@ -1,9 +1,8 @@
-Flaws are your core moral or psychological weaknesses. These are a description of which ways the player thinks their character needs to improve.
+Flaws are your core moral or psychological weaknesses. These are the internal battles your character must fight before they can achieve their goals. Flaws are not disadvantages in the normal gaming sense of the word. Operatives with obvious issues that interfere with their duties would not be asked to go on important missions. Flaws are weaknesses because in certain situations your character becomes destructive to themselves or other people.
 
-Flaws are rarely visible at first, and may only become apparent as the character makes bad choices and hurt the people they care about.
+Flaws sound like bad things to have, but they are actually the most important and interesting elements of a strong character. Flaws drive the action and create the impetus for character growth to come. Antagonists are often an expression of the Flaws of the character. Conflicts can also be seen as metaphorical battles over an internal weakness. Players should therefore not think of Flaws as a handicap, but as a personal quest, almost like a code of honor, that tempts you into situations that a normal individual would shy away from.
 
-
-These are a description of who your character appears to be according to the way they normally act and present themselves. This first impression perspective is often misleading in real life, but within fiction a character will communicate a great deal through presentation and performance. This is even true when the intention is to mislead the audience by displaying Traits that do not reflect the real nature or intentions of the character.
+This does not mean an Operative will flaunt their moral weaknesses, just that a player should choose them with the deliberate intent of laying a dramatic foundation for future events. Flaws are rarely visible at first, and may only become apparent to others as the character makes choices which hurt the group. Give your Handler time to bring your Flaws out and make good stories out of them.
 
 Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
 
@@ -13,4 +12,4 @@ _**Conflict Resolution:**_ Traits are not normally part of Conflict Resolution b
 
 The one major exception is when the Trait pulls the Operative in the wrong direction. Some situations and some especially clever enemies will exploit the Traits of the character, forcing the player to go along with it or resolve this struggle as a contest against themselves.
 
-_**Character Generation:**_ Operatives will not be assigned Traits during character generation, but players will be allowed to assign several during their Trial Period. Players will follow all the normal character advancement rules for these starting Traits.
+_**Character Generation:**_ Players should choose Flaws which are fun to play and interesting to overcome. Flaws that are no fun to play will make you miserable. Flaws that are more fun to have than leave behind will not lead to much character growth.
