@@ -1,4 +1,4 @@
-Let us briefly define the big four mechanical components that make an Operative work. These are Talents, Traits, Flaws and Focus.
+Let us briefly define the big four mechanical components that make an Operative work. These are Talents, Traits, and Flaws.
 
 * **Talents** are your skills and natural aptitudes. In the game, these are like the tools in a character tool kit. Like the skills in other games, your Talents can improve over time. Operatives rely on their Talent levels to solve problems and succeed in conflicts. Talents of any level represent a significant proficiency above the norm. 
 
