@@ -1,0 +1,9 @@
+Let us briefly define the big four mechanical components that make an Operative work. These are Talents, Traits, Flaws and Focus.
+
+* **Talents** are your skills and natural aptitudes. In the game, these are like the tools in a character tool kit. Like the skills in other games, your Talents can improve over time. Operatives rely on their Talent levels to solve problems and succeed in conflicts. Talents of any level represent a significant proficiency above the norm. 
+
+* **Traits** are your defining characteristics. In the game, these are like a mask or costume you wear. Traits can be extremely potent tools when relevant to the situation. Operatives are perceived by others according to the Traits they embody. Traits can be gained or lost as the character develops, but only with great effort and the approval of the group.
+
+* **Flaws** are your core moral or psychological weaknesses. In the game, these are like a long personal quest full of twists and turns. Struggling along this quest, and sometimes failing, will drive the action and frame your major moments of character growth. Flaws are actually the most important component of a character because they propel the character into dangerous and dubious circumstances. Players will choose a Flaw in order to tell the Handler what kind of game they want to play. Flaws can be overcome with effort and may change over time as the character changes and grows.
+
+These three components are the machinery that drive Operatives into dramatic conflicts with the potential for character growth. Next up we will examine each component in depth, see the theory and mechanics behind them, and learn how to pick the right components for our concept during character creation.
