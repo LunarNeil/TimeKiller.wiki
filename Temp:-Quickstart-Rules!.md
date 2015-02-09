@@ -2,7 +2,7 @@
 
 The Office of Strategic Chronology represents the best hope for the trillions of humans seeking a safe and peaceful coexistence with the cosmos. Only the smallest fraction of those we defend will ever know of our existence. Most of those few can be found working for the Office itself, providing aid and assistance across the far reaches of space, and conducting peaceful missions of discovery through time.
 
-This is our mission. When something goes wrong, when tragedy strikes, when all hope is gone, the Operatives are the last line of defense. 
+This is our mission. When something goes wrong, when tragedy strikes, when all hope is gone, the Agency's Operatives are the last line of defense. 
 
 At least, that's what the brochure says. In practice, space-time is a lot more robust than one might expect. It's almost certainly established fact that the Timeline has already been irrevocably damaged at multiple points in the past. Be it the rogue dinosaur incident in Qin China, the unexpected breakdown of the Soviet Union in 2033, or the Introduction of New Coke, the Agency isn't omnipotent or even entirely benevolent.
 
@@ -66,13 +66,13 @@ Additionally, an Operative has a default value of 5 of Quantum Bits, or Q-Bits. 
 * Section C - Code Cerulean - Analysts, Office/Support Staff
 
 ##Skills and Expertise
-Each Operative has a number of skills and expertises, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertises granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertises. 
+Each Operative has a number of skills and expertise, which are general areas of training that define what the Operative is qualified in. Outside of skills and expertise granted by an Operative's Psych, Section and Service Record, each Operative can select 5 additional skills and 2 expertise. 
 
 Attempting a dice roll related to a skill an agent does not have involves a 1-step Penalty.
 Attempting a dice roll using a skill results in a dice roll of 2d10 without any inherent bonuses or penalties, though others may be applied based on circumstances making the task unusually easy or unusually hard.
 One Q-Bit can be spent to add a 1-step bonus to a dice roll, but can only be applied once per roll and only if the Operative has a skill or expertise from the same family as the roll being made.
 
-Expertises are like skills, but more advanced. A roll requiring an expertise grants a 1-step bonus. Additionally, when spending a Q-Bit to add a 1-step bonus to other skills of the same category as the expertise, the Operative does not lose the Q-Bit unless the dice roll results in failure.
+Expertise are like skills, but more advanced. A roll requiring an expertise grants a 1-step bonus. Additionally, when spending a Q-Bit to add a 1-step bonus to other skills of the same category as the expertise, the Operative does not lose the Q-Bit unless the dice roll results in failure.
 
 >Skill List
 >
@@ -169,6 +169,9 @@ Expertises are like skills, but more advanced. A roll requiring an expertise gra
 
 ##Abilities
 Abilities are special actions that an Operative can take, or modifications of their normal capabilities. Sometimes they have a cost or special conditions to activate. Common Abilities are available to all Operatives, while others are only available to Operatives of a specific clearance, section, psych or service history.
+
+See: https://docs.google.com/spreadsheets/d/1K6D8QF4I0mcfOM6L3DwsVWQKCxYv7a5A0t34cQM2bUo/edit#gid=1846646138
+[[Deprecated: Earlier draft, Abilities]]
 
 > Common Ability - Timeshift
 * A timeshift is a basic, short-distance jump in time. It sends a user back or forward up to one day per use normally. An entire party can synchronize their equipment to timeshift up to one year in a single jump.
