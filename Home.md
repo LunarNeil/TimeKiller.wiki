@@ -60,7 +60,7 @@ Operative Design will walk you through the basics of character creation. First y
 * [[Character Creation Chapter Overview]]
 * [[Operative Character Sheet Breakdown Review]]
 * [[Operative Design Basics Review]]
-* [[Traits and Themes, Focus and Flaws]]
+* [[Traits, Themes, and Flaws]]
 * [[Cog 1: Talents]]
 * [[Cog 2: Traits]]
 * [[Cog 3: Flaws]]
