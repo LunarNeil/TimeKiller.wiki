@@ -12,4 +12,4 @@ _**Conflict Resolution:**_ Traits are not normally part of Conflict Resolution b
 
 The one major exception is when the Trait pulls the Operative in the wrong direction. Some situations and some especially clever enemies will exploit the Traits of the character, forcing the player to go along with it or resolve this struggle as a contest against themselves.
 
-_**Character Generation:**_ Players should choose Flaws which are fun to play and interesting to overcome. Flaws that are no fun to play will make you miserable. Flaws that are more fun to have than leave behind will not lead to much character growth.
+_**Character Generation:**_ Players will not choose Flaws until they end their Trial Period. Players should choose Flaws which are fun to play and interesting to overcome. Flaws that are no fun to play will make you miserable. Flaws that are more fun to have than leave behind will not lead to much character growth.
