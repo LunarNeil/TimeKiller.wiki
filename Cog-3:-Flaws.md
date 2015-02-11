@@ -4,8 +4,6 @@ Flaws sound like bad things to have, but they are actually the most important an
 
 This does not mean an Operative will flaunt their moral weaknesses, just that a player should choose them with the deliberate intent of laying a dramatic foundation for future events. Flaws are rarely visible at first, and may only become apparent to others as the character makes choices which hurt the group. Give your Handler time to bring your Flaws out and make good stories out of them.
 
-Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
-
 _**Scene Crafting:**_ Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when their actions reinforce their Traits, something which is both useful and dangerous if those Traits can get them into trouble.
 
 _**Conflict Resolution:**_ Traits are not normally part of Conflict Resolution because Traits are normally not subject to contest. Players may still work to leverage their Traits to try and gain an advantage, but no mechanic exists to assess a bonus in this case, it is entirely up to the Handler.
