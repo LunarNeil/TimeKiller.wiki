@@ -2,13 +2,6 @@
 
 When something goes terribly wrong, when tragedy strikes the universe, when all hope is lost but one, the Operatives of the Office of Strategic Chronology are humanity's last line of defense.
 
-The Office of Strategic Chronology represents the best hope for the trillions of humans seeking a safe and peaceful coexistence with the cosmos. Only the smallest fraction of those we defend will ever know of our existence. Most of those few can be found working for the Office itself, providing aid and assistance across the far reaches of space, and conducting peaceful missions of discovery through time.
-
-((Putting together a new Operative is fast because most of the important stuff happens during the game. In fact, the last two steps of Character Creation are only reached during play. 
-
-Operative Design will walk you through the basics of character creation. First you will choose a Section, which defines what role you serve in the Office of Strategic Chronology. Second you create a Psyche based upon the interesting values, beliefs and faults of your character. Third you assemble a rough Service Record for your Operative, containing an overview of their past deeds and major motivations.))
-
-
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
 * [[Temp: Adventure Ideas!]]
