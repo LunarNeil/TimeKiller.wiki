@@ -42,7 +42,7 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 > _Internal Security and Temporal Misconduct Officers, they keep a watchful eye on the behavior of Operatives and Office staff. Gray Section is not a good choice for time travel operations, but can make for interesting "hard boiled detective" drama in a mystery campaign looking to emulate Blade Runner or Minority Report._
 
 #### **[[Section Z: Clear]]**
-> _Management and The Powers That Be, they work from behind the scenes to maintain a tight grip on humanity's past, present, and future. Clear Section is not never good for player characters, and should hardly even be mentioned outside references to Management as a euphemism for the invisible control structure of the Office._
+> _Management and The Powers That Be, they work from behind the scenes to maintain a tight grip on humanity's past, present, and future. Clear Section is never good for player characters, and should hardly even be mentioned outside references to Management as a euphemism for the invisible control structure of the Office._
 
 ## _Operative Assessment: Psyche_
 Psychological Evaluations are a mandatory screening procedure for all Operatives entering the field. The results of this exhaustive evaluation will reveal the core psychological conflict of your character, as well as several minor character traits that may develop with time in the field. These traits will include strengths to be relied upon and weaknesses to be struggled against. The Psyche choice you make will lay the foundation for dramatic emotional and moral conflicts in the future.
