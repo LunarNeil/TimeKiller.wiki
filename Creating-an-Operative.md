@@ -41,8 +41,6 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 #### **[[Section Y: Gray]]**
 > _Internal Security and Temporal Misconduct Officers, they keep a watchful eye on the behavior of Operatives and Office staff. Gray Section is not a good choice for time travel operations, but can make for interesting "hard boiled detective" drama in a mystery campaign looking to emulate Blade Runner or Minority Report._
 
-> _Internal Affairs and Security Officers, they are watchdogs of the rules and ethical principles that govern the Office's operations. These are classic cops and guardians of order, enforcing the law and investigating potential misconduct. These characters should not be brought into normal campaigns, but if the group agrees, may be an excellent choice for science fiction mystery campaigns. They are capable investigators and combatants, but their focus is strictly upon enforcing breaches to the governing principles of the Office, so they tend to see people at their worst, and end up questioning the motives of everyone... even themselves._
-
 ## _Operative Assessment: Psyche_
 Psychological Evaluations are a mandatory screening procedure for all Operatives entering the field. The results of this exhaustive evaluation will reveal the core psychological conflict of your character, as well as several minor character traits that may develop with time in the field. These traits will include strengths to be relied upon and weaknesses to be struggled against. The Psyche choice you make will lay the foundation for dramatic emotional and moral conflicts in the future.
 
