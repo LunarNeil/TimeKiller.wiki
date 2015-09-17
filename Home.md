@@ -1,6 +1,6 @@
 [[Game Rule Schrodinger Box]]
 
->> When something goes terribly wrong, when tragedy strikes the universe, when all hope is lost but one, the Operatives of the Office of Strategic Chronology are humanity's last line of defense.
+> When something goes terribly wrong, when tragedy strikes the universe, when all hope is lost but one, the Operatives of the Office of Strategic Chronology are humanity's last line of defense.
 
 #### _"We only kill unimportant people."_
 * [[Designer misc. Notes]]
