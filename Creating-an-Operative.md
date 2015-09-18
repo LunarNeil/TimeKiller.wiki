@@ -1,10 +1,10 @@
 Every Operative begins the game as a concept composite made by choosing your professional focus, your general attitude, and your important backstory. Within the game these three character elements are identified as Section, Psyche, and Service Record.
 
-* **Section** decides where you work in the Office of Strategic Chronology. Sections are individual departments of technical and tactical specialization, and your chosen Section will define your major skills.
+* **Section** decides where you work in the Office of Strategic Chronology. Each independent Section is responsible for one major area of technical and tactical specialization, and by choosing a Section you will define the major skills of your Operative.  Note that not all Sections do maintain Operative divisions, but all Sections are included for completeness.
 
-* **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skills. 
+* **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skill benefits as well as some major goals for your character to work towards.
 
-* **Service Record** is a grab bag of interesting opponents or plot hooks that will appear along the path towards future character development. What you add to your Service Record will not define every future conflict, but will shape the early struggles your Operative must face.
+* **Service Record** is a grab bag of interesting character history hooks to let you start the game with an exciting backstory. This may include old enemies, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development. What you add to your Service Record does not define your path forward, but will certainly shape the early struggles your Operative must face.
 
 Operatives will begin the game with a number of strengths and weaknesses that are refined at the end of the Trial Period, usually a few sessions or one completed mission. Until the end of the Trial Period the choices made in character generation are not permanent and may be amended to better suit the concept. Players are encouraged to let their character develop over the duration of play.
 
@@ -40,9 +40,6 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 
 #### **[[Section Y: Gray]]**
 > _Internal Security and Temporal Misconduct Officers, they keep a watchful eye on the behavior of Operatives and Office staff. Gray Section is not a good choice for time travel operations, but can make for interesting "hard boiled detective" drama in a mystery campaign looking to emulate Blade Runner or Minority Report._
-
-#### **[[Section Z: Clear]]**
-> _Management and The Powers That Be, they work from behind the scenes to maintain a tight grip on humanity's past, present, and future. Clear Section is never good for player characters, and should hardly even be mentioned outside references to Management as a euphemism for the invisible control structure of the Office._
 
 ## _Operative Assessment: Psyche_
 Psychological Evaluations are a mandatory screening procedure for all Operatives entering the field. The results of this exhaustive evaluation will reveal the core psychological conflict of your character, as well as several minor character traits that may develop with time in the field. These traits will include strengths to be relied upon and weaknesses to be struggled against. The Psyche choice you make will lay the foundation for dramatic emotional and moral conflicts in the future.
