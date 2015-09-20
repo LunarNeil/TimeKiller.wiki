@@ -1,6 +1,6 @@
-Every Operative begins the game as a concept composite made by choosing your professional focus, your general attitude, and your important backstory. Within the game these three character elements are identified as Section, Psyche, and Service Record.
+Operatives begin the game as quick character outlines that can be put together in just a few minutes before the game begins. These basic character outlines are comprised of three basic building blocks: professional specialization, personality, and backstory. Within the game these three character creation elements are identified as Section, Psyche, and Service Record. 
 
-* **Section** decides where you work in the Office of Strategic Chronology. Each independent Section is responsible for one major area of technical and tactical specialization, and by choosing a Section you will define the major skills of your Operative.  Note that not all Sections do maintain Operative divisions, but all Sections are included for completeness.
+* **Section** determines your major skills and influences which special talents are available to you.
 
 * **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skill benefits as well as some major goals for your character to work towards.
 
@@ -9,7 +9,7 @@ Every Operative begins the game as a concept composite made by choosing your pro
 Operatives will begin the game with a number of strengths and weaknesses that are refined at the end of the Trial Period, usually a few sessions or one completed mission. Until the end of the Trial Period the choices made in character generation are not permanent and may be amended to better suit the concept. Players are encouraged to let their character develop over the duration of play.
 
 ## _Operative Assessment: Section_
-Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters, each Section is required to train a number of field agents to perform tasks out on assignment. Operatives are those field agents, and your choice of Section will dictate which specific focus your character has been trained to perform on mission.
+Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters and conduct most of the mundane work of the Office, several Sections are required to train a number of field agents to perform tasks in remote time frames. Those field agents are called Operatives, and your Section choice will dictate the special focus of your character.
 
 #### **[[Section W: White]]**
 > _Spies and Intelligence Officers, they are covert manipulators and psychological warfare experts. These are classic intelligence gathering spies, masters of disguise, with a dash of misdirection thrown in. They are the Sean Connery generation of James Bond with a bit more modern technological spycraft added to the mix. They are a good character for exploring issues of personal identity, where none of their deception and mind games are of any use._
