@@ -1,6 +1,6 @@
 Operatives begin the game as quick character outlines that can be put together in just a few minutes before the game begins. These basic character outlines are comprised of three basic building blocks: professional specialization, personality, and backstory. Within the game these three character creation elements are identified as Section, Psyche, and Service Record. 
 
-* **Section** determines your major skills and influences which special talents are available to you. Sections are specialized divisions of the Office of Strategic Chronology, each with a mission to perform and a unique set of services that it provides through the recruiting and training of Operatives.
+* **Section** determines your major skills and influences which special talents are available to you. Sections are specialized divisions of the Office of Strategic Chronology, with a mission to perform and a unique set of services that it provides through the recruiting and training of Operatives.
 
 * **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skill benefits as well as some major goals for your character to work towards.
 
