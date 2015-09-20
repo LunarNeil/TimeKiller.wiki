@@ -1,5 +1,15 @@
 Player-controlled characters in the game are called "Operatives" and work as agents of the Office of Strategic Chronology. Operatives are both the persona you roleplay and the collection of abilities that you depend upon during challenges and conflict resolution. These abilities are called by different names, like skills or traits or hooks, depending on what they do.
 
+Operatives begin the game as quick character outlines that can be put together in just a few minutes before the game begins. These basic character outlines are comprised of three basic building blocks: professional specialization, personality, and backstory. Within the game these three character creation elements are identified as Section, Psyche, and Service Record. 
+
+* **Section** determines your major skills and influences which special talents are available to you. Sections are specialized divisions of the Office of Strategic Chronology, with a mission to perform and a unique set of services that it provides through the recruiting and training of Operatives.
+
+* **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skill benefits as well as some major goals for your character to work towards.
+
+* **Service Record** is a grab bag of interesting character history hooks to let you start the game with an exciting backstory. This may include old enemies, national interests, section training experiences, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development. What you add to your Service Record does not define your path forward, but will certainly shape the early struggles your Operative must face.
+
+Operatives will begin the game with a number of strengths and weaknesses that are refined at the end of the Trial Period, usually a few sessions or one completed mission. Until the end of the Trial Period the choices made in character generation are not permanent and may be amended to better suit the concept. Players are encouraged to let their character develop over the duration of play.
+
 ## _Designing Dramatic Characters_
 It is only natural for players to build characters designed to succeed at the kind of tasks they will face. No matter what kind of player you are, nobody likes being useless or letting their team down. This section will give new players a brief understanding of how to make a character that will be powerful, successful, and fun.
 
