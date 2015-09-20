@@ -4,7 +4,7 @@ Operatives begin the game as quick character outlines that can be put together i
 
 * **Psyche** details any particularly strong or unusual personality traits that affect your attitude and outlook on life. Psyche stands for Psychological Evaluation, and your chosen Psyche will give you a number of quirks and minor skill benefits as well as some major goals for your character to work towards.
 
-* **Service Record** is a grab bag of interesting character history hooks to let you start the game with an exciting backstory. This may include old enemies, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development. What you add to your Service Record does not define your path forward, but will certainly shape the early struggles your Operative must face.
+* **Service Record** is a grab bag of interesting character history hooks to let you start the game with an exciting backstory. This may include old enemies, national interests, section training experiences, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development. What you add to your Service Record does not define your path forward, but will certainly shape the early struggles your Operative must face.
 
 Operatives will begin the game with a number of strengths and weaknesses that are refined at the end of the Trial Period, usually a few sessions or one completed mission. Until the end of the Trial Period the choices made in character generation are not permanent and may be amended to better suit the concept. Players are encouraged to let their character develop over the duration of play.
 
