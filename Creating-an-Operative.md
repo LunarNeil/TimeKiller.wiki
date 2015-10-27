@@ -9,9 +9,9 @@ Operatives begin the game as quick character outlines that can be put together i
 The strengths and weaknesses you start the game with will be refined over the course of the Field Evaluation, which is usually as long as a few sessions or one complete mission. Until you finish Field Evaluation none of the choices made in character generation are permanent, so this is a good time to experiment with your character concept. When the Field Evaluation period is over your choices will become permanent, but you also get to start accumulating experience and improving over time.
 
 ## _Operative Assessment: Psyche_
-Psyche design is an opportunity for players to define skills and goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached. 
+Psyche design is an opportunity for players to define their starting skills and set a goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached. 
 
-Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. Take your time.
+Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. The format is similar to a real personality test. Reaction time is a factor in this so please pay attention. Answer as quickly as you can.
 
 #### **[[Begin Personality Assessment| Psyche]]**
 > _"Is this a Voight-Kampff test?"_
