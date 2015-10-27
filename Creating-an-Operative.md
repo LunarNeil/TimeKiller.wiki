@@ -8,10 +8,13 @@ Operatives begin the game as quick character outlines that can be put together i
 
 The strengths and weaknesses you start the game with will be refined over the course of the Field Evaluation, which is usually as long as a few sessions or one complete mission. Until you finish Field Evaluation none of the choices made in character generation are permanent, so this is a good time to experiment with your character concept. When the Field Evaluation period is over your choices will become permanent, but you also get to start accumulating experience and improving over time.
 
-#### **[[Begin Psychological Assessment| Psyche]]**
-> _Psyche design is an opportunity for players to define skills and goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached._
+## _Operative Assessment: Psyche_
+Psyche design is an opportunity for players to define skills and goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached. 
 
-> _Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. Take your time._
+Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. Take your time.
+
+#### **[[Begin Personality Assessment| Psyche]]**
+> _"Is this a Voight-Kampff test?"_
 
 ## _Operative Assessment: Section_
 Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters and conduct most of the mundane work of the Office, several Sections are required to train a number of field agents to perform tasks in remote time frames. Those field agents are called Operatives, and your Section choice will dictate the special focus of your character.
@@ -42,9 +45,6 @@ Sections are the departments of the Office of Strategic Chronology. Each of thes
 
 #### **[[Section Y: Gray]]**
 > _Internal Security and Temporal Misconduct Officers, they keep a watchful eye on the behavior of Operatives and Office staff. Gray Section is not a good choice for time travel operations, but can make for interesting "hard boiled detective" drama in a mystery campaign looking to emulate Blade Runner or Minority Report._
-
-## _Operative Assessment: Psyche_
-Psychological Evaluations are a mandatory screening procedure for all Operatives entering the field. The results of this exhaustive evaluation will reveal the core psychological conflict of your character, as well as several minor character traits that may develop with time in the field. These traits will include strengths to be relied upon and weaknesses to be struggled against. The Psyche choice you make will lay the foundation for dramatic emotional and moral conflicts in the future.
 
 ## _Operative Assessment: Service Record_
 Service Record is the personal work history of the character during their tenure at the Office of Strategic Chronology. Operatives are assumed to begin the game as a new field agent, with a service record restricted to mundane tasks and perhaps one outstanding achievement that prompted their nomination to Operative status. This allows players and characters to learn at the same rate. Some options will allow a player to create a veteran Operative, but not with any actual advantage over new characters. The details of a service record are classified, and your choices will provide the Handler with a number of story hooks and opponents to exploit during play.
