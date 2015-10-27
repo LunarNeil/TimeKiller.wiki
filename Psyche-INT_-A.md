@@ -1,5 +1,5 @@
-#### **[[Preliminary Assessment: Analyst| Psyche-INTJA]]**
+#### **[[Final Assessment: Analyst| Psyche-INTJA]]**
 It’s lonely at the top, and being one of the rarest and most strategically capable personality types, INTJs know this all too well. INTJs form just two percent of the population, and women of this personality type are especially rare, forming just 0.8% of the population – it is often a challenge for them to find like-minded individuals who are able to keep up with their relentless intellectualism and chess-like maneuvering. People with the INTJ personality type are imaginative yet decisive, ambitious yet private, amazingly curious, but they do not squander their energy.
 
-#### **[[Preliminary Assessment: Analyst| Psyche-INTPA]]**
+#### **[[Final Assessment: Analyst| Psyche-INTPA]]**
 The INTP personality type is fairly rare, making up only three percent of the population, which is definitely a good thing for them, as there's nothing they'd be more unhappy about than being "common". INTPs pride themselves on their inventiveness and creativity, their unique perspective and vigorous intellect. Usually known as the philosopher, the architect, or the dreamy professor, INTPs have been responsible for many scientific discoveries throughout history.
