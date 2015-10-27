@@ -4,7 +4,7 @@ Operatives begin the game as quick character outlines that can be put together i
 
 * **Section** determines your primary physical traits and influences which special talents are available to you. Sections are departments of the Office of Strategic Chronology, with their own specialized staff and set of responsibilities to the overall mission of protecting humanity.
 
-* **Service Record** determines your core conflict and provides you with a grab bag of interesting drama hooks to let you get into the story faster. Service Records can include old enemies, national interests, professional rivals, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development. What you add to your Service Record does not define your path forward, but will certainly shape the early struggles your Operative must face.
+* **Service Record** determines your core conflict and provides you with a grab bag of interesting drama hooks to let you get into the story faster. Service Records can include old enemies, national interests, professional rivals, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development.
 
 The strengths and weaknesses you start the game with will be refined over the course of the Field Evaluation, which is usually as long as a few sessions or one complete mission. Until you finish Field Evaluation none of the choices made in character generation are permanent, so this is a good time to experiment with your character concept. When the Field Evaluation period is over your choices will become permanent, but you also get to start accumulating experience and improving over time.
 
