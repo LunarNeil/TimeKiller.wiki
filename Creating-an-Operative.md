@@ -8,8 +8,10 @@ Operatives begin the game as quick character outlines that can be put together i
 
 The strengths and weaknesses you start the game with will be refined over the course of the Field Evaluation, which is usually as long as a few sessions or one complete mission. Until you finish Field Evaluation none of the choices made in character generation are permanent, so this is a good time to experiment with your character concept. When the Field Evaluation period is over your choices will become permanent, but you also get to start accumulating experience and improving over time.
 
-#### **[[Begin Psychological Exam| Psyche]]**
-> _Psyche selection is an opportunity for players to define what moral and psychological goals they want to set for their character. Players begin by selecting an "Exam Results" entry they find interesting. Each of the Exam Results will include a Core Conflict and a requirement to choose two additional traits. Players should be certain to choose a Core Conflict they find interesting and wish to explore, as it will form the basis of the narrative journey of your character._
+#### **[[Begin Psychological Assessment| Psyche]]**
+> _Psyche design is an opportunity for players to define skills and goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached._
+
+> _Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet._
 
 ## _Operative Assessment: Section_
 Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters and conduct most of the mundane work of the Office, several Sections are required to train a number of field agents to perform tasks in remote time frames. Those field agents are called Operatives, and your Section choice will dictate the special focus of your character.
