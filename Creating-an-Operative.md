@@ -11,7 +11,7 @@ The strengths and weaknesses you start the game with will be refined over the co
 #### **[[Begin Psychological Assessment| Psyche]]**
 > _Psyche design is an opportunity for players to define skills and goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached._
 
-> _Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet._
+> _Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. Take your time._
 
 ## _Operative Assessment: Section_
 Sections are the departments of the Office of Strategic Chronology. Each of these color-coded Sections have a broad specialization in certain tactical or technical fields, such as intelligence gathering, academic sciences, or mechanized warfare. In addition to the personnel which service the Headquarters and conduct most of the mundane work of the Office, several Sections are required to train a number of field agents to perform tasks in remote time frames. Those field agents are called Operatives, and your Section choice will dictate the special focus of your character.
