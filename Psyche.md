@@ -1,3 +1,3 @@
-> _"Tell me about your mother."_
+> _"Describe in single words. Only the good things that come to your mind. About your mother."_
 
 Psyche selection is an opportunity for players to define what moral and psychological goals they want to set for their character. Players begin by selecting an "Exam Results" entry they find interesting. Each of the Exam Results will include a Core Conflict and a requirement to choose two additional traits. Players should be certain to choose a Core Conflict they find interesting and wish to explore, as it will form the basis of the narrative journey of your character.
