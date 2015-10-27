@@ -3,7 +3,8 @@
 >_Players begin by selecting an "Preliminary Results" entry they find interesting, and then continue choosing additional entries as prompted by the evaluation dialog. The last entry in the tree will contain a "Final Assessment" that sums up all the information to add to your sheet. The format is similar to a real personality test. Reaction time is a factor in this so please pay attention. Answer as quickly as you can._
 
 #### **[[Preliminary Assessment: Alpha Matrix, Pragmatic but Inflexible| Psyche-_S_J]]**
-Inherent Action Bonus: 
+> Inherent Action Bonus:
+
 Sentinels are cooperative and highly practical, embracing and creating order, security and stability wherever they go. People belonging to one of these types tend to be hard working, meticulous and traditional, and excel in logistical or administrative fields, especially those that rely on clear hierarchies and rules. These personality types stick to their plans and do not shy away from difficult tasks – however, they can also be very inflexible and reluctant to accept different points of view.
 
 #### **[[Preliminary Assessment: Explorer| Psyche-_S_P]]**
