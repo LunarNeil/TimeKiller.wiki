@@ -18,7 +18,8 @@ ID Badge
 
 Keycard
 -Rank
--Clearance
+-Key Skills
+-Background Skills
 
 * **Psyche** determines your starting skill set and your important inherent action bonus. Psyche is a basic personality assessment, with special note to any particularly strong or unusual personality traits affect your attitude, objectives, tactics, and overall outlook on life. 
 
