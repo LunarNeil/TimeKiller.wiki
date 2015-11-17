@@ -30,6 +30,16 @@ Psyche Eval
 -Status (the amount of power, safety, experience and such that you have)
 -Tactics (what you are willing to do to achieve your goals)
 
+PHYSICAL CHARACTERISTICS:: Skills - Keys - Traits - Aspects - Stats - Abilities
+MORAL CHARACTERISTICS:: Weakness - Flaw - Fault
+PSYCHOLOGICAL CHARACTERISTICS:: Personality - Values - Instincts - Tactics
+OBJECTS:: Metaphors - Equipment - Resources - Status
+HISTORY:: Background - Ghost - Tragedy - Inciting Event
+DESTINY:: Needs - Epiphany - Revelation
+PLAYER:: Voice - Motivations - Desire
+WORLD:: Relationships - Bonds - Beliefs - Opponent - Affiliations - Issues
+
+
 * **Psyche** determines your starting skill set and your important inherent action bonus. Psyche is a basic personality assessment, with special note to any particularly strong or unusual personality traits affect your attitude, objectives, tactics, and overall outlook on life. 
 
 * **Section** determines your primary physical traits and influences which special talents are available to you. Sections are departments of the Office of Strategic Chronology, with their own specialized staff and set of responsibilities to the overall mission of protecting humanity.
