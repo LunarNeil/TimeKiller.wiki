@@ -22,13 +22,13 @@ Keycard
 -Skills
 
 Psyche Eval
--Weaknesses
--Need
--Desire
--Values
--Beliefs
--Status
--Tactics
+-Weaknesses (core driving mechanic for an active duty member)
+-Need (long term payoff goal with a character advancement hook)
+-Desire (external goal which drives the character)
+-Motivations (internal rationales, the primary vehicle for player agency)
+-Beliefs (how you think the world is structured, and what you think about yourself)
+-Status (the amount of power, safety, experience and such that you have)
+-Tactics (what you are willing to do to achieve your goals)
 
 * **Psyche** determines your starting skill set and your important inherent action bonus. Psyche is a basic personality assessment, with special note to any particularly strong or unusual personality traits affect your attitude, objectives, tactics, and overall outlook on life. 
 
