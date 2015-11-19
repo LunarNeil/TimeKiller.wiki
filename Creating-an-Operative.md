@@ -59,17 +59,18 @@ Service Record is the personal work history of the character during their tenure
 
 
 KEYCARD
-Division		Title 		Attributes	Skills		Keys
+Division	Attributes	Skills		
+Title		Keys		Grade		Rank
 Name		Date of Birth	Facial Scan	Voice Scan	Serial Number	
 Date Issued	Approved By	Station Code
-Grade		Rank		
+	
 
 ACCESS CARD
 Equipment
 Certifications
 
 PSYCH EVAL
-Strategies	Tactics		Beliefs		Values
+Strategies	Beliefs
 Personality 	Aspects
 Desire				
 Fault
@@ -80,14 +81,14 @@ Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
-Plot Points
+Plot Points	Clues
 
 WEB SURVEILLANCE
-Allies		Contacts	Affiliations	Relationships
-Opponent	Objects
+Allies		Opponent	Contacts	Affiliations
+Symbolic Objects
 
 TOP SECRET CONFIDENTIAL INTELLIGENCE
-History		Future		Secrets		Revelation
+Timeline	History		Future
 
  
 Keycards and Access Cards to be stored in clear card holders, clipped or lanyarded.
