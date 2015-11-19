@@ -59,10 +59,17 @@ Service Record is the personal work history of the character during their tenure
 
 
 DAY 1 >> FILLING OUT YOUR ID KEYCARD
+Optionally, take the Entry Exam (character builder brainstormer and walkthrough)
+or
+Choose one Core (physical trait)
+  Receive a number of Ability Rating Basics (capabilities)
+  Receive a number of Core "Tags" (physical and background call-ons)
+Choose one Role (psychological trait)
+  Receive a number of Ability Rating Bonuses (actions)
 Choose one Division (color)
-  Derive starting Attributes (generic physique and action ratings) and Skills (specializations)
+  Receive a number of Ability Rating Bonuses
+  Derive starting Skills (specializations)
   Think to yourself which of your skills is your character's special area of expertise
-  Choose one Role (psychological trait)
 Create your Title (simplified super specialization)
   Request a Grade (leadership role) and Rank (how new you are) to fit your concept.
 Create your Name (given name)
@@ -74,13 +81,14 @@ Request provisional Approval (finalize your Day 1 Character) from the Handler
   Receive "Provisional Status" signed and dated as well as Serial Number and Station Codes
   Receive the Belief "I must follow my orders" 
   Receive the Desire "I want to be selected to join the TimeKiller agency"
-Request some basic Equipment
-Meet your Sponsor (sometimes Handler, other times just an NPC)
+During Play...
+  Meet your Sponsor (sometimes Handler, other times just an NPC)
+  Request some basic Equipment
+  Perform a "Tag" for some XP Currency
 
 DAY 2 >> DIVERGING FROM GENERIC CHARACTERS
-Improve starting Attributes and Skills by a fixed amount (to be determined)
+Improve starting Skills by a fixed amount (to be determined)
 During Play...
-  Perform a "Tag" with character Fluff (to be tracked by the Handler) for some XP Currency
   Create and Perform a Key Ability (a specific "action" of expertise)
   Create and Perform a Belief about The World (ideally a "how it works" or "what is good" statement)	
 
