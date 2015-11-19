@@ -106,3 +106,50 @@ Keycards and Access Cards to be stored in clear card holders, clipped or lanyard
 Psyche and AAR documents to be stored in a “good guys” Service History folder.
 Surveillance to be stored in a “bad guys” Agent Profile folder.
 Top Secret to be stored in a sealed Manila Envelope.
+
+>> CLEAR CARD HOLDER
+>> KEYCARD
+Division	Attributes	Skills
+Title		Grade		Rank
+Name		Date of Birth
+Facial Scan	Voice Scan
+Approval	Signature	Date Issued	Station Code	Serial Number
+Key Abilities
+	
+>> CLEAR CARD HOLDER
+>> SECURE AREA ACCESS CARD
+Equipment
+Certifications
+
+>> GOOD GUY "SERVICE HISTORY" FOLDER
+>> PSYCH EVAL
+Strategies	Beliefs
+Personality 	Aspects
+Desire				
+Fault
+Bonds
+
+>> GOOD GUY "SERVICE HISTORY" FOLDER
+>> AFTER ACTION REPORTS
+Executive Summary
+Overview	Capabilities	Conclusion	Areas of Improvement
+Merits		Reprimands
+Lessons Learned
+Psyche Interviews
+Plot Points	Clues
+
+>> BAD GUY "ENEMY INTELLIGENCE" FOLDER
+>> WEB SURVEILLANCE
+Allies		Opponent	Contacts	Affiliations
+Modifications
+Symbolic Objects
+
+>> GOOD GUY SEALED MANILA ENVELOPE
+>> TOP SECRET CONFIDENTIAL INTELLIGENCE
+Timeline	History		Future
+
+ 
+Keycards and Access Cards to be stored in clear card holders, clipped or lanyarded.
+Psyche and AAR documents to be stored in a “good guys” Service History folder.
+Surveillance to be stored in a “bad guys” Agent Profile folder.
+Top Secret to be stored in a sealed Manila Envelope.
