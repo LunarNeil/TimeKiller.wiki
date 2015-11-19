@@ -58,47 +58,64 @@ Service Record is the personal work history of the character during their tenure
 -------------------
 
 
-PHASE 1 >> KEYCARD
-Choose your Division (color)
+DAY 1 >> FILLING OUT YOUR ID KEYCARD
+Choose one Division (color)
   Derive starting Attributes (generic physique and action ratings) and Skills (specializations)
-  Ask yourself which of your skills is your character's special area of expertise
+  Think to yourself which of your skills is your character's special area of expertise
+  Choose one Role (psychological trait)
+Create your Title (simplified super specialization)
+  Request a Grade (leadership role) and Rank (how new you are) to fit your concept.
+Create your Name (given name)
+  Request the Stardate (year of the game) so you can determine a Date of Birth 
+  Optionally, add a portrait to the Facial Scan
+  Optionally, Describe your character's voice for the Voice Scan
+Request provisional Approval (finalize your Day 1 Character) from the Handler
+  Make any alterations, or
+  Receive "Provisional Status" signed and dated as well as Serial Number and Station Codes
+  Receive the Belief "I must follow my orders" 
+  Receive the Desire "I want to be selected to join the TimeKiller agency"
+Request some basic Equipment
+Meet your Sponsor (sometimes Handler, other times just an NPC)
 
-Assign yourself a Title (simplified super specialization)
-  Derive a Grade (leadership role) and Rank (how new you are) to fit your concept.
+DAY 2 >> DIVERGING FROM GENERIC CHARACTERS
+Improve starting Attributes and Skills by a fixed amount (to be determined)
+During Play...
+  Perform a "Tag" with character Fluff (to be tracked by the Handler) for some XP Currency
+  Create and Perform a Key Ability (a specific "action" of expertise)
+  Create and Perform a Belief about The World (ideally a "how it works" or "what is good" statement)	
 
-Pick a Name
-  Ask for the Stardate (year of the game) so you can determine the Date of Birth
-  Add a portrait to the Facial Scan
-  Describe your character's voice for the Voice Scan
+DAY 3 >> DIVERGING FROM GENERIC CHARACTERS
+Interview with the Players for the first time (explaining as you go)
+   Receive three Aspects (informed characteristics) from the other players and the Handler
+   Choose one Strategy (psychological trait)
+  
 
-Ask the Handler for Approval (finalize your Day 1 Character)
-  They will add a Serial Number and Station Codes, sign it and note the Date Issued
+Improve starting Attributes and Skills by a fixed amount (to be determined)
 
-Figure out your Keys
-	
+
 PHASE 2 >> ACCESS CARD
 Equipment
 Certifications
 
-PHASE 3 >> PSYCH EVAL
+//PHASE 3 >> PSYCH EVAL
 Strategies	Beliefs
 Personality 	Aspects
 Desire				
 Fault
 Bonds
 
-PHASE 4 >> AFTER ACTION REPORTS
+//PHASE 4 >> AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
 Plot Points	Clues
 
-PHASE 5 >> WEB SURVEILLANCE
+//PHASE 5 >> WEB SURVEILLANCE
 Allies		Opponent	Contacts	Affiliations
 Symbolic Objects
 
-PHASE 6 >> TOP SECRET CONFIDENTIAL INTELLIGENCE
+//PHASE 6 >> TOP SECRET CONFIDENTIAL INTELLIGENCE
 Timeline	History		Future
 
  
