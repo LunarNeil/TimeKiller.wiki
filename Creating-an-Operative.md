@@ -1,44 +1,5 @@
 Operatives begin the game as quick character outlines that can be put together in just a few minutes before the game begins. These basic character outlines are comprised of three basic building blocks: professional specialization, personality, and backstory. Within the game these three character creation elements are identified as Section, Psyche, and Service Record. 
 
-ID Badge
--Branch/Color
--Provisional Status?
--Name
---Date of Birth
---Dimensions
---Retina Scan
---Identifier
--Title
---Grade
---Rank
--Date Issued
---Approved By
---Station Code
--Serial Number
-
-Keycard
--Rank
--Keys
--Skills
-
-Psyche Eval
--Weaknesses (core driving mechanic for an active duty member)
--Need (long term payoff goal with a character advancement hook)
--Desire (external goal which drives the character)
--Motivations (internal rationales, the primary vehicle for player agency)
--Beliefs (how you think the world is structured, and what you think about yourself)
--Status (the amount of power, safety, experience and such that you have)
--Tactics (what you are willing to do to achieve your goals)
-
-PHYSICAL CHARACTERISTICS:: Skills - Keys - Traits - Aspects - Stats - Abilities
-MORAL CHARACTERISTICS:: Weakness - Flaw - Fault
-PSYCHOLOGICAL CHARACTERISTICS:: Personality - Values - Instincts - Tactics
-OBJECTS:: Metaphors - Equipment - Resources - Status
-HISTORY:: Background - Ghost - Tragedy - Inciting Event
-DESTINY:: Needs - Epiphany - Revelation
-PLAYER:: Voice - Motivations - Desire
-WORLD:: Relationships - Bonds - Beliefs - Opponent - Affiliations - Issues
-
 
 * **Psyche** determines your starting skill set and your important inherent action bonus. Psyche is a basic personality assessment, with special note to any particularly strong or unusual personality traits affect your attitude, objectives, tactics, and overall outlook on life. 
 
@@ -47,6 +8,8 @@ WORLD:: Relationships - Bonds - Beliefs - Opponent - Affiliations - Issues
 * **Service Record** determines your core conflict and provides you with a grab bag of interesting drama hooks to let you get into the story faster. Service Records can include old enemies, national interests, professional rivals, meritorious service awards, questionable pasts, or helpful friends that will appear along the path towards future character development.
 
 The strengths and weaknesses you start the game with will be refined over the course of the Field Evaluation, which is usually as long as a few sessions or one complete mission. Until you finish Field Evaluation none of the choices made in character generation are permanent, so this is a good time to experiment with your character concept. When the Field Evaluation period is over your choices will become permanent, but you also get to start accumulating experience and improving over time.
+
+
 
 ## _Operative Assessment: Psyche_
 Psyche design is an opportunity for players to define their starting skills and set a goal for their character, including some elements of a moral or emotional challenge to work towards. Psyche also determines the inherent action bonus, which gives you a boost when performing risky actions, with some strings attached. 
@@ -93,3 +56,41 @@ Service Record is the personal work history of the character during their tenure
 > _Service Record._
 
 -------------------
+
+
+KEYCARD
+Division		Title 		Attributes	Skills		Keys
+Name		Date of Birth	Facial Scan	Voice Scan	Serial Number	
+Date Issued	Approved By	Station Code
+Grade		Rank		
+
+ACCESS CARD
+Equipment
+Certifications
+
+PSYCH EVAL
+Strategies	Tactics		Beliefs		Values
+Personality 	Aspects
+Desire				
+Fault
+Bonds
+
+AFTER ACTION REPORTS
+Executive Summary
+Overview	Capabilities	Conclusion	Areas of Improvement
+Merits		Reprimands
+Lessons Learned
+Plot Points
+
+WEB SURVEILLANCE
+Allies		Contacts	Affiliations	Relationships
+Opponent	Objects
+
+TOP SECRET CONFIDENTIAL INTELLIGENCE
+History		Future		Secrets		Revelation
+
+ 
+Keycards and Access Cards to be stored in clear card holders, clipped or lanyarded.
+Psyche and AAR documents to be stored in a “good guys” Service History folder.
+Surveillance to be stored in a “bad guys” Agent Profile folder.
+Top Secret to be stored in a sealed Manila Envelope.
