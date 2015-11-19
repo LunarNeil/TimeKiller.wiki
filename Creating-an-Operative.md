@@ -93,27 +93,23 @@ During Play...
   Create and Perform a Belief about The World (ideally a "how it works" or "what is good" statement)	
 
 DAY 3 >> CREATING TEAMWORK
-Interview with the Players for the first time
+Interview with the Players for the first
   Receive three Aspects (informed characteristics) from the other players and the Handler
   Choose one Strategy (psychological trait)
 During Play...
   Create and Perform Second First Key Ability (a specific "action" of expertise)
   Create and Perform a minor Bond (obligation) with another player
   Resolve a Showdown (major conflux of plot points)
+  Resolve the Belief "I must follow my orders" 
+  Resolve the Desire "I want to be selected to join the TimeKiller agency"
   
-DAY 3 >> PUTTING IT INTO MOTION
-Interview with the Players for the first time
-  Receive three Aspects (informed characteristics) from the other players and the Handler
-  Choose one Strategy (psychological trait)
-During Play...
-  Create and Perform Second First Key Ability (a specific "action" of expertise)
-  Create and Perform a minor Bond (obligation) with another player
-  Resolve a Showdown (major conflux of plot points)
+DAY 4 >> THE FIRST MISSION
+Recieve Official Documents
+  Keycard
+  Access Cards
+  Service History
+Briefing with Handler
 
-
-PHASE 2 >> ACCESS CARD
-Equipment
-Certifications
 
 //PHASE 3 >> PSYCH EVAL
 Strategies	Beliefs
