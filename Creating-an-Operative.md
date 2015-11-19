@@ -58,35 +58,47 @@ Service Record is the personal work history of the character during their tenure
 -------------------
 
 
-KEYCARD
-Division	Attributes	Skills		
-Title		Keys		Grade		Rank
-Name		Date of Birth	Facial Scan	Voice Scan	Serial Number	
-Date Issued	Approved By	Station Code
+PHASE 1 >> KEYCARD
+Choose your Division (color)
+  Derive starting Attributes (generic physique and action ratings) and Skills (specializations)
+  Ask yourself which of your skills is your character's special area of expertise
+
+Assign yourself a Title (simplified super specialization)
+  Derive a Grade (leadership role) and Rank (how new you are) to fit your concept.
+
+Pick a Name
+  Ask for the Stardate (year of the game) so you can determine the Date of Birth
+  Add a portrait to the Facial Scan
+  Describe your character's voice for the Voice Scan
+
+Ask the Handler for Approval (finalize your Day 1 Character)
+  They will add a Serial Number and Station Codes, sign it and note the Date Issued
+
+Figure out your Keys
 	
-ACCESS CARD
+PHASE 2 >> ACCESS CARD
 Equipment
 Certifications
 
-PSYCH EVAL
+PHASE 3 >> PSYCH EVAL
 Strategies	Beliefs
 Personality 	Aspects
 Desire				
 Fault
 Bonds
 
-AFTER ACTION REPORTS
+PHASE 4 >> AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
 Plot Points	Clues
 
-WEB SURVEILLANCE
+PHASE 5 >> WEB SURVEILLANCE
 Allies		Opponent	Contacts	Affiliations
 Symbolic Objects
 
-TOP SECRET CONFIDENTIAL INTELLIGENCE
+PHASE 6 >> TOP SECRET CONFIDENTIAL INTELLIGENCE
 Timeline	History		Future
 
  
