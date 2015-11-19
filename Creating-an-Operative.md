@@ -58,7 +58,7 @@ Service Record is the personal work history of the character during their tenure
 -------------------
 
 
-DAY 1 >> FILLING OUT YOUR ID KEYCARD
+DAY 1 >> CREATING IDENTITY
 Optionally, take the Entry Exam (character builder brainstormer and walkthrough)
 or
 Choose one Core (physical trait)
@@ -86,19 +86,29 @@ During Play...
   Request some basic Equipment
   Perform a "Tag" for some XP Currency
 
-DAY 2 >> DIVERGING FROM GENERIC CHARACTERS
+DAY 2 >> CREATING INDIVIDUALITY
 Improve starting Skills by a fixed amount (to be determined)
 During Play...
-  Create and Perform a Key Ability (a specific "action" of expertise)
+  Create and Perform your First Key Ability (a specific "action" of expertise)
   Create and Perform a Belief about The World (ideally a "how it works" or "what is good" statement)	
 
-DAY 3 >> DIVERGING FROM GENERIC CHARACTERS
-Interview with the Players for the first time (explaining as you go)
-   Receive three Aspects (informed characteristics) from the other players and the Handler
-   Choose one Strategy (psychological trait)
+DAY 3 >> CREATING TEAMWORK
+Interview with the Players for the first time
+  Receive three Aspects (informed characteristics) from the other players and the Handler
+  Choose one Strategy (psychological trait)
+During Play...
+  Create and Perform Second First Key Ability (a specific "action" of expertise)
+  Create and Perform a minor Bond (obligation) with another player
+  Resolve a Showdown (major conflux of plot points)
   
-
-Improve starting Attributes and Skills by a fixed amount (to be determined)
+DAY 3 >> PUTTING IT INTO MOTION
+Interview with the Players for the first time
+  Receive three Aspects (informed characteristics) from the other players and the Handler
+  Choose one Strategy (psychological trait)
+During Play...
+  Create and Perform Second First Key Ability (a specific "action" of expertise)
+  Create and Perform a minor Bond (obligation) with another player
+  Resolve a Showdown (major conflux of plot points)
 
 
 PHASE 2 >> ACCESS CARD
