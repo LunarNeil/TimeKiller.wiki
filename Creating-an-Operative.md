@@ -63,8 +63,6 @@ or
 Choose one Core (physical trait)
   Receive a number of Ability Rating Basics (capabilities)
   Receive a number of Core "Tags" (physical and background call-ons)
-Choose one Role (psychological trait)
-  Receive a number of Ability Rating Bonuses (actions)
 Choose one Division (color)
   Receive a number of Ability Rating Bonuses
   Derive starting Skills (specializations)
@@ -85,33 +83,25 @@ During Play...
   Request some basic Equipment
   Perform a "Tag" for some XP Currency
 
-DAY 2 >> CREATING INDIVIDUALITY
-Improve starting Skills by a fixed amount (to be determined)
+DAY 2 >> CREATING TEAMWORK
+Choose your First Key Ability (a specific "action" of expertise)
 During Play...
-  Create your First Key Ability (a specific "action" of expertise)
-  Create and Perform a new Belief about The World (ideally a "how it works" or "what is good" statement)	
-
-DAY 3 >> CREATING TEAMWORK
-During Play...
-  Create your Second Key Ability (a specific "action" of expertise)
-  Create and Resolve a minor Bond (obligation) with another player
   Resolve a Showdown (major conflux of plot points)
 
-DAY 4 >> CREATING INTRIGUE
+DAY 3 >> CREATING INTRIGUE
 Preliminary Debriefing and Psyche Evaluation with the Players
   Receive three Aspects (informed characteristics) from the other players and the Handler
   Receive Merits and Reprimands
 Request some additional Certifications
-Create a number of Allies and Contacts
-Choose a number of Affiliations
-Confidentially...
+Confidentially complete your Psyche Evaluation
   Choose one Strategy (psychological trait)
+  Choose one Role (psychological trait)
   Derive your complete Logic Matrix and receive associated benefits
-  Resolve the Belief "Everything will be fine if I follow my orders" and replace it
+  Resolve the Belief "Everything will be fine if I follow my orders" and create three new ones
   Resolve the Desire "I want to be selected to join the Agency" and replace it
   Choose your Fault
 
-DAY 5 >> PAYOFF: THE FIRST MISSION
+DAY 4 >> PAYOFF: THE FIRST MISSION
 Receive Official Documents
   Keycard
   Access Cards
@@ -140,7 +130,6 @@ Strategies	Beliefs
 Personality 	Aspects
 Desire				
 Fault
-Bonds
 
 >> GOOD GUY SERVICE HISTORY FOLDER
 >> BRIEFING PACKET
