@@ -160,9 +160,3 @@ Symbolic Objects
 >> GOOD GUY SEALED MANILA ENVELOPE
 >> TOP SECRET CONFIDENTIAL INTELLIGENCE
 Timeline	History		Future
-
- 
-Keycards and Access Cards to be stored in clear card holders, clipped or lanyarded.
-Psyche and AAR documents to be stored in a “good guys” Service History folder.
-Surveillance to be stored in a “bad guys” Agent Profile folder.
-Top Secret to be stored in a sealed Manila Envelope.
