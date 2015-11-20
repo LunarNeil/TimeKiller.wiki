@@ -102,6 +102,7 @@ During Play...
   Resolve a Showdown (major conflux of plot points)
   Resolve the Belief "I must follow my orders" 
   Resolve the Desire "I want to be selected to join the TimeKiller agency"
+
   
 DAY 4 >> THE FIRST MISSION
 Recieve Official Documents
