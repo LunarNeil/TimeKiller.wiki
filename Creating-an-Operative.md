@@ -57,7 +57,7 @@ Service Record is the personal work history of the character during their tenure
 -------------------
 
 
-DAY 1 >> CREATING IDENTITY
+PHASE 1 >> CHARACTER BASICS
 Optionally, take the Entry Exam (character builder brainstormer and walkthrough)
 or
 Choose one Core (physical trait)
@@ -76,19 +76,11 @@ Create your Name (given name)
 Request provisional Approval (finalize your Day 1 Character) from the Handler
   Make any alterations, or
   Receive "Provisional Status" signed and dated as well as Serial Number and Station Codes
-  Receive the Belief "Everything will be fine if I follow my orders"
-  Receive the Desire "I want to be selected to join the Agency"
 During Play...
-  Meet your Sponsor (sometimes Handler, other times just an NPC)
-  Request some basic Equipment
-  Perform a "Tag" for some XP Currency
-
-DAY 2 >> CREATING TEAMWORK
-Choose your First Key Ability (a specific "action" of expertise)
-During Play...
+  Choose your First Key Ability (a specific "action" of expertise)
   Resolve a Showdown (major conflux of plot points)
 
-DAY 3 >> CREATING INTRIGUE
+PHASE 2 >> PERSONALITY CHARACTERISTICS
 Preliminary Debriefing and Psyche Evaluation with the Players
   Receive three Aspects (informed characteristics) from the other players and the Handler
   Receive Merits and Reprimands
@@ -96,12 +88,9 @@ Request some additional Certifications
 Confidentially complete your Psyche Evaluation
   Choose one Strategy (psychological trait)
   Choose one Role (psychological trait)
-  Derive your complete Logic Matrix and receive associated benefits
-  Resolve the Belief "Everything will be fine if I follow my orders" and create three new ones
-  Resolve the Desire "I want to be selected to join the Agency" and replace it
   Choose your Fault
 
-DAY 4 >> PAYOFF: THE FIRST MISSION
+DAY 3 >> PAYOFF: THE FIRST MISSION
 Receive Official Documents
   Keycard
   Access Cards
