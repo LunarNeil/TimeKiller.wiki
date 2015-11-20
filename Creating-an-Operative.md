@@ -76,11 +76,11 @@ Create your Name (given name)
 Request provisional Approval (finalize your Day 1 Character) from the Handler
   Make any alterations, or
   Receive "Provisional Status" signed and dated as well as Serial Number and Station Codes
+
+PHASE 2 >> PERSONALITY CHARACTERISTICS
 During Play...
   Choose your First Key Ability (a specific "action" of expertise)
   Resolve a Showdown (major conflux of plot points)
-
-PHASE 2 >> PERSONALITY CHARACTERISTICS
 Preliminary Debriefing and Psyche Evaluation with the Players
   Receive three Aspects (informed characteristics) from the other players and the Handler
   Receive Merits and Reprimands
