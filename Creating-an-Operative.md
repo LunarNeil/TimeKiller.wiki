@@ -134,7 +134,7 @@ Key Abilities
 Equipment
 Certifications
 
->> GOOD GUY "SERVICE HISTORY" FOLDER
+>> GOOD GUY SEALED MANILA ENVELOPE
 >> PSYCH EVAL
 Strategies	Beliefs
 Personality 	Aspects
@@ -142,21 +142,21 @@ Desire
 Fault
 Bonds
 
->> GOOD GUY "SERVICE HISTORY" FOLDER
+>> GOOD GUY SERVICE HISTORY FOLDER
+>> BRIEFING PACKET
+Mission		Objectives	Assets		Projections
+Contacts
+>> BACKGROUND CHECK
+History
 >> AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
-Psyche Interviews
 Plot Points	Clues		Awarded Experience
 
 >> BAD GUY "ENEMY INTELLIGENCE" FOLDER
 >> WEB SURVEILLANCE
-Allies		Opponent	Contacts	Affiliations
-Modifications
+Allies		Opponent	Affiliations
+Equipment Modifications
 Symbolic Objects
-
->> GOOD GUY SEALED MANILA ENVELOPE
->> TOP SECRET CONFIDENTIAL INTELLIGENCE
-Timeline	History		Future
