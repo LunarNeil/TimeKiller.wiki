@@ -124,7 +124,7 @@ Full Briefing (mission overview) with Handler before deployment
 >> KEYCARD
 Division	Attributes	Skills
 Title		Grade		Rank
-Name		Date of Birth
+Name		Core		Date of Birth
 Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
 Key Abilities
@@ -149,7 +149,7 @@ Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
 Psyche Interviews
-Plot Points	Clues
+Plot Points	Clues		Awarded Experience
 
 >> BAD GUY "ENEMY INTELLIGENCE" FOLDER
 >> WEB SURVEILLANCE
