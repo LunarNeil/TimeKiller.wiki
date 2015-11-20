@@ -98,15 +98,15 @@ Receive Official Documents
 Full Briefing (mission overview) with Handler before deployment
 
 
->> KEYCARD
+>> IDENTIFICATION BADGE
 Division	Attributes	Skills
 Title		Grade		Rank
 Name		Core		Date of Birth
 Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
-Key Abilities
 	
->> SECURE ACCESS CARD
+>> SECURE ACCESS KEY CARDS
+Key Abilities
 Equipment
 Certifications
 
