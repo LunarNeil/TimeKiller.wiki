@@ -1,6 +1,5 @@
 Operatives begin the game as quick character outlines that can be put together in just a few minutes before the game begins. These basic character outlines are comprised of three basic building blocks: professional specialization, personality, and backstory. Within the game these three character creation elements are identified as Section, Psyche, and Service Record. 
 
-
 * **Psyche** determines your starting skill set and your important inherent action bonus. Psyche is a basic personality assessment, with special note to any particularly strong or unusual personality traits affect your attitude, objectives, tactics, and overall outlook on life. 
 
 * **Section** determines your primary physical traits and influences which special talents are available to you. Sections are departments of the Office of Strategic Chronology, with their own specialized staff and set of responsibilities to the overall mission of protecting humanity.
@@ -79,8 +78,8 @@ Create your Name (given name)
 Request provisional Approval (finalize your Day 1 Character) from the Handler
   Make any alterations, or
   Receive "Provisional Status" signed and dated as well as Serial Number and Station Codes
-  Receive the Belief "I must follow my orders" 
-  Receive the Desire "I want to be selected to join the TimeKiller agency"
+  Receive the Belief "Everything will be fine if I follow my orders"
+  Receive the Desire "I want to be selected to join the Agency"
 During Play...
   Meet your Sponsor (sometimes Handler, other times just an NPC)
   Request some basic Equipment
@@ -89,55 +88,37 @@ During Play...
 DAY 2 >> CREATING INDIVIDUALITY
 Improve starting Skills by a fixed amount (to be determined)
 During Play...
-  Create and Perform your First Key Ability (a specific "action" of expertise)
-  Create and Perform a Belief about The World (ideally a "how it works" or "what is good" statement)	
+  Create your First Key Ability (a specific "action" of expertise)
+  Create and Perform a new Belief about The World (ideally a "how it works" or "what is good" statement)	
 
 DAY 3 >> CREATING TEAMWORK
-Interview with the Players for the first
-  Receive three Aspects (informed characteristics) from the other players and the Handler
-  Choose one Strategy (psychological trait)
 During Play...
-  Create and Perform Second First Key Ability (a specific "action" of expertise)
-  Create and Perform a minor Bond (obligation) with another player
+  Create your Second Key Ability (a specific "action" of expertise)
+  Create and Resolve a minor Bond (obligation) with another player
   Resolve a Showdown (major conflux of plot points)
-  Resolve the Belief "I must follow my orders" 
-  Resolve the Desire "I want to be selected to join the TimeKiller agency"
 
-  
-DAY 4 >> THE FIRST MISSION
-Recieve Official Documents
+DAY 4 >> CREATING INTRIGUE
+Preliminary Debriefing and Psyche Evaluation with the Players
+  Receive three Aspects (informed characteristics) from the other players and the Handler
+  Receive Merits and Reprimands
+Request some additional Certifications
+Create a number of Allies and Contacts
+Choose a number of Affiliations
+Confidentially...
+  Choose one Strategy (psychological trait)
+  Derive your complete Logic Matrix and receive associated benefits
+  Resolve the Belief "Everything will be fine if I follow my orders" and replace it
+  Resolve the Desire "I want to be selected to join the Agency" and replace it
+  Choose your Fault
+
+DAY 5 >> PAYOFF: THE FIRST MISSION
+Receive Official Documents
   Keycard
   Access Cards
   Service History
-Briefing with Handler
+Full Briefing (mission overview) with Handler before deployment
 
 
-//PHASE 3 >> PSYCH EVAL
-Strategies	Beliefs
-Personality 	Aspects
-Desire				
-Fault
-Bonds
-
-//PHASE 4 >> AFTER ACTION REPORTS
-Executive Summary
-Overview	Capabilities	Conclusion	Areas of Improvement
-Merits		Reprimands
-Lessons Learned
-Plot Points	Clues
-
-//PHASE 5 >> WEB SURVEILLANCE
-Allies		Opponent	Contacts	Affiliations
-Symbolic Objects
-
-//PHASE 6 >> TOP SECRET CONFIDENTIAL INTELLIGENCE
-Timeline	History		Future
-
- 
-Keycards and Access Cards to be stored in clear card holders, clipped or lanyarded.
-Psyche and AAR documents to be stored in a “good guys” Service History folder.
-Surveillance to be stored in a “bad guys” Agent Profile folder.
-Top Secret to be stored in a sealed Manila Envelope.
 
 >> CLEAR CARD HOLDER
 >> KEYCARD
