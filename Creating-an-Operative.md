@@ -98,8 +98,6 @@ Receive Official Documents
 Full Briefing (mission overview) with Handler before deployment
 
 
-
->> CLEAR CARD HOLDER
 >> KEYCARD
 Division	Attributes	Skills
 Title		Grade		Rank
@@ -108,24 +106,26 @@ Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
 Key Abilities
 	
->> CLEAR CARD HOLDER
->> SECURE AREA ACCESS CARD
+>> SECURE ACCESS CARD
 Equipment
 Certifications
 
->> GOOD GUY SEALED MANILA ENVELOPE
->> PSYCH EVAL
-Strategies	Beliefs
-Personality 	Aspects
-Desire				
-Fault
-
->> GOOD GUY SERVICE HISTORY FOLDER
 >> BRIEFING PACKET
 Mission		Objectives	Assets		Projections
-Contacts
->> BACKGROUND CHECK
-History
+Contacts	Opponents
+
+>> PERSONNEL FILE
+Division	Attributes	Skills		Key Abilities
+Title		Grade		Rank
+Name		Core		Date of Birth
+Facial Scan	Voice Scan
+Approval	Signature	Date Issued	Station Code	Serial Number
+Background	
+Awards		Citations	Reprimands	Performance Evaluations
+Reputations
+Concerns
+Equipment	Certifications
+
 >> AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
@@ -133,8 +133,8 @@ Merits		Reprimands
 Lessons Learned
 Plot Points	Clues		Awarded Experience
 
->> BAD GUY "ENEMY INTELLIGENCE" FOLDER
->> WEB SURVEILLANCE
-Allies		Opponent	Affiliations
-Equipment Modifications
-Symbolic Objects
+>> PSYCH EVAL
+Strategy	Role
+Beliefs		Desire
+Personality
+Fault
