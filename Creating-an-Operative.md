@@ -56,7 +56,6 @@ Service Record is the personal work history of the character during their tenure
 
 -------------------
 
-
 PHASE 1 >> CHARACTER BASICS
 Optionally, take the Entry Exam (character builder brainstormer and walkthrough)
 or
@@ -97,44 +96,32 @@ Receive Official Documents
   Service History
 Full Briefing (mission overview) with Handler before deployment
 
-
->> IDENTIFICATION BADGE
-Division	Attributes	Skills
-Title		Grade		Rank
-Name		Core		Date of Birth
-Facial Scan	Voice Scan
-Approval	Signature	Date Issued	Station Code	Serial Number
-	
->> SECURE ACCESS KEY CARDS
-Key Abilities
-Equipment
-Certifications
-
->> BRIEFING PACKET
-Mission		Objectives	Assets		Projections
-Contacts	Opponents
+-------------------
 
 >> PERSONNEL FILE
-Division	Attributes	Skills		Key Abilities
-Title		Grade		Rank
-Name		Core		Date of Birth
-Facial Scan	Voice Scan
+Name		Culture		Core
+Division		Title		Rank
+Date of Birth	Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
-Background	
-Awards		Citations	Reprimands	Performance Evaluations
-Reputations
-Concerns
-Equipment	Certifications
+---- File ----
+Background	Allies		Affiliations	Relationships
+Attributes	Skills		Certifications
+Awards		Citations	Reprimands
+Reputations	Concerns
+Beliefs		Desire		Personality
+
+>> BRIEFING PACKET
+Executive Overview
+Objectives	Assets		Equipment
+Time		Locations	Contacts	Opponents
+Projections
 
 >> AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
-Plot Points	Clues		Awarded Experience
+Plot Points
 
 >> PSYCH EVAL
-Strategy	Role
-Beliefs		Desire
-Personality
 Fault
