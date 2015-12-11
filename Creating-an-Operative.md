@@ -98,30 +98,32 @@ Full Briefing (mission overview) with Handler before deployment
 
 -------------------
 
->> PERSONNEL FILE
+PERSONNEL FILE
 Name		Culture		Core
 Division		Title		Rank
 Date of Birth	Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
+
 ---- File ----
+
 Background	Allies		Affiliations	Relationships
 Attributes	Skills		Certifications
 Awards		Citations	Reprimands
 Reputations	Concerns
 Beliefs		Desire		Personality
 
->> BRIEFING PACKET
+BRIEFING PACKET
 Executive Overview
 Objectives	Assets		Equipment
 Time		Locations	Contacts	Opponents
 Projections
 
->> AFTER ACTION REPORTS
+AFTER ACTION REPORTS
 Executive Summary
 Overview	Capabilities	Conclusion	Areas of Improvement
 Merits		Reprimands
 Lessons Learned
 Plot Points
 
->> PSYCH EVAL
+PSYCH EVAL
 Fault
