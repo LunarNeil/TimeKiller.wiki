@@ -100,7 +100,7 @@ Full Briefing (mission overview) with Handler before deployment
 
 PERSONNEL FILE
 Name		Culture		Core
-Division		Title		Rank
+Division	Title		Rank
 Date of Birth	Facial Scan	Voice Scan
 Approval	Signature	Date Issued	Station Code	Serial Number
 
