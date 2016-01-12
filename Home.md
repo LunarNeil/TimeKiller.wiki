@@ -48,8 +48,7 @@
 * [[Character Creation Chapter Overview]]
 * [[Operative Character Sheet Breakdown Review]]
 * [[Operative Design Basics Review]]
-* [[Operative Special Skills]]
-
+* [[Team Roles and Specialist Skills]]
 * [[Traits, Themes, and Flaws]]
 * [[Cog 1: Talents]]
 * [[Cog 2: Traits]]
