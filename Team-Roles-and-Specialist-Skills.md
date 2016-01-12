@@ -1,0 +1,15 @@
+Skills are special things your character knows or know how to do.  Operatives are naturally going to be skilled in many useful everyday things, like finding information on the net or operating a vehicle, so your special Skills refer to areas of expertise that require a high degree of specialized knowledge.  This means that Skills do not tell you what you can or cannot do competently, but what specific things you do with especially remarkable capability.
+
+Skills have a name and a number attached to them, usually written like this: _Botany 2D_.  Skill Names are descriptions to make it clear where the Skill matters, and the number is a bonus that the Skill applies to appropriate contests.  Skills are narrowly defined by topic, but broadly applicable to any of your attributes.  Botany may sound like a Think only Skill, but it could be used to Talk impressively to other scientists, or even help you Fight and Move through a jungle overgrown with carnivorous plants.
+
+Traits are your defining characteristics. These are a description of who your character appears to be according to the way they normally act and present themselves. This first impression perspective is often misleading in real life, but within fiction a character will communicate a great deal through presentation and performance. This is even true when the intention is to mislead the audience by displaying Traits that do not reflect the real nature or intentions of the character.
+
+Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
+
+_**Scene Crafting:**_ Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when their actions reinforce their Traits, something which is both useful and dangerous if those Traits can get them into trouble.
+
+_**Conflict Resolution:**_ Traits are not normally part of Conflict Resolution because Traits are normally not subject to contest. Players may still work to leverage their Traits to try and gain an advantage, but no mechanic exists to assess a bonus in this case, it is entirely up to the Handler.
+
+The one major exception is when the Trait pulls the Operative in the wrong direction. Some situations and some especially clever enemies will exploit the Traits of the character, forcing the player to go along with it or resolve this struggle as a contest against themselves.
+
+_**Character Generation:**_ Operatives will not be assigned Traits during character generation, but players will be allowed to assign several during their Trial Period. Players will follow all the normal character advancement rules for these starting Traits.
