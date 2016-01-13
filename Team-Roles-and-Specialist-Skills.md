@@ -1,10 +1,16 @@
-Skills are special things your character knows or know how to do.  Operatives are naturally going to be skilled in many useful everyday things, like finding information on the net or operating a vehicle, so your special Skills refer to areas of expertise that require a high degree of specialized knowledge.  This means that Skills do not tell you what you can or cannot do competently, but what specific things you do with especially remarkable capability.
+//sidebar//
+
+Nearly everyone in a modern society becomes adept at many useful everyday tasks, like finding information on the net or operating a vehicle.
+
+//sidebar//
+
+Skills are special things your character knows or know how to do.  Roles are collections of multiple Skills into a single job or area of expertise 
+
+Specialist Skills are more precise, requiring a high degree of specialized knowledge.  This means that your Skills are not what you can or cannot do competently, but what specific things you do with especially remarkable capability.
 
 Skills have a name and a number attached to them, usually written like this: _Botany 2D_.  Skill Names are descriptions to make it clear where the Skill matters, and the number is a bonus that the Skill applies to appropriate contests.  Skills are narrowly defined by topic, but broadly applicable to any of your attributes.  Botany may sound like a Think only Skill, but it could be used to Talk impressively to other scientists, or even help you Fight and Move through a jungle overgrown with carnivorous plants.
 
-Traits are your defining characteristics. These are a description of who your character appears to be according to the way they normally act and present themselves. This first impression perspective is often misleading in real life, but within fiction a character will communicate a great deal through presentation and performance. This is even true when the intention is to mislead the audience by displaying Traits that do not reflect the real nature or intentions of the character.
 
-Operatives are only given Traits for character aspects that exert a defining influence over them. As such, these will be treated as nearly incontestable elements of character that an Operative may rely upon in all normal circumstances. Traits which are weakly or inconsistently expressed are not Traits at all, but the normal ups and downs of any personality.
 
 _**Scene Crafting:**_ Traits are powerful tools for crafting scene characterization and for adding personality to your actions. Not only are these Traits seen through their actions, but the Traits of an Operative may be used by the Handler to add extra personality to the mission. Operatives have more momentum when their actions reinforce their Traits, something which is both useful and dangerous if those Traits can get them into trouble.
 
