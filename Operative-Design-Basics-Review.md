@@ -1,4 +1,4 @@
-
+Start by creating a moment and then from moving forwards with your characters.
 
 Many roleplaying games propose a simple idea:
 you create characters, then you begin play. We
