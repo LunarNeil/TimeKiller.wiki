@@ -1,12 +1,11 @@
-Operatives are the defenders of Earth and greatest heroes of humanity. They are the center of epic adventure and personal struggle, with grand narrative themes developed by you to guide them on an amazing journey. They are also regular people, most of the time, who have flaws and talents in equal measure.
-
-
 * Write Conversationally
 * //lorebox// = game lore sidebar
 * //devchat// = developer commentary, such as why this or alternatives
 * //tooltip// = explanations without any fuss
 
 $ signifies something to be fixed later.
+
+Operatives are the defenders of Earth and greatest heroes of humanity. They are the center of epic adventure and personal struggle, with grand narrative themes developed by you to guide them on an amazing journey. They are also regular people, most of the time, who have flaws and talents in equal measure.
 
 [[Game Rule Schrodinger Box]]
 
