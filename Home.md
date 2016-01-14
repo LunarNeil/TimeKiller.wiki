@@ -3,6 +3,8 @@
 * //devchat// = developer commentary, such as why this or alternatives
 * //tooltip// = explanations without any fuss
 
+$ signifies something to be fixed later.
+
 [[Game Rule Schrodinger Box]]
 
 > When something goes terribly wrong, when tragedy strikes the universe, when all hope is lost but one, the Operatives of the Office of Strategic Chronology are humanity's last line of defense.
