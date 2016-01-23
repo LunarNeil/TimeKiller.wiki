@@ -54,6 +54,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Setting Nuts and Bolts]]
 
 ## _**Character Creation**_
+* [[Campaign Seeds]]
 * [[Character Creation Chapter Overview]]
 * [[Operative Character Sheet Breakdown Review]]
 * [[Operative Design Basics Review]]
