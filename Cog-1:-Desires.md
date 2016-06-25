@@ -1,0 +1,9 @@
+While most players like to start developing characters from a backstory or from an interesting suite of abilities, the most important facet of any really interesting character is their desire line.  Desires and the desire line are the reason for a character to go out and struggle rather than stay home and watch Netflix.
+
+Well written character desires are designed to pay off well at the conclusion to the story. This is done by putting the desire of the character in opposition to their flaws, their opponents, and the adventure itself. This struggle between desires and that other stuff creates the dramatic tension that characters react to, and which we the audience experience. When writers weave symbols and meaning into these story elements it creates a struggle between themes that, when viewed in total, can elevate the plot from a mere progression of actions to a parable about the nature of life and the human condition.
+
+Characters in a cooperative game do not have the benefit of an author who can carefully craft their struggles to elicit a deeper understanding of human experience. Desire lines for game characters must then have room for evolution. This is more of a desire "tree" than a "line" to a single destination. The growth of the character must spring from events within the play, propel the character to new desires without abandoning the premise of the old, and be sensible to everyone at the table.
+
+#1 Grow from Play:  Character desires must start with a desire to play, and then modify from how the play changes the way the player feels about the character. Desires must motivate the play. One good way to do this is to make desires centered on rewards rather than a broad motivation. Everyone at the table should be able to tell when a desire has been achieved. It should have a definable victory point.
+
+#2 Propel new Desires:  Character desires have to build upon themselves.
