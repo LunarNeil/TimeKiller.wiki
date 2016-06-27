@@ -1,0 +1,9 @@
+Most players enjoy adding colorful Flaws to their characters. The real struggle is getting them to add flaws that are troublesome enough to actually challenge them and keep them from achieving their desires. Players are naturally hesitant to handicap themselves, so it should be stressed that Flaws are more like optional "boss monsters" to be challenged and overcome. You get to decide what challenge you are ready for, but you know the tougher the flaw, the greater the character growth.
+ 
+This does not mean that players should always burden their characters with the most crippling of flaws. Characters should always be fun to play and enjoyable to have at the table. Flaws should also be things which can be meaningfully challenged at the table. Like a desire, a flaw has to be something relevant to the game. It can take quite a while for a character to resolve their flaw, and being saddled with too many flaws will make the game frustrating for everyone. It can also be fun to take a break from challenging yourself and be "at the top of your game" for a while.
+
+Groups should be made from a mix of characters, some at high points and some at low points. This lets your team rely a bit more on the characters who "have it together" while the ones that are struggling play uphill.
+
+1 Fun to Play:  Flaws are challenges that you set for yourself, and should be fun for their own sake. If your flaw is just a chore, it's a bad flaw. You should have a flaw that feels like a worthy opponent, not just something that gets in the way.
+
+2 Enjoyable at the Table:  Flaws could easily create characters who are no fun to be around. That's entirely reasonable, but it's also no fun. So don't do that.
