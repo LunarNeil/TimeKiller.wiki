@@ -1,0 +1,7 @@
+Ties are your contacts and opponents. You've got some options to make either, but all of them are going to oppose you. It isn't like a good opponent can't still be an asset for advancing the story. No reason to make only friendlies.
+
+In an ideal case your opponent matrix is going to be filled with other player characters and the main villain, but I think it makes sense to have you and three others in a single wing of that matrix. That will help connect you to a larger context. I think you probably get more mileage out of opponents than friends, especially since these definitions can be fluid. Friends also become more of a drain on screen-time. If they're such good friends, why don't they come and help out?
+
+So if you think of a square, on two opposing ends are you and your frenemy, and then two nominal opponents elsewhere. People who don't cause you a lot of trouble, like your good friends, aren't as interesting. They may as well just be scene fluff. The people or organizations in your ties should be ones that actually tie you to something interesting outside of the mission, and they should be ones that are good at causing you trouble. Anything you put in the GM's hands will cause you trouble eventually.
+
+So that's three characters who should help work together to ruin your day. These don't start out as developed as a full character (or a flaw) but they are a foothold into that world.
