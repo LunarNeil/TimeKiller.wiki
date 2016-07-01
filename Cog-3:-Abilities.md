@@ -10,4 +10,6 @@ The other option is a super power that just gives you narrative control over the
 
 What's the least stupid option? Depends on goal. Skills are stupid when they make no sense. Aspects are stupid when they overwhelm reality. Both can be reigned in a bit by people who are judicious. The question always remains, what's best? What's the role? What's the purpose of these skill systems?
 
-It's really got to be some kind of arbitration between who want to do something and the game that wants people to struggle.  If everyone wants it to happen and there's no important reason why it shouldn't, there's really no reason why it should.
+It's really got to be some kind of arbitration between who want to do something and the game that wants people to struggle.  If everyone wants it to happen and there's no important reason why it shouldn't, there's really no reason why it should not.
+
+How many should we have?  I think we should be allowed to have as few or as many as we really like. It might make characters who are only GOOD at a few things, but that's okay, right?  All you need to be good at is one thing. It's really less important to be good a lot of things, or the same number of things, than it is to really embrace being good at the things you enjoy.
