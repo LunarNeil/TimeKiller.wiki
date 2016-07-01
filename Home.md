@@ -64,7 +64,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Cog 2: Flaws]]
 * [[Cog 3: Abilities]]
 * [[Cog 4: Background]]
-* [[Cog 5: Character]]
+* [[Cog 5: Persona]]
 * [[Cog 6: Ties]]
 * [[How To Create a Character Basics]]
 * [[Step 0: Choose Name, Human Type and Character Concepts]]
