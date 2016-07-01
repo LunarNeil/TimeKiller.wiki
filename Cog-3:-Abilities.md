@@ -13,3 +13,5 @@ What's the least stupid option? Depends on goal. Skills are stupid when they mak
 It's really got to be some kind of arbitration between who want to do something and the game that wants people to struggle.  If everyone wants it to happen and there's no important reason why it shouldn't, there's really no reason why it should not.
 
 How many should we have?  I think we should be allowed to have as few or as many as we really like. It might make characters who are only GOOD at a few things, but that's okay, right?  All you need to be good at is one thing. It's really less important to be good a lot of things, or the same number of things, than it is to really embrace being good at the things you enjoy.
+
+Do we want to just let people allocate dice?  I mean... honestly, why not?  So you get, like, 6 dice. Spread them out.
