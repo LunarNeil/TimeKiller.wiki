@@ -9,3 +9,5 @@ The most obvious are D&D style skills, where the abilities are themselves the sk
 The other option is a super power that just gives you narrative control over the event. Nobody really does that, but it could be done. It would be stupid though. Aspects work similarly to this but manage to be less stupid by merit of their tagging and fate spending mechanics. Aspect spamming leads to stupidity, however.
 
 What's the least stupid option? Depends on goal. Skills are stupid when they make no sense. Aspects are stupid when they overwhelm reality. Both can be reigned in a bit by people who are judicious. The question always remains, what's best? What's the role? What's the purpose of these skill systems?
+
+It's really got to be some kind of arbitration between who want to do something and the game that wants people to struggle.  If everyone wants it to happen and there's no important reason why it shouldn't, there's really no reason why it should.
