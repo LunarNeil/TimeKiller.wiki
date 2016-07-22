@@ -1,13 +1,34 @@
-### Archetype
-* TOWN: xxx
-** TOWN: xxx
-* TOWN: xxx
-* TOWN: xxx
-* TOWN: xxx
-* TOWN: xxx
+### Persona
+* CLASSIFICATION: xxx
+* ARCHETYPE: xxx
+* ADVANTAGES: xxx
+* SKILLIBUTES: xxx
+* (+) CODE: xxx
+* (+) SOCIAL MATRIX: xxx
 
 ### Occupation
-* TOWN: merchants can add things to the market and assign values?
+* SECTION: xxx
+* ROLE: xxx
+* ADVANTAGES: xxx
+* SKILLIBUTES: xxx
+* (+) SKILL ORIGIN: xxx
 
 ### Statistics
-* TOWN: can buy seats on the council? maybe they can buy the judge?  NPC?
+* HEALTH: xxx
+* ARMOR: xxx
+* DODGE: xxx
+* ENERGY: xxx
+* QUANTUM: xxx
+* HARDWARE: xxx
+* SAVES: xxx
+* MANEUVERS: xxx
+
+### Classified
+* SOCIAL NETWORK: xxx
+* ALLEGIANCE: xxx
+* (+) DESIRES: xxx
+* (+) FLAWS: xxx
+
+### Gear
+* ITEM1: xxx
+* ITEM2: xxx
