@@ -11,7 +11,7 @@
 * ROLE: xxx
 * ADVANTAGES: xxx
 * SKILLIBUTES: xxx
-* (+) SKILL ORIGIN: xxx
+* (+) EDUCATION: xxx
 
 ### Statistics
 * HEALTH: xxx
@@ -25,6 +25,7 @@
 
 ### Classified
 * SOCIAL NETWORK: xxx
+* ORIGIN
 * ALLEGIANCE: xxx
 * (+) DESIRES: xxx
 * (+) FLAWS: xxx
