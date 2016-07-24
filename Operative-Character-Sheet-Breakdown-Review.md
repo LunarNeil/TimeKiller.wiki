@@ -1,33 +1,34 @@
 ### Persona
-* CLASSIFICATION: xxx
 * ARCHETYPE: xxx
-* ADVANTAGES: xxx
-* SKILLIBUTES: xxx
-* (+) CODE: xxx
-* (+) SOCIAL MATRIX: xxx
+* (+) SKILLIBUTES: xxx
+* (+) SPECIALS: xxx
+* (+) CODE OF CONDUCT: xxx
+* ORIGIN: xxx
+* (+) CLASSIFICATION: xxx
+* (+) ADVANTAGES: xxx
 
 ### Occupation
-* SECTION: xxx
 * ROLE: xxx
-* ADVANTAGES: xxx
-* SKILLIBUTES: xxx
+* SECTION: xxx
 * (+) EDUCATION: xxx
+* (+) SKILLIBUTES: xxx
+* (+) ADVANTAGES: xxx
 
 ### Statistics
-* HEALTH: xxx
-* ARMOR: xxx
-* DODGE: xxx
+* HARDWARE: xxx
+* (+) HEALTH: xxx
+* (+) ARMOR: xxx
+* (+) DODGE: xxx
+* (+) SAVES: xxx
+* (+) MANEUVERS: xxx
 * ENERGY: xxx
 * QUANTUM: xxx
-* HARDWARE: xxx
-* SAVES: xxx
-* MANEUVERS: xxx
 
 ### Classified
-* SOCIAL NETWORK: xxx
-* ORIGIN
-* ALLEGIANCE: xxx
-* (+) DESIRES: xxx
+* SUBCULTURE: xxx
+* (+) ALLEGIANCE: xxx
+* (+) SOCIAL MATRIX: xxx
+* DESIRES: xxx
 * (+) FLAWS: xxx
 
 ### Gear
