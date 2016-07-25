@@ -9,20 +9,18 @@
 * **ARCHETYPE**: Archetypes are the broad characterization that your character hews to, in a relative sense. These can change over time. When you choose your archetype in character creation it will also grant you a bundle of skillibutes, specials, and the rough corners of a character concept that you can fill in. This makes it easier to start a character and have some character focused challenges right from the get-go.
 * (+) ADVANTAGES: Notable bonuses from your cultural and geographical background. These are not exhaustive, but they should distinguish you from other people of similar Archetypes or from different origins. The beat kind of advantages would be specific and valuable but not so important that you pick for them. You should appreciate the bonus but not take it much into account when designing characters.
 * (+) SKILLIBUTES: Attributes and Skill Proficiency combined. Skillibutes are chunky mechanical bits that represent serious investment in certain techniques. They are broad in focus and are required to "plug yourself into" a super skill check. There are also simple skills, but these are skill suites of lots of different things all rolled into one package of awesome ability.
-* (+) CODE: Codes are semi-serious honor bonds that you claim as something that puts you above the average person. Hewing to this code makes you look trustworthy, or at least predictable, in the public eye. This is also a way for you to get a bit of a boost sometimes. Normally this does little for you, but sticking to your code, and struggling against it sometimes, boils down the absurdity of the situation into an elegant mechanic.
+* (+) CODE: Codes are semi-serious honor bonds that you claim as something that puts you above the average person. Hewing to this code makes you look trustworthy, or at least predictable, in the public eye. This is also a way for you to get a bit of a boost sometimes. Normally this does little for you, but sticking to your code, and struggling against it sometimes, boils down the absurdity of the situation into an elegant mechanic! At least I would like it to be elegant, there's often a lot of problems trying to get these things to work without driving players (or DMs) absolutely bonkers. There's lots of mechanics that can be copied, but why not think about something cool? When does it matter? What does it matter if you break a code? I think there's going to be some cooler vectors with this.
 
 ### Occupation
-* **ROLE**: xxx
-* **SECTION**: xxx
-* (+) EDUCATION: xxx
-* (+) SKILLIBUTES: xxx
-* (+) ADVANTAGES: xxx
+* **ROLE**: What do you bring to the team specifically? What specialty do you have? There's plenty of ways to spin this stuff, but that's part of the fun. I think the Role of a character should be something that has a bit of flexibility to it.
+* **SECTION**: The group you work for has a lot of implications for the kind of skills you posses. It makes a lot of sense to pick one of those first. It means you need to have signed up, but, well, that only makes sense. You need to be a bit vetted first. So you pick one of these, which gets you a few extra skillibute points and then a separate place to place your dice pool.
+* (+) SKILLS: We need some kind of term for this, but these basic little skills are like specific things you know how to do. I think these are binary things--are you qualified for it, or not? There's going to be training involved in many of the complicated things you need to learn how to do, and you cannot simply "wing it" in every circumstance. The question is, where is the crossover between a physical skill you can flub, a mental skill you can guess, a mechanical skill that you need to rehearse, and a knowledge skill that you might have picked up? I think how we break down both skills and skillibutes is going to be an import. There may also be ratings that go for things like speed, strength, etc. Those may be built right into your classification or hardware. 
 
 ### Statistics
-* **HARDWARE**: xxx
-* (+) HEALTH: xxx
-* (+) ARMOR: xxx
-* (+) DODGE: xxx
+* **HARDWARE**: Just a rough name for the basic motor for your character. Hardware is going to determine a bunch of generic derived stats.
+* (+) HEALTH: Metric for tracking physical punishment until death. There's no point tracking bruises.
+* (+) ARMOR: It has to be tracked.
+* (+) DODGE: It also has to be tracked.
 * (+) SAVES: xxx
 * (+) MANEUVERS: xxx
 * **ENERGY**: xxx
