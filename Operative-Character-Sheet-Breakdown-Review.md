@@ -21,7 +21,7 @@
 * (+) HEALTH: Metric for tracking physical punishment until death. There's no point tracking bruises.
 * (+) ARMOR: It has to be tracked.
 * (+) DODGE: It also has to be tracked.
-* (+) SAVES: xxx
+* (+) SAVES: These have to be tracked and should be, in great part, a passive kind of thing. You should be able to move through and "scan the area" for things you are emininently qualified for. Rolling is fun but rolling for "you see the trap" is more annoying than it is fun.
 * (+) MANEUVERS: xxx
 * **ENERGY**: xxx
 * **QUANTUM**: xxx
