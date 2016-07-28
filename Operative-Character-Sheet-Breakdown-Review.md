@@ -1,26 +1,28 @@
-### 1. Section A - Code Amber: Engineers
-The Power Gamer wants to make his character bigger, tougher, buffer, and richer. However success is defined by the rules system you're using, this player wants more of it. He tends to see his PC as an abstraction, as a collection of super powers optimized for the acquisition of still more super powers. He pays close attention to the rules, with a special eye to finding quirks and breakpoints he can exploit to get large benefits at comparatively low costs. He wants you to put the "game" back in the term "roleplaying game", and to give him good opportunities to add shiny new abilities to his character sheet.
-
-### 2. Section R - Code Red: Soldiers
+### 1. Section R - Code Red: Soldiers
 The Butt-Kicker wants to let off steam with a little old-fashioned vicarious mayhem. He picks a simple, combat-ready character, whether or not that is the best route to power and success in the system. After a long day in the office or classroom, he wants his character to clobber foes and once more prove his superiority over all who would challenge him. He may care enough about the rules to make his PC an optimal engine of destruction, or may be indifferent to them, so long as he gets to hit things. He expects you to provide his character plenty of chances to engage in the aforementioned clobbering and superiority.
 
-### 3. Section B - Code Blue: Scientists
+### 2. Section A - Code Amber: Engineers
+The Power Gamer wants to make his character bigger, tougher, buffer, and richer. However success is defined by the rules system you're using, this player wants more of it. He tends to see his PC as an abstraction, as a collection of super powers optimized for the acquisition of still more super powers. He pays close attention to the rules, with a special eye to finding quirks and breakpoints he can exploit to get large benefits at comparatively low costs. He wants you to put the "game" back in the term "roleplaying game", and to give him good opportunities to add shiny new abilities to his character sheet.
+
+### 3. Section O - Code Gold: Command
+The Storyteller, like the method actor, is more inclined to the roleplaying side of the equation and less interested in numbers and experience points. On the other hand, he's more interested in taking part in a fun narrative that feels like a book or a movie than in strict identification with his character. He's quick to compromise if it moves the story forward, and may get bored when the game slows down for a long planning session. You can please him by introducing and developing plot threads, and by keeping the action moving, as would any skilled novelist or film director.
+
+### 4. Section B - Code Blue: Scientists
 The Tactician is probably a military buff, who wants chances to think his way through complex, realistic problems, usually those of the battlefield. He wants the rules, and your interpretation of them, to jibe with reality as he knows it, or at least to portray an internally consistent, logical world in which the quality of his choices is the biggest determining factor in his success or failure. He may view issues of characterization as a distraction. He becomes annoyed when other players do things which fit their PCs' personalities, but are tactically unsound. To satisfy him, you must provide challenging yet logical obstacles for his character to overcome.
 
 ### 5. Section V - Code Violet: Contact
 The Method Actor believes that roleplaying is a medium for personal expression, strongly identifying with the character he plays. He may believe that it's creatively important to establish a radically different character each time out. The method actor bases his decisions on his understanding of his character's psychology, and may become obstructive if other group members expect him to contradict it for rules reasons, or in pursuit of a broader goal. He may view rules as, at best, a necessary evil, preferring sessions in which the dice never come out of their bags. Situations that test or deepen his personality traits are your key to entertaining the method actor.
 
-### 6. Section O - Code Gold: Command
-The Storyteller, like the method actor, is more inclined to the roleplaying side of the equation and less interested in numbers and experience points. On the other hand, he's more interested in taking part in a fun narrative that feels like a book or a movie than in strict identification with his character. He's quick to compromise if it moves the story forward, and may get bored when the game slows down for a long planning session. You can please him by introducing and developing plot threads, and by keeping the action moving, as would any skilled novelist or film director.
+### 3. Section X - Code Black: Intelligence
+The Tactician is probably a military buff, who wants chances to think his way through complex, realistic problems, usually those of the battlefield. He wants the rules, and your interpretation of them, to jibe with reality as he knows it, or at least to portray an internally consistent, logical world in which the quality of his choices is the biggest determining factor in his success or failure. He may view issues of characterization as a distraction. He becomes annoyed when other players do things which fit their PCs' personalities, but are tactically unsound. To satisfy him, you must provide challenging yet logical obstacles for his character to overcome.
 
-Section G - Code Green - Mechanics, Engineering Specialists
-Section X - Code Black - Assassins, Black Operations
+Section G - Code Green - Rangers, Exploration Specialists
+
+### 9. Section [Null] - Nobody
+The Mad Scientist just wants to watch the world burn. Related but not too related is the Wangrod, who is happy to cause mischief but understands that this havoc is also justified by making an "insane" character or a character who has no great reason to be adventuring with a group. You can't really make a character just for them because they tend to be motivated by disruption more than anything else.
 
 ### 8. Section C - Code Cerulean: Staff
 The Casual Gamer is often forgotten in discussions of this sort, but almost every group has one. Casual gamers tend to be low key folks who are uncomfortable taking center stage even in a small group. Often, they're present to hang out with the group, and game just because it happens to be the activity everyone else has chosen. Though they're elusive creatures, casual gamers can be vitally important to a gaming group's survival. They fill out the ranks, which is especially important in games that spread vital PC abilities across a wide number of character types or classes. Especially if they're present mostly for social reasons, they may fill an important role in the group's interpersonal dynamic. Often they're the mellow, moderating types who keep the more assertive personalities from each other's throats -- in or out of character. I mention the casual player because the thing he most fervently wants is to remain in the background. He doesn't wnat to have to learn rules or come up with a plot hook for his character or engage in detailed planning. You may think it's a bad thing that he sits there for much of the session thumbing through your latest purchases from the comic book store, but hey, that's what he wants. The last thing you want to do is to force him into a greater degree of participation than he's comfortable with. (Of course, if everybody in the group is sitting there reading your comic books, you've definitely got a problem...)
-
-### 9. 
-The Mad Scientist.
 
 ### Origin
 * This is the most central single facet of any character, as it defines their entire progress until this point. Creating an origin that is interesting does actually make for fun just by itself. There are two ways to look at this though, and that's either as a starting place to modify everything else or as a combination of all the things you do. I think the more compelling choice is the latter, so that you actually develop a place that reflects who you are. This can then be explored by the game, can change to reflect the things you do, and sit in the game as a backstory world that hooks you into the overall experience. Like a great superhero game, you warp the world to reflect you. Origins should be the capstone to a great building process. That's why it's absolutely fine for you "not to know" until later in the play session, as you have yet to decide some of the specifics that define where you are really from and where you are, later, going back to. I like the idea of working the time travel concept into this more. But as it stands it's still great storytelling to build a world around character concepts. Especially since each player can easily be encouraged to invent a neighborhood, or a city, or a habitat all their own. We can constrain the boundaries of each of these by encouraging people to pick from a few different allegiances. 
@@ -46,16 +48,16 @@ The Mad Scientist.
 * (+) ARMOR: It has to be tracked.
 * (+) DODGE: It also has to be tracked.
 * (+) SAVES: These have to be tracked and should be, in great part, a passive kind of thing. You should be able to move through and "scan the area" for things you are emininently qualified for. Rolling is fun but rolling for "you see the trap" is more annoying than it is fun.
-* (+) MANEUVERS: xxx
-* **ENERGY**: xxx
-* **QUANTUM**: xxx
+* (+) MANEUVERS: Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can.
+* **ENERGY**: This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
+* **QUANTUM**: Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
 
 ### Classified
-* **SUBCULTURE**: xxx
-* (+) ALLEGIANCE: xxx
-* (+) SOCIAL MATRIX: xxx
-* **DESIRES**: xxx
-* (+) FLAWS: xxx
+* **SUBCULTURE**: Where in specific your character hails from, culturally. This helps you define some aspects of the world that has shaped you and establish key facets of your personality.
+* (+) ALLEGIANCE: Who are you working for when you're not working for TK?
+* (+) SOCIAL MATRIX: The people close to you that cause you problems.
+* **DESIRES**: What does your character need to be a better person and what do they want right now?
+* (+) FLAWS: What keeps them from getting what they want?
 
 ### Gear
 * ITEM1: xxx
