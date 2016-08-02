@@ -75,4 +75,20 @@ What's the downside? You can probably complain that you have too much predictabi
 
 The problem with guaranteed successes seems much smaller than the problem of complete randomness in the ability to succeed or fail at any given moment. Now, what it does mean is that you know (at any given moment again) if someone is going to passively succeed or fail at a given task. That does make it a bit more complex to do interesting scenario design, to be certain, but the upside is that you have to actually think out the skill tests you do. Maybe the passive successes become dice values once you need to check your values?  That could be done--it would lead to someone having (for example) a normal skill of 2, which is 2 successes. Then in some situations they have zero guaranteed successes and they roll them all?  Or anything 3 or above is a success.  Or...
 
-I do think the 'foundation skill' concept is cool and it's not very common.  The idea of rolling which makes your skill go up or down is also interesting. It could lead to real swings of luck, while also keeping your expected average within a certain range.
+I do think the 'foundation skill' concept is cool and it's not very common.  The idea of rolling which makes your skill go up or down is also interesting. It could lead to real swings of luck, while also keeping your expected average within a certain range.  So the general concept:
+
+* Roll for Resolution, not for success/fail
+* Challenges can take multiple attempts -- Tug of War is a real thing
+* You have a foundation skill rating
+* You can assume additional risk for additional dice
+* Successes add to your skill rating to determine success
+* If stressed, failures also reduce your foundation rating
+
+#### Pay Out: Breaking the Tension
+Do the stakes stay raised? They certainly should. You don't see a lot of moments where, mid conflict, the stakes lower. Usually you need someone to pay out and drop the pot. Paying out should be, potentially, a thing. You're fighting, now you're fighting on a bridge, now the bridge is on fire, and then... someone falls. But did the scene change because of a bridge break, or did the tension break because something changed in the scene? I think this is a place for narrative control that is still not pure fan-fiction.
+
+The idea would be this: you would get to a place where the stakes have been raised so many times that you're no longer able to comfortably stay in the fight. You haven't "lost it" yet but you don't want to get in over your head. So you pay out early. You fold, dropping the pot, and taking a hit that is going to be less than losing the whole thing. This gives you the initiative in writing your failure, rather than watching as something terrible happens as a result of going broke on the fight.
+
+So if Luke and Vader are fighting, they battle back and forth until things get tough--and then Vader, knowing he's losing control of the situation, takes a fall. This allows him to recoup and gain the upper hand again, rather than continuing to escalate the scene (raise the stakes) above what he's comfortable with. Luke then gets himself into a nasty spot and does the some, but loses a hand and his saber as he's pushed to the absolute brink.
+
+The idea here would be that the narrative stakes are themselves part of the push and pull of the scene and, in a gameified way, one can "cash out" or "fold" your narrative stakes out of the conflict and start a new hand. What this does is push a situation beyond the "I do this, you do this" back and forth and create a more dramatic payoff for scenes. This isn't necessarily a better result than something more specifically "stimulationist/gameist" in the way that D&D does it. But the difference is that you get to avoid using HP/magic points/consumables vs XP as the ante and the pot. It's maybe more elegant to eschew materials in this case, but it does have a less direct correlation.
