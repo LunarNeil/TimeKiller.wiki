@@ -54,7 +54,7 @@ The Tactician is probably a military buff, who wants chances to think his way th
 * **SUBCULTURE**: Where in specific your character hails from, culturally. This helps you define some aspects of the world that has shaped you and establish key facets of your personality.
 * (+) ALLEGIANCE: Who are you working for when you're not working for TK?
 * (+) SOCIAL MATRIX: The people close to you that cause you problems.
-* **DESIRES**: What does your character need to be a better person and what do they want right now?
+* **AMBITIONS**: What does your character need to be a better person and what do they want right now?
 * (+) FLAWS: What keeps them from getting what they want?
 
 ### Gear
