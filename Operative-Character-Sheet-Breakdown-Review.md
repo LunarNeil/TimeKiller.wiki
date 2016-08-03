@@ -25,7 +25,9 @@ The Tactician is probably a military buff, who wants chances to think his way th
 ### Origin
 * This is the most central single facet of any character, as it defines their entire progress until this point. Creating an origin that is interesting does actually make for fun just by itself. There are two ways to look at this though, and that's either as a starting place to modify everything else or as a combination of all the things you do. I think the more compelling choice is the latter, so that you actually develop a place that reflects who you are. This can then be explored by the game, can change to reflect the things you do, and sit in the game as a backstory world that hooks you into the overall experience. Like a great superhero game, you warp the world to reflect you. Origins should be the capstone to a great building process. That's why it's absolutely fine for you "not to know" until later in the play session, as you have yet to decide some of the specifics that define where you are really from and where you are, later, going back to. I like the idea of working the time travel concept into this more. But as it stands it's still great storytelling to build a world around character concepts. Especially since each player can easily be encouraged to invent a neighborhood, or a city, or a habitat all their own. We can constrain the boundaries of each of these by encouraging people to pick from a few different allegiances. 
 
-### Classification
+### Classification (?)
+I think this might need the axe. Sure, you can be structurally different from other people. But I think it's more compelling to ask how you use what you are, and that's too broad to gain from dividing people into groups. What we can do is offer people special doodad packages to give people super powers. The one distinction may be humans and others, including robots and aliens, because of basic biological restrictions. The question is, then, how many species do we have for people to play as? I think it's probably going to be just one.
+
 * **BUILDING BLOCKS**: This is what you are made from, more or less. Classifications imply something about the tech level and cultural norms of where you came from, but do not restrain you from taking on any Occupation. Possibly not Archetype either. Some are going to be a better fit than others, but people love edge cases so having an unusual combination is not only inevitable, it is often the entire point of character creation.
 * (+) SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
 
@@ -56,6 +58,7 @@ The Tactician is probably a military buff, who wants chances to think his way th
 * (+) SOCIAL MATRIX: The people close to you that cause you problems.
 * **AMBITIONS**: What does your character need to be a better person and what do they want right now?
 * (+) FLAWS: What keeps them from getting what they want?
+* (??) PARADOX: I think it would be great to use the concept of "Paradox" as something character-related. Thus it fits in-theme, it has an element of choice or destiny or regret or whatever else makes you want to do things, and it implies a struggle.
 
 ### Gear
 * ITEM1: xxx
