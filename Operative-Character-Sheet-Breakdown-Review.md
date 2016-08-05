@@ -42,7 +42,7 @@ I think this might need the axe. Sure, you can be structurally different from ot
 * **SECTION**: The group you work for has a lot of implications for the kind of skills you posses. It makes a lot of sense to pick one of those first. It means you need to have signed up, but, well, that only makes sense. You need to be a bit vetted first. So you pick one of these, which gets you a few extra skillibute points and then a separate place to place your dice pool.
 * (+) SKILLS: We need some kind of term for this, but these basic little skills are like specific things you know how to do. I think these are binary things--are you qualified for it, or not? There's going to be training involved in many of the complicated things you need to learn how to do, and you cannot simply "wing it" in every circumstance. The question is, where is the crossover between a physical skill you can flub, a mental skill you can guess, a mechanical skill that you need to rehearse, and a knowledge skill that you might have picked up? I think how we break down both skills and skillibutes is going to be an import. There may also be ratings that go for things like speed, strength, etc. Those may be built right into your classification or hardware. 
 
-### Statistics
+# Statistics
 * **HARDWARE**: Just a rough name for the basic motor for your character. Hardware is going to determine a bunch of generic derived stats.
 * (+) HEALTH: Metric for tracking physical punishment until death. There's no point tracking bruises.
 * (+) ARMOR: It has to be tracked.
