@@ -65,7 +65,7 @@ I think this might need the axe. Sure, you can be structurally different from ot
 * ITEM2: xxx
 
 
-# MATH!
+### MATH!
 Okay, so.  The math has got to be super simple.  Adding things to other things is pretty standard but it is also annoying. Having automatic success levels will give you a basis of skill that you can coast on. This is pretty realistic and keeps everything from being unreliable. But if things are "stressed" or "rushed" then maybe your extra exertion can go wrong and cause a botch. Maybe you are better than that--but because you were rushed, you made a stupid mistake. That's okay! It is very normal.
 
 So if you have a few natural successes from a good rating, how do you get those other dice?  I think you get the extra dice by asking to take on a bit of additional risk. You ante up. What are the stakes? This makes the situation flow normally. If you are a master swordsman then you can set the stakes low and have almost nothing to worry about. That's fine. You don't get a lot of bonus dice but it is almost impossible for you to lose. The guy you are picking on might be really motivated and taking on a lot of additional risk. That means he might be throwing a lot of dice all at once. On average they might not be doing very well, but they might get lucky, or they might have something on their side.
