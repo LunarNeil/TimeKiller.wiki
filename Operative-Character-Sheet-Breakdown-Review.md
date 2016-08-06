@@ -12,9 +12,7 @@ When you're done your character will have a history, a bunch of links to the wor
 * (+) HOME ADDRESS: Some basic concept of where you are from, or live now, if those two are different. The only real importance this has is giving where you're from a name.
 * (++) SUBCULTURE: Subcultures are a division within the dominant culture you swear allegiance to. This might be only as important as a few key bits of fluff about where you're from, if you were rich or poor, and so on.
 * (++) SOCIAL MATRIX: The people close to you that cause you problems. This could probably be rolled into subculture as some kind of generic home turf category.
-* **AMBITIONS**: What does your character need to be a better person and what do they want right now?
-* (+) FLAWS: What keeps them from getting what they want?
-* (??) PARADOX: I think it would be great to use the concept of "Paradox" as something character-related. Thus it fits in-theme, it has an element of choice or destiny or regret or whatever else makes you want to do things, and it implies a struggle.  Maybe the Paradox of a character is their flaw/ambition duality?  What do you want? Why don't you get it? This is a curious kind of struggle to have, after all, and building it in with a concept like "Paradox" might make it more palatable to the theme-minded folks. Having a paradox at the heart of a character's motivations may be, in a way, simplistic. But it is understandable.
+* (+++) PARADOX: Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
 
 # Persona
 * **ARCHETYPE**: Archetypes are a package deal of broad character traits that include your basic **Social Attribute Scores** and the advantages that help define your outward seeming personality. This does not define who you are on the inside, but it does help structure some of how you are perceived.
