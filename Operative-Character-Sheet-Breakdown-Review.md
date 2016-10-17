@@ -8,11 +8,13 @@
 ### PARADOX: Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
 
 # Archetype
-###
+### CONFLICT SCORES:
 ### SOCIAL ATTRIBUTE SCORES: Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
 ### BONUS SKILLS: These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
 ### ADVANTAGES: The special traits which give you some benefits that aren't easily defined by skills or skillibutes. You get a few of these by default so that you start off with some non-exclusive quirks. The point is to give you a lever or two to pull based on personality, but not to stuff you into a pigeonhole. 
 ### CODE: The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
+### SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
+### SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
 ### HISTORY:
 
 # Career
@@ -28,9 +30,7 @@
 ### MANEUVERS: Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can.
 ### ENERGY: This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
 ### QUANTUM: Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
-
-* **BUILDING BLOCKS**: This is what you are made from, more or less. Classifications imply something about the tech level and cultural norms of where you came from, but do not restrain you from taking on any Occupation. Possibly not Archetype either. Some are going to be a better fit than others, but people love edge cases so having an unusual combination is not only inevitable, it is often the entire point of character creation.
-* (+) SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
+### TARGET MATRIX
 
 --------------------------------------------------------------------------------
 
