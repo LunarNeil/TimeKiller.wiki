@@ -3,12 +3,14 @@
 Sponsors are the source of your character's membership status within the group. These sponsors need to have "good standing" with the group, but the real reason you ask this question is to get the player to commit to a group of backers. Getting sponsorship is really valuable even if you want to be an independent heroic type and not an agent of state powers.
 ### CODE
 The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
+### HISTORY
+The things that you've been through.
 ### PARADOX
 Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
 ### BONUS SKILLS
 These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
 
-# Origin
+# Social Origin
 ### BLOCK
 Blocks are the group you align yourself with for services and representation. These have relatively little to do with your activities, but they tie you to a wider world and give you some context to understand what culture or economy your character is tied to when not on adventure.
 ### PERSONAL ADVANTAGES
@@ -17,8 +19,6 @@ The special traits which give you some benefits that aren't easily defined by sk
 This is a nice little matrix of social contacts and obligations which gives you a foothold in the world. Even people without a family will have friends, or social connections, or even a favorite resturant.
 ### SOCIAL ATTRIBUTE SCORES
 Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
-
-### HISTORY
 
 # Career
 ### OCCUPATIONAL ATTRIBUTE SCORES
@@ -29,14 +29,16 @@ These are some simple bonuses just to help give each of the career paths their o
 The special traits which give you some benefits that aren't easily defined by skills or skillibutes. While the section advantages are going to be pretty limited there's bound to be something analogous. We will probably change the name once we figure out what is more appropriate for this. I like the idea of picking up PhD's and Service Histories and stuff to help flesh out the things you've done. Adding a few previous campaigns to your sheet gives you automatic history hooks, which are awesome.
 
 # Hardware
-### CONFLICT SAVES (ADVERBS AND ADJECTIVES)
+### CONFLICT SAVES (reference approaches from Fate)
 These are combat and reaction ratings, but instead of being skills they're treated more like saving throws. What does your character fall back upon when they have nothing else left? Do they fight or flee? How well do they do those things? These saves are meant to specifically refer to the self preservation abilities of your character when they are stressed, in a life threatening situation, and when there is no skill or training for them to rely on. 
+### MANEUVERS
+Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can. Might be related to above.
 ### TARGET MATRIX
-Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on bodies and the unpleasent consequences of violence.
+Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on bodies and the unpleasant consequences of violence.
 ### ARMOR
 Armor and environmental protection are important for understanding how things are interacting with you. There is probably one aspect that works as a super save to determine if something does anything at all, and a more verbose one that determines if it does something interesting.
-### MANEUVERS
-Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can.
+### GEAR
+Items and cybers and so on.
 ### ENERGY
 This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
 ### QUANTUM
