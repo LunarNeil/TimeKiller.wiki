@@ -1,19 +1,20 @@
-# Origin
+# Identity
 ### SPONSOR
-Test test test.
-### ALLEGIANCE
-### LOYALTIES
-### HOME ADDRESS: Some basic concept of where you are from, or live now, if those two are different. The only real importance this has is giving where you're from a name.
-### SUBCULTURE: Subcultures are a division within the dominant culture you swear allegiance to. This might be only as important as a few key bits of fluff about where you're from, if you were rich or poor, and so on.
-### SOCIAL MATRIX: The people close to you that cause you problems. This could probably be rolled into subculture as some kind of generic home turf category.
-### PARADOX: Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
+Sponsors are the source of your character's membership status within the group. These sponsors need to have "good standing" with the group, but the real reason you ask this question is to get the player to commit to a group of backers. Getting sponsorship is really valuable even if you want to be an independent heroic type and not an agent of state powers.
+### CODE
+The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
+### BONUS SKILLS
+These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
+
+# Origin
+### BLOCK
+Blocks are the group you align yourself with for services and representation. These have relatively little to do with your activities, but they tie you to a wider world and give you some context to understand what culture or economy your character is tied to when not on adventure.
+### SOCIAL ATTRIBUTE SCORES: Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
+### ADVANTAGES: The special traits which give you some benefits that aren't easily defined by skills or skillibutes. You get a few of these by default so that you start off with some non-exclusive quirks. The point is to give you a lever or two to pull based on personality, but not to stuff you into a pigeonhole. 
+### SOCIAL MATRIX
 
 # Archetype
 ### CONFLICT SCORES:
-### SOCIAL ATTRIBUTE SCORES: Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
-### BONUS SKILLS: These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
-### ADVANTAGES: The special traits which give you some benefits that aren't easily defined by skills or skillibutes. You get a few of these by default so that you start off with some non-exclusive quirks. The point is to give you a lever or two to pull based on personality, but not to stuff you into a pigeonhole. 
-### CODE: The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
 ### SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
 ### SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
 ### HISTORY:
@@ -32,6 +33,8 @@ Test test test.
 ### ENERGY: This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
 ### QUANTUM: Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
 ### TARGET MATRIX
+
+### PARADOX: Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
 
 --------------------------------------------------------------------------------
 
