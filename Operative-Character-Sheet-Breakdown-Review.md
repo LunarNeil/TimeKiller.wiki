@@ -1,4 +1,38 @@
-213 180 090 411 21
+# Origin
+### SPONSOR
+### ALLEGIANCE
+### LOYALTIES
+### HOME ADDRESS: Some basic concept of where you are from, or live now, if those two are different. The only real importance this has is giving where you're from a name.
+### SUBCULTURE: Subcultures are a division within the dominant culture you swear allegiance to. This might be only as important as a few key bits of fluff about where you're from, if you were rich or poor, and so on.
+### SOCIAL MATRIX: The people close to you that cause you problems. This could probably be rolled into subculture as some kind of generic home turf category.
+### PARADOX: Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
+
+# Archetype
+###
+### SOCIAL ATTRIBUTE SCORES: Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
+### BONUS SKILLS: These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
+### ADVANTAGES: The special traits which give you some benefits that aren't easily defined by skills or skillibutes. You get a few of these by default so that you start off with some non-exclusive quirks. The point is to give you a lever or two to pull based on personality, but not to stuff you into a pigeonhole. 
+### CODE: The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
+### HISTORY:
+
+# Career
+### OCCUPATIONAL ATTRIBUTE SCORES: Your career skillibutes are set to what it would require to minimally qualify for a section. This makes certain that you are capable of doing the job you are tasked to do.
+### BONUS SKILLS: These are some simple bonuses just to help give each of the career paths their own selection of specialty skills.
+### ADVANTAGES: The special traits which give you some benefits that aren't easily defined by skills or skillibutes. While the section advantages are going to be pretty limited there's bound to be something analogous. We will probably change the name once we figure out what is more appropriate for this. I like the idea of picking up PhD's and Service Histories and stuff to help flesh out the things you've done. Adding a few previous campaigns to your sheet gives you automatic history hooks, which are awesome.
+
+# Hardware
+### HEALTH: Metric for tracking physical punishment until death. There's no point tracking bruises.
+### ARMOR: It has to be tracked.
+### DODGE: It also has to be tracked.
+### SAVES: These have to be tracked and should be, in great part, a passive kind of thing. You should be able to move through and "scan the area" for things you are emininently qualified for. Rolling is fun but rolling for "you see the trap" is more annoying than it is fun.
+### MANEUVERS: Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can.
+### ENERGY: This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
+### QUANTUM: Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
+
+* **BUILDING BLOCKS**: This is what you are made from, more or less. Classifications imply something about the tech level and cultural norms of where you came from, but do not restrain you from taking on any Occupation. Possibly not Archetype either. Some are going to be a better fit than others, but people love edge cases so having an unusual combination is not only inevitable, it is often the entire point of character creation.
+* (+) SPECIALS: Some kind of rule to accentuate the class. These should be like a big category of oddness that is available just to you because of your design and theme. People will naturally look for unusual characters, or really powerful ones, or ones not represented. Giving some subtle differentiation allows players to feel special without it overwhelming their characters.
+
+--------------------------------------------------------------------------------
 
 # Origin
 This is the most central single facet of any character, as it defines their entire progress until this point. Origin is a combination of background stuff--your history, where you grew up, how you were educated, what happened to you, and why you have gone through the lengthy and dangerous training to become a time agent. In creating an origin you essentially build a small world around your character which helps to mirror the kind of person they are. This is like creating Gotham around Batman, rather than the reverse. It allows you to throw your character into sharp relief and demonstrate in an external way some of the internal conflicts that they have. It also gives you a base of operations for your character.
