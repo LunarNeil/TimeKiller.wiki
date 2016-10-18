@@ -1,12 +1,12 @@
 # Identity
-### SPONSOR
-Sponsors are the source of your character's membership status within the group. These sponsors need to have "good standing" with the group, but the real reason you ask this question is to get the player to commit to a group of backers. Getting sponsorship is really valuable even if you want to be an independent heroic type and not an agent of state powers.
+#### SPONSOR
+Sponsors are the financial and social backers that give your character standing within the group. These can be corporations, nations, or organizations that can vouch for you with the group. This is the core of your social/identity aspect, and your choice of sponsor says a lot about the culture your character sees the world through. It is also your first hook into the wider world and the easiest choice to make, as all of them are "good choices" and will create interesting opportunities no matter how you choose to treat your sponsorship.
 ### CODE
-The oath you take or the personal code you keep to. The idea is to create fun tension between your heroic persona and your pragmatic self. It's not quite alignment, and this will have some hook back to your sponsor, but there is still a lot of latitude for personal expression. Because this also has something to do with other parts of your character (ie, your sponsor) this might be a phase two choice.
-### HISTORY
-The things that you've been through.
+Codes of Conduct are a "promise" you keep with the society of the game world. Codes are part of the branding of your character, and part of the way your superiors evaluate your performance. This is a simple distillation of a complex "right and wrong" argument that your character makes. This establishes some moral tension for your character, a basis for your personality, and informs the group something interesting about what you value.
 ### PARADOX
 Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
+### HISTORY
+The things that you've been through.
 ### BONUS SKILLS
 These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
 
