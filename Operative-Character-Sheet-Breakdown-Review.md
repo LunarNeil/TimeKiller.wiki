@@ -1,13 +1,13 @@
 # Identity
-#### SPONSOR
+### SPONSOR
 Sponsors are the financial and social backers that give your character standing within the group. These can be corporations, nations, or organizations that can vouch for you with the group. This is the core of your social/identity aspect, and your choice of sponsor says a lot about the culture your character sees the world through. It is also your first hook into the wider world and the easiest choice to make, as all of them are "good choices" and will create interesting opportunities no matter how you choose to treat your sponsorship.
 ### CODE
 Codes of Conduct are a "promise" you keep with the society of the game world. Codes are part of the branding of your character, and part of the way your superiors evaluate your performance. This is a simple distillation of a complex "right and wrong" argument that your character makes. This establishes some moral tension for your character, a basis for your personality, and informs the group something interesting about what you value.
 ### PARADOX
-Your internal antagonism between your need and your flaw. This is a super important aspect of defining your character so it's the last major thing you set up, and therefore it's the "best picture" of what you want to do with your character moving forward.
-### HISTORY
+Paradox is a temporary state of heightened antagonism between a need and a flaw, often bridged by a more immediate desire. This manifests as an intense internal struggle within the character, leading to a climatic resolution. Paradox within the game exists as a way to avoid overly "edgy" characters, while also utilizing grand dramatic flaws in moderation as a way to spur character growth.
+#### HISTORY
 The things that you've been through.
-### BONUS SKILLS
+#### BONUS SKILLS
 These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
 
 # Social Origin
