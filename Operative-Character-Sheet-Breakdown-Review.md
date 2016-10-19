@@ -5,28 +5,24 @@ Sponsors are the financial and social backers that give your character standing 
 Codes of Conduct are a "promise" you keep with the society of the game world. Codes are part of the branding of your character, and part of the way your superiors evaluate your performance. This is a simple distillation of a complex "right and wrong" argument that your character makes. This establishes some moral tension for your character, a basis for your personality, and informs the group something interesting about what you value.
 ### PARADOX
 Paradox is a temporary state of heightened antagonism between a need and a flaw, often bridged by a more immediate desire. This manifests as an intense internal struggle within the character, leading to a climatic resolution. Paradox within the game exists as a way to avoid overly "edgy" characters, while also utilizing grand dramatic flaws in moderation as a way to spur character growth.
-#### HISTORY
-The things that you've been through.
-#### BONUS SKILLS
-These are some simple bonuses just to help give each of the personality types some extra rounding out where it makes sense.
+#### ?-FALLOUT
+Placeholder to the concept from Dogs. Fallout is a wonderful concept that details, in purely game terms, the kind of baggage you build up from interactions of all kinds. This is a great vehicle for all sorts of "damage" and the stories you generate while dealing with it. I want to remake this concept to fit my game in specific, so this is just a placeholder.
+#### ?-BONUS SKILLS
+Placeholder again. I personally like the idea of "special skills" or skill-like effects arising from history, and wrapping that up with the concept of fallout into a single combined concept that treats your experiences (good or bad) as something you can leverage.
 
 # Social Origin
 ### BLOCK
-Blocks are the group you align yourself with for services and representation. These have relatively little to do with your activities, but they tie you to a wider world and give you some context to understand what culture or economy your character is tied to when not on adventure.
-### PERSONAL ADVANTAGES
-The special traits which give you some benefits that aren't easily defined by skills or skillibutes. You get a few of these by default so that you start off with some non-exclusive quirks. The point is to give you a lever or two to pull based on personality, but not to stuff you into a pigeonhole. 
+Blocks are voluntary digital citizenships of the future. This is a tie to the larger world. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SOCIAL MATRIX
-This is a nice little matrix of social contacts and obligations which gives you a foothold in the world. Even people without a family will have friends, or social connections, or even a favorite resturant.
-### SOCIAL ATTRIBUTE SCORES
-Your social skillibutes are defined by your archetype because it so obviously would be. This means that you can be as social or antisocial as you want without it having implications to the rest of your abilities. There are some merits to being less of a social butterfly, but those mostly crop up in skills and advantages.
+Social Matrix is a representation of the web of social contacts and obligations of your character. This is primarily a tool for the player to visualize the landmarks of their social geography. It can also be used, perhaps with a bit of machinery, as a method to create oppositions in the character's social network the same way you do when creating character tensions. I think most of that machinery would lie within the GM's purview.
+#### ?-SOCIAL ATTRIBUTE SCORES
+Social Attribute Scores are complex skillibutes for social interactions. These are determined by 
+
 
 # Career
-### OCCUPATIONAL ATTRIBUTE SCORES
+### ?-OCCUPATIONAL ATTRIBUTE SCORES
 Your career skillibutes are set to what it would require to minimally qualify for a section. This makes certain that you are capable of doing the job you are tasked to do.
-### BONUS SKILLS
-These are some simple bonuses just to help give each of the career paths their own selection of specialty skills.
-### ADVANTAGES
-The special traits which give you some benefits that aren't easily defined by skills or skillibutes. While the section advantages are going to be pretty limited there's bound to be something analogous. We will probably change the name once we figure out what is more appropriate for this. I like the idea of picking up PhD's and Service Histories and stuff to help flesh out the things you've done. Adding a few previous campaigns to your sheet gives you automatic history hooks, which are awesome.
+
 
 # Hardware
 ### CONFLICT SAVES (reference approaches from Fate)
