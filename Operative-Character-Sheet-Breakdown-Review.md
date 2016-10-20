@@ -8,12 +8,13 @@ Paradox is a temporary state of heightened antagonism between a need and a flaw,
 #### ?-HISTORY (reference fallout from dogs)
 Placeholder to the concept from Dogs. Fallout is a wonderful concept that details, in purely game terms, the kind of baggage you build up from interactions of all kinds. This is a great vehicle for all sorts of "damage" and the stories you generate while dealing with it. I want to remake this concept to fit my game in specific, so this is just a placeholder.
 
+
 # Social Origin
 ### BLOCK
 Blocks are voluntary digital citizenships of the future. This is a tie to the larger world. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SOCIAL MATRIX
 Social Matrix is a representation of the web of social contacts and obligations of your character. This is primarily a tool for the player to visualize the landmarks of their social geography. It can also be used, perhaps with a bit of machinery, as a method to create oppositions in the character's social network the same way you do when creating character tensions. I think most of that machinery would lie within the GM's purview.
-### SOMETHIN'?
+#### SOMETHIN'?
 There should be some kind of method to work with social leveraging--some kind of social scanning ability in particular, to allow you to know what someone would be responsive to. Leveraging knowledge of something is a smart way to make it relevant in an argument, for example, especially if that's what is at stake. Diplomacy and such are kinda stupid skills. Now, having dispositions is also kinda stupid. So do we need anything for this? Probably not. But having skills which can be leveraged makes sense, as well as a mechanic to leverage them. But applications and knowledge of social situations is one way to handle that. In any case it's way better and realistic to have people leverage the things they have.
 
 # Capabilities
@@ -35,6 +36,15 @@ Items and cybers and so on.
 This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
 ### QUANTUM
 Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
 
 --------------------------------------------------------------------------------
 
