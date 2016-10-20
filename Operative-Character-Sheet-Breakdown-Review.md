@@ -11,9 +11,7 @@ Placeholder to the concept from Dogs. Fallout is a wonderful concept that detail
 
 # Social Origin
 ### BLOCK
-**(Hook)**
-
-Blocks are voluntary digital citizenships of the future. This is a tie to the larger world. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
+**(Story Hook)** Blocks are voluntary digital citizenships of the future. This is a tie to the larger world. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SOCIAL MATRIX
 Social Matrix is a representation of the web of social contacts and obligations of your character. This is primarily a tool for the player to visualize the landmarks of their social geography. It can also be used, perhaps with a bit of machinery, as a method to create oppositions in the character's social network the same way you do when creating character tensions. I think most of that machinery would lie within the GM's purview.
 #### SOMETHIN'?
