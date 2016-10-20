@@ -33,11 +33,6 @@ Your career skillibutes are set to what it would require to minimally qualify fo
 #### ?-REACTION SAVES (reference approaches from Fate)
 **(DICE)**
 These are combat and reaction ratings, but instead of being skills they're treated more like saving throws. What does your character fall back upon when they have nothing else left? Do they fight or flee? How well do they do those things? These saves are meant to specifically refer to the self preservation abilities of your character when they are stressed, in a life threatening situation, and when there is no skill or training for them to rely on. 
-#### ?-MANEUVERS
-**(DICE)**
-Traits or abilities or whatever, but it has some wiggle room. Maneuvers cover basic things that everyone can do as well as special things that very few people can. Might be related to above.
-
-# Hardware
 ### TARGET MATRIX
 **(BANK)**
 Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on bodies and the unpleasant consequences of violence.
