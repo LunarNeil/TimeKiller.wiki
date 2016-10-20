@@ -1,3 +1,10 @@
+**Hooks** are little doodads that attach you to parts of the story. They do almost nothing on their own, but they do give you associations that matter to people in the game world.
+
+**Goals** are challenges you undertake to earn character advancement credit. Sometime the goal is linear, sometimes exploratory, and sometimes it is a balancing act.
+
+**Dices** are specifically related to conflict resolution or contest arbitration mechanics. They involve rolling the dice, so they all generate randomized points of no return.
+
+**Banks** are resource pools or trackers. Depending on the kind of resource it may feed into other mechanisms or it may simply be a book-keeping mechanism like a health track.
 # Identity
 ### SPONSOR
 **(HOOK)**
