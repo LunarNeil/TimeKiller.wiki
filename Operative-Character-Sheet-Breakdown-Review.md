@@ -5,10 +5,11 @@
 **Dices** are specifically related to conflict resolution or contest arbitration mechanics. They involve rolling the dice, so they all generate randomized points of no return.
 
 **Banks** are resource pools or trackers. Depending on the kind of resource it may feed into other mechanisms or it may simply be a book-keeping mechanism like a health track.
+
 # Identity
 ### BLOCK
 **(HOOK)**
-Blocks are voluntary digital citizenships of the future. This is a tie to the larger world. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
+Blocks are voluntary digital citizenships of the future. This is a tie to the geopolitical landscape of the game world, as well as specific places and people in it. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SPONSOR
 **(HOOK)**
 Sponsors are the financial and social backers that give your character standing within the group. These can be nations, corporations, or organizations that can vouch for you with the group. This is the core of your social/identity aspect, and your choice of sponsor says a lot about the culture your character sees the world through. It is also your first hook into the wider world and the easiest choice to make, as all of them are "good choices" and will create interesting opportunities no matter how you choose to treat your sponsorship.
@@ -27,27 +28,26 @@ Paradox is a temporary state of heightened antagonism between a need and a flaw,
 
 
 # Capabilities
-#### ?-OCCUPATIONAL ATTRIBUTE SCORES
+### ACTIONS (reference approaches from Fate)
 **(DICE)**
-Your career skillibutes are set to what it would require to minimally qualify for a section. This makes certain that you are capable of doing the job you are tasked to do.
-#### ?-REACTION SAVES (reference approaches from Fate)
-**(DICE)**
-These are combat and reaction ratings, but instead of being skills they're treated more like saving throws. What does your character fall back upon when they have nothing else left? Do they fight or flee? How well do they do those things? These saves are meant to specifically refer to the self preservation abilities of your character when they are stressed, in a life threatening situation, and when there is no skill or training for them to rely on. 
+Actions are the methods you utilize to get things done. Each of the Actions has a way of using the dice to yield a result that can arbitrate a conflict. Every character has a number of generic actions and a small selection of special actions they inherit from their unique choices. 
+### SKILL RATINGS
+**(BANK)**
+Skill Ratings are metrics to judge your capacity in certain narrow estimations of human ability. These are attribute banks that show how many dice you can allocate toward a single conflict resolution attempt. The higher the rating, the more dice you can allocate. There are also times where no rolling is required at all and you can judge success either by the number of dice allocated, or by the rating itself as a measure of potential.
 ### TARGET MATRIX
 **(BANK)**
 Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on bodies and the unpleasant consequences of violence.
-### ARMOR
-**(DICE)**
-Armor and environmental protection are important for understanding how things are interacting with you. There is probably one aspect that works as a super save to determine if something does anything at all, and a more verbose one that determines if it does something interesting.
+### QUANTUM
+**(BANK)**
+Quantum is an expendable team asset representing luck and slippery probabilities. Managing the accumulation versus the expenditure of Quantum is a delicate game. Safety is maintained with low Quantum, but higher levels of Quantum yield a great deal of "energy" to the capabilities of team, at the potential risk of catastrophe.
+
+# Equipment
 ### GEAR
 **(DICE)**
-Items and cybers and so on.
-### ENERGY
-**(BANK)**
-This is the reserve of power or fuel that you can draw upon to do something as an alternative track of health. It is entirely possible that energy is a team asset that effects everyone while quantum is personal, or the reverse, or something else entirely.
-### QUANTUM
-Fate or luck or whatever as a pool total to allocate or burn. It could be points of fate, or bonus dice, or a big sack of candy that you ante up. In any case, the idea of "quantum" is that things sometimes happen and that's just the way it is.
-
+The stuff you have and the way it lets you do things.
+### TOOLS
+**(DICE)**
+More stuff you have and the way it lets you do things.
 --------------------------------------------------------------------------------
 
 
