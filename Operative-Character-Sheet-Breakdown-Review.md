@@ -6,48 +6,59 @@
 
 **Banks** are resource pools or trackers. Depending on the kind of resource it may feed into other mechanisms or it may simply be a book-keeping mechanism like a health track.
 
-# Identity
+# Identification
+### ID CARD
+**(HOOK)**
+ID Card data is the basic "who am I" stuff that always sits at the top of a character sheet. This includes a bunch of information aside from your name, like some description, but nothing too fancy.
 ### BLOCK
 **(HOOK)**
 Blocks are voluntary digital citizenships of the future. This is a tie to the geopolitical landscape of the game world, as well as specific places and people in it. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SPONSOR
 **(HOOK)**
 Sponsors are the financial and social backers that give your character standing within the group. These can be nations, corporations, or organizations that can vouch for you with the group. This is the core of your social/identity aspect, and your choice of sponsor says a lot about the culture your character sees the world through. It is also your first hook into the wider world and the easiest choice to make, as all of them are "good choices" and will create interesting opportunities no matter how you choose to treat your sponsorship.
-### CODE
-**(GOAL)**
-Codes of Conduct are a "promise" you keep with the society of the game world. Codes are part of the branding of your character, and part of the way your superiors evaluate your performance. This is a simple distillation of a complex "right and wrong" argument that your character makes. This establishes some moral tension for your character, a basis for your personality, and informs the group something interesting about what you value.
-### SOCIAL MATRIX
-**(HOOK)**
-Social Matrix is a representation of the web of social contacts and obligations of your character. This is primarily a tool for the player to visualize the landmarks of their social geography. It can also be used, perhaps with a bit of machinery, as a method to create oppositions in the character's social network the same way you do when creating character tensions. I think most of that machinery would lie within the GM's purview.
-### HISTORY (reference fallout from dogs)
-**(DICE)**
-Placeholder to the concept from Dogs. Fallout is a wonderful concept that details, in purely game terms, the kind of baggage you build up from interactions of all kinds. This is a great vehicle for all sorts of "damage" and the stories you generate while dealing with it. I want to remake this concept to fit my game in specific, so this is just a placeholder.
-### PARADOX
-**(GOAL)**
-Paradox is a temporary state of heightened antagonism between a need and a flaw, often bridged by a more immediate desire. This manifests as an intense internal struggle within the character, leading to a climatic resolution. Paradox within the game exists as a way to avoid overly "edgy" characters, while also utilizing grand dramatic flaws in moderation as a way to spur character growth.
 
 
-# Capabilities
+# Persona
+### CODE NAME
+**(GOAL)**
+Code Names and the attached Codes of Conduct are a "promise" you keep with the society of the game world. Codes are part of the branding of your character, and part of the way your superiors evaluate your performance. This is a simple distillation of a complex "right and wrong" argument that your character makes. This establishes some moral tension for your character, a basis for your personality, and informs the group something interesting about what you value.
+### CLASSIFICATION
+**(GOAL)**
+Classifications are your sections or classes within the organization. You pick a color and that gives you some extra choices to make, as well as a few bonuses and obligations to take note of. Each of the Classes caters to a different play style, so the mechanical benefits should be seen as less valuable than the "door choice" that the Classes represent.
 ### ACTIONS (reference approaches from Fate)
 **(DICE)**
 Actions are the methods you utilize to get things done. Each of the Actions has a way of using the dice to yield a result that can arbitrate a conflict. Every character has a number of generic actions and a small selection of special actions they inherit from their unique choices. 
 ### SKILL RATINGS
 **(BANK)**
 Skill Ratings are metrics to judge your capacity in certain narrow estimations of human ability. These are attribute banks that show how many dice you can allocate toward a single conflict resolution attempt. The higher the rating, the more dice you can allocate. There are also times where no rolling is required at all and you can judge success either by the number of dice allocated, or by the rating itself as a measure of potential.
+
+
+# Security Clearance
+### CLEARANCE
+**(HOOK)**
+Clearance is the most important rank in the organization, and therefore dictates the kind of access and influence that your character has. This rating is dependent upon a number of factors, but the only sure way to get higher clearance is to follow orders and complete all your secondary objectives. You will also need to risk having aspects of your character streamlined out, like unseemly social connections or debts or other entanglements.
+### SOCIAL MATRIX
+**(GOAL)**
+Social Matrix is a representation of the web of social contacts and obligations of your character. This is primarily a tool for the player to visualize the landmarks of their social geography. It can also be used, perhaps with a bit of machinery, as a method to create oppositions in the character's social network the same way you do when creating character tensions. I think most of that machinery would lie within the GM's purview.
+### HISTORY (reference fallout from dogs)
+**(DICE)**
+History is analogous to the concept of Fallout from Dogs. You gain History with events and individuals when you have an interesting conflict with them, but do not resolve the tension of that conflict. You maintain the attachment by allocating some dice to these History elements. This allows History to be called up like a skill. History is valuable, but dangerous, so there's a push and pull between erasing histories and maintaining all these memories. You can also work to resolve the tension and earn some experience. That is one of the main ways you advance.
+### PARADOX
+**(GOAL)**
+Paradox is a temporary state of heightened antagonism between a need and a flaw, often bridged by a more immediate desire. This manifests as an intense internal struggle within the character, leading to a climactic resolution. Paradox within the game exists as a way to avoid overly "edgy" characters, while also utilizing grand dramatic flaws in moderation as a way to spur character growth. You can resolve a History item this way, or it can be an arbitrated conflict based on roleplay. 
+
+
+# Hardware
 ### TARGET MATRIX
 **(BANK)**
-Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on bodies and the unpleasant consequences of violence.
+Metric for tracking physical punishment. There is a robust wounding mechanic and target locations to help put emphasis on the bodies of people in combat and the unpleasant consequences of violence. When someone is shot they don't just fall down and disappear.
+### GEAR
+**(DICE)**
+Gear is a material asset that allows you to do more things. Gear may need to be powered by Quantum or it may be inert, but that much has yet to be decided. Gear may certainly generate Quantum when it comes from outside of the native timeline. For that reason we may break this down into two categories, such as as "Tech" and "Gear" to help specify the kind of powered stuff that messes with the environment versus the tools that do not.
 ### QUANTUM
 **(BANK)**
 Quantum is an expendable team asset representing luck and slippery probabilities. Managing the accumulation versus the expenditure of Quantum is a delicate game. Safety is maintained with low Quantum, but higher levels of Quantum yield a great deal of "energy" to the capabilities of team, at the potential risk of catastrophe.
 
-# Equipment
-### GEAR
-**(DICE)**
-The stuff you have and the way it lets you do things.
-### TOOLS
-**(DICE)**
-More stuff you have and the way it lets you do things.
 --------------------------------------------------------------------------------
 
 
