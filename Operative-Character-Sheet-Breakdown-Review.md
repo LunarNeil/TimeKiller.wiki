@@ -11,7 +11,7 @@
 **(HOOK)**
 ID Card data is the basic "who am I" stuff that always sits at the top of a character sheet. This includes a bunch of information aside from your name, like some description, but nothing too fancy.
 ### BLOCK
-**(HOOK)**
+**(GOAL)**
 Blocks are voluntary digital citizenships of the future. This is a tie to the geopolitical landscape of the game world, as well as specific places and people in it. Choosing a Block also helps to identify you with a subculture and political affiliation in a way that is interesting and subtle. It is also a metric for advancement within a socio-economic sphere.
 ### SPONSOR
 **(HOOK)**
