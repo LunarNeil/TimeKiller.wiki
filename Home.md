@@ -1,3 +1,9 @@
+Dice Pool = The effective ability rating as a supply of dice you can allocate towards any individual contest.
+Number of Successes = The number of successful rolls needed to activate an action or item.
+Target Integer = The situationally determined number you need to roll to generate a "success" on a roll.
+
+Firearms may have a Success Number of 2 depending on the difficulty of achieving a minimum meaningful result. Players may have any number of dice as determined by an arbitrated "effective ability" of the player. The Target is determined agnostically by the difficulty of the scenario.
+
 * Write Conversationally
 * //lorebox// = game lore sidebar
 * //devchat// = developer commentary, such as why this or alternatives
