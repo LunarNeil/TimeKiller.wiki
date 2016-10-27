@@ -1,8 +1,10 @@
-Dice Pool = The effective ability rating as a supply of dice you can allocate towards any individual contest.
-Number of Successes = The number of successful rolls needed to activate an action or item.
-Target Integer = The situationally determined number you need to roll to generate a "success" on a roll.
+Dice Pool = The effective ability rating as a supply of dice you can allocate towards any individual contest. Players expand their dice pool by getting higher levels of skill, leveraging their innate abilities, or getting help from friends and resources. The Handler can hand out additional bonus dice, and is expected to strike a bargain with players in a contest. There are a few rules to these bargains, but otherwise the Handler is free to bribe the players in any way they choose.
 
-Firearms may have a Success Number of 2 depending on the difficulty of achieving a minimum meaningful result. Players may have any number of dice as determined by an arbitrated "effective ability" of the player. The Target is determined agnostically by the difficulty of the scenario.
+Target Integer = The situationally determined number you need to roll to generate a "success" on a roll. When you are allocating dice to power the various effects of an action, only dice equal or greater to the Target Integer will apply.  This simulates the fundamental challenge of the task, rather than just the amount of skill (preparation, resources...) needed to accomplish it. This number can be altered slightly by the Handler, but actions will generally have their own default difficulty. The Handler will only alter the Target number if the action is more difficult by such a degree that it can actually be seen as requiring a different approach, rather than just more skill or more time.
+
+Number of Successes = The number of successful rolls needed to activate an action. Most actions have a default rating, which can be modified if the situation makes that action a "Different in Degree" but not so far from the norm that it is "Different in Kind." Good rule of thumb would be something like, if the task is unchanged but the scope is expanded, like baking two pies instead of just one pie, then adding successes makes sense. If the task is still the same in scope but more difficult in nature (shooting a smaller target) then keep the successes the same and increase the target number.
+
+Both of the two main "bars" to pass are set by the Handler but heavily influenced by the native attributes of the action being attempted. Number of Successes scale with the scope of the attempt and Target Number scales with the complexity of it.
 
 * Write Conversationally
 * //lorebox// = game lore sidebar
