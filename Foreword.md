@@ -1,11 +1,14 @@
-Roleplaying Games can be seen as interactive storytelling sessions with clever dice games to resolve conflicts within the imagined world of the game. These story sharing games emerged from Wargames as the focus shifted from armies to small band of heroes on missions of great personal importance. That spirit of the game remains the same: tell a story, roll some dice, and see what happens next.
+//devchat//
 
-Early in the 23rd Century, the 
+I would eventually like to put a cool intro here, something like the Blade Runner one:
+
+**Early in the 21st Century, THE TYRELL CORPORATION advanced robot evolution into the NEXUS phase - a being virtually identical to a human - known as a Replicant. The NEXUS 6 Replicants were superior in strength and agility, and at least equal in intelligence, to the genetic engineers who created them. Replicants were used Off-World as slave labor, in the hazardous exploration and colonization of other planets. After a bloody mutiny by a NEXUS 6 combat team in an Off-World colony, Replicants were declared illegal on earth - under penalty of death. Special police squads - BLADE RUNNER UNITS - had orders to shoot to kill, upon detection, any trespassing Replicant.
+
+This was not called execution. It was called retirement.**
+
+The Foreward seems like the place where to do that kind of a thing. You give a story or an excerpt or something so the players get a feeling for the kind of game they're going to play, but without it dwelling on rules, or lore, or specific storylines or anything. I don't yet know exactly what that central background tension should be, so I can't do that. I have lots of ideas though.
 
 
-Early in the 21st Century, THE TYRELL CORPORATION advanced robot evolution into the NEXUS phase - a being virtually identical to a human - known as a Replicant. The NEXUS 6 Replicants were superior in strength and agility, and at least equal in intelligence, to the genetic engineers who created them. Replicants were used Off-World as slave labor, in the hazardous exploration and colonization of other planets. After a bloody mutiny by a NEXUS 6 combat team in an Off-World colony, Replicants were declared illegal on earth - under penalty of death. Special police squads - BLADE RUNNER UNITS - had orders to shoot to kill, upon detection, any trespassing Replicant.
-
-This was not called execution. It was called retirement.
 
 Timekiller is a game about the intersection between culture and personal identity, with mechanics that give players opportunity to go out and adventure, but from an inescapable origin point of assumptions and values built from this unique intersection of society and self. Even characters disinterested with this conflict will, by the nature of the cloak and dagger politics of their world, find their adventures complicated by the need to exist within a social context. Even the choice to follow orders is a choice.
 
