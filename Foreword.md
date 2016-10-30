@@ -7,6 +7,7 @@ I would eventually like to put a cool intro here, something like the Blade Runne
 
 **This was not called execution. It was called retirement.**
 ***
+//devchat//
 
 The Foreward seems like the place where to do that kind of a thing. You give a story or an excerpt or something so the players get a feeling for the kind of game they're going to play, but without it dwelling on rules, or lore, or specific storylines or anything. I don't yet know exactly what that central background tension should be, so I can't do that. I have lots of ideas though.
 
