@@ -1,1 +1,1 @@
-Roleplaying Games can be seen as interactive storytelling sessions with clever dice games to resolve conflicts within the imagined world of the game. These story sharing games emerged from Wargames as the focus shifted from armies to small band of heroes on missions of great personal importance. That spirit of the game remains the same: tell a story, roll some dice, and see what happens next.
+ 
