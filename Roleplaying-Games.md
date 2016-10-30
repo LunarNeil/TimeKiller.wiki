@@ -1,5 +1,7 @@
 //devchat//
+
 It seems like everyone re-defines RPGs in big books, so we will too. On the rare off-chance that we do manage to get at the "non traditional RPG gamer" demographic, we might even need something like this in there.
+
 //devchat//
 
 Tabletop Roleplaying Games are games where you and your friends become the heroes and villains of a dramatic adventure story set in a fictional world. The choices you make will change the course of that story, and the result will be something entirely unique to you. This book contains the rules you need to run science fiction adventures set in the future of humanity, many of them involving time travel, strange alien worlds, danger, exploration, and the political intrigue of Earth in the age of cosmic exploration.
