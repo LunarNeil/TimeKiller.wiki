@@ -27,6 +27,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Temp: 'Classes', active abilities, and timeshift game rules]]
 * [[Temp: Quickstart Rules!]]
 
+# _**THE FIELD MANUAL**_
 ## _**How To Play**_
 * [[Foreword]]
 * [[Roleplaying Games]]
@@ -301,5 +302,6 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Time Travel Advanced Techniques Examples]]
 * [[Time Travel Advanced Techniques Nuts and Bolts]]
 
-
+# _**THE STAR ATLAS**_
+# _**MISSION REPORT: OPERATION AVENGER**_
 ------
