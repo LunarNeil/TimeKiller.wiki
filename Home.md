@@ -302,6 +302,6 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Time Travel Advanced Techniques Examples]]
 * [[Time Travel Advanced Techniques Nuts and Bolts]]
 
-# _**THE STAR ATLAS**_
-# _**MISSION REPORT: OPERATION AVENGER**_
+# _**- - THE STAR ATLAS**_
+# _**- - MISSION REPORT: OPERATION AVENGER**_
 ------
