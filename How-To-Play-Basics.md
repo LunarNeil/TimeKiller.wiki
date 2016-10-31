@@ -1,3 +1,9 @@
+_//devchat//_
+
+_Going to have to condense this, I think. Something leaner and perhaps a bit more verbose about the other parts of play. It would make sense to revisit this once the actual game is done._
+
+_//devchat//_
+
 Roleplaying Games can seem big and complicated, but most of the game is simple: the Gamemaster describes the scene, and then the players talk about the actions their characters take. Sometimes the Gamemaster will ask a player to roll some dice to see if their action is successful. Then the cycle begins again, with the Gamemaster describing what happens next and the players planning their next move.
 
 When you look at the rules you'll see that most of them are just variations on this pattern. Things only get complex if there is an exciting challenge with something interesting at stake. In these situations you can rely on special rules to help you determine what happens next, but in a way that is quick, interesting, and fair for everyone. This is when you'll grab some of those six-sided dice and roll them. The reason there are so many sets of rules is because there are so many exciting things for you to do while adventuring.
