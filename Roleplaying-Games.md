@@ -1,8 +1,8 @@
-//devchat//
+_//devchat//_
 
 _It seems like everyone re-defines RPGs in big books, so we will too. On the rare off-chance that we do manage to get at the "non traditional RPG gamer" demographic, we might even need something like this in there._
 
-//devchat//
+_//devchat//_
 
 Timekiller is a Tabletop Roleplaying Game set in the science fiction future of humanity. Tabletop Roleplaying Games are games where you and your friends create characters, overcome challenges, and become the heroes and villains of a dramatic adventure story set in a fictional world.
 
