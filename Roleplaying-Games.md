@@ -1,6 +1,6 @@
 //devchat//
 
-It seems like everyone re-defines RPGs in big books, so we will too. On the rare off-chance that we do manage to get at the "non traditional RPG gamer" demographic, we might even need something like this in there.
+_It seems like everyone re-defines RPGs in big books, so we will too. On the rare off-chance that we do manage to get at the "non traditional RPG gamer" demographic, we might even need something like this in there._
 
 //devchat//
 
