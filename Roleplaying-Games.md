@@ -6,15 +6,13 @@ It seems like everyone re-defines RPGs in big books, so we will too. On the rare
 
 Timekiller is a Tabletop Roleplaying Game set in the science fiction future of humanity. Tabletop Roleplaying Games are games where you and your friends create characters, overcome challenges, and become the heroes and villains of a dramatic adventure story set in a fictional world.
 
-//devchat//
-
+***
 Game Master (GM): As you step inside the airlock, doors shut and then lock behind you. Lights blink reassuringly as the air pressure drops until it matches the vacuum of the derelict spacecraft your rocket cruiser is docked to. It is now silent inside your spacesuit, except for the sounds of your breathing and the terrible Russian synth-pop that Vladimir is playing over your comms. With a languid, sluggish motion, the airlock doors at last retract open and the security iris dilates in front of you. The unlit hold of the abandoned colony ship stares back at you and powderized human vapor remains, like a thin mist, curl through the halls in weightless tendrils. What happens next?
 
 Jada (playing --): My character activates her squawkbox and tells Vlad to knock off the racket as she floats through door, blaster at the ready. -- is pretty sure that whatever did this to the colonists is still in here somewhere.
 
 Andrew (playing --): I pull up my hand scanner and cautiously enter the corridor after --, sweeping the scanner back and forth to try and see if I get any interesting readings or movement. Should I roll anything?
-
-//devchat//
+***
 
 The choices you make in your adventure will change the story of the world, and the result will be something entirely unique. This book contains everything you need to create science fiction adventures set on strange alien worlds, vast cities, or deep space. Many of these adventures will involve time travel, artificial intelligence, danger, exploration, and the political intrigue of Earth in the age of cosmic exploration. You will ponder serious questions on the nature of humanity, and also get to blast monsters in the face with ray guns.
 
