@@ -1,16 +1,14 @@
-This book is divided in four parts.
+This document is divided in three parts. In an actual publication, each part would be available in an inexpensive paperback edition for players to buy without needing the lorebook and adventure modules. But there would also be nicer "expanded" hardbound copies of the starter set. There would also be hardbound copies of Star Atlases and Mission Reports for certain sectors to work as GM books, but that would be a phase 2 goal.
 
 ### Part 1: The Field Manual
-The Field Manual contains all the rules you need to play the game, including how to make your own characters. The Field Manual also has an even smaller reference sheet called The Survival Guide that you can print out and use at the table.
+The Field Manual contains all the rules you need to run or play the game, including how to make your own characters. None of the rules in here will rely on information from the other parts, so you can treat this as a stand-alone player handbook. The Field Manual also contains all equipment stats and skill breakdowns you need. The "world of the game" will be examined to the degree that Earth and the Solar System is discussed during character creation and advancement, but not to the degree that the setting book does. The Field Manual also has an even smaller reference sheet called The Survival Guide that you can print out and use at the table.
 
 ### Part 2: The Star Atlas
-The Star Atlas is full of story information about the worlds and peoples of the future. It has details about human settlements across the solar system, some of the known extrasolar threats to watch out for.
+The Star Atlas is a lorebook full of story information about the worlds and peoples of the future. Each volume of the Star Atlas will contain extensive information about specific planets, systems, major players, and threats to watch out for. Within the story of each region of space is a "central tension" that informs the conflicts there and gives players an idea of the problems they could try to tackle.
 
+These are sourcebooks and not canned adventures, so while they have many adventure seeds they are not designed to be "run" like a dungeon. I do think it would be nice if each Star Atlas came with a "scouting report" which could be run like a simple introductory episode that introduces the region. That way a GM looking to integrate their new Star Atlas conflicts into the game could have the players fly to a new region and stumble into something interesting, even without having purchased any Mission Reports from that region.
 
-The D&D Basic Rules document is divided into three parts.
+The first one specifically details the human "colonial sphere" that the core tension of the game is built upon. This is something that the Gamemaster should have but which the other players do not have to know. Each volume of the Star Atlas discusses a region of space as an interconnected sphere of interests and provides players and Gamemasters a "story world" to play in.
 
-Part 1 is about creating a character, providing the rules and guidance you need to make the character you’ll play in the game. It includes information on the various races, classes, backgrounds, equipment, and other customization options that you can choose from. Many of the rules in part 1 rely on material in parts 2 and 3.
-
-Part 2 details the rules of how to play the game, beyond the basics described in this introduction. That part covers the kinds of die rolls you make to determine success or failure at the tasks your character attempts, and describes the three broad categories of activity in the game: exploration, interaction, and combat.
-
-Part 3 is all about magic. It covers the nature of magic in the worlds of D&D, the rules for spellcasting, and a selection of typical spells available to magic-using characters (and monsters) in the game.
+### Part 3: The Mission Report
+Mission Reports are complete step-by-step multi-episode adventure scripts with a tremendous detail in a very narrow focus. These will be published throughout the life of the game. Each can be run independently of any other materials, but can be a good way to introduce players to the region of space they take place in. Mission Reports also have hints on how to repurpose the module to fit a different setting in the game. The first Mission Report book is an introductory "teaching dungeon" adventure that introduces players and Gamemasters to several of the concepts in the game, as well as some of the central tensions of the Earth-local region of space.
