@@ -1,6 +1,6 @@
 _//devchat//_
 
-_Going to have to condense this, I think. Something leaner and perhaps a bit more verbose about the other parts of play. It would make sense to revisit this once the actual game is done._
+_Going to have to condense this, I think. Some of it overlaps heavily with the section on Roleplaying basics. Something leaner and perhaps a bit more verbose about the other parts of play. It would make sense to revisit this once the actual game is done. The way most games seem to do this is to describe the basic dice mechanisms and how you evaluate successes, and that would probably make sense._
 
 _//devchat//_
 
