@@ -4,6 +4,7 @@ _It seems like everyone re-defines RPGs in big books, so we will too. On the rar
 
 _//devchat//_
 
+### What are Roleplaying Games?
 Timekiller is a Tabletop Roleplaying Game set in the science fiction future of humanity. Tabletop Roleplaying Games are games where you and your friends create characters, overcome challenges, and become the heroes and villains of a dramatic 
 adventure story set in a fictional world.
 
