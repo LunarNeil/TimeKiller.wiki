@@ -8,4 +8,5 @@ You will need a few things to play the game aside from just this book.
 
 **Six-Sided Dice** -- Each player will need about ten standard **Six-Sided Dice** of their own. This book will assume you basic White dice for the players, as you can get a set of ten basic dice for two dollars, and many players will have their own. The Gamemaster will need two sets of dice, each of different colors, which the book will assume are black and red.
 
+### Going Diceless
 If you want to use a digital dice-roller instead of the dice pools then make sure you have a similarly colored supply of game tokens, bottlecaps, or glass beads that you can use to act as "counters" and keep track of things. These will be changing hands so something like jellybeans are not a good alternative, but if you trust your friends you could use a pile of small coins.
