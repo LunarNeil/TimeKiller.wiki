@@ -22,7 +22,7 @@ Dice are used to help figure out what happens when your choices don't have an ob
 
 One player each game session will take the role of the Gamemaster, a special player who gets to control all the monsters and villains and normal people their friends will bump into while adventuring. They're like the captain of the story, or the director of the movie. They also get to decide what challenges their friends will face, and what happens when the player characters get into trouble. This might sound like a good excuse to crush your friends under your omnipotent fist, but the Gamemaster is one of the players too, and should only make things harder in order to make it more exciting for everyone.
 
-** _Another GM and Player aside_ **
+**_Another GM and Player aside_**
 
 The best part about these games is that anything can happen - your story is not written. The Gamemaster will use their imagination and the game's rules to help plot a course for the story, but the way you face your challenges will change the adventure in ways that nobody could have predicted. The result will be a story all about the characters you created. It's a lot of fun, even when the bad guys win.
 
