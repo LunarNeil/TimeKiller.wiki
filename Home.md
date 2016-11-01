@@ -29,11 +29,11 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 
 # _**- - THE FIELD MANUAL**_
 ## _**How To Play**_
-* [[How To Play Chapter Overview]]
 * [[Foreword]]
+* [[How To Play Chapter Overview]]
 * [[Roleplaying Games]]
-* [[How To Play Basics]]
 * [[What You Need To Play]]
+* [[Using the Dice]]
 * [[Operative Design Basics]]
 * [[Operative Advancement Basics]]
 * [[Operative Character Sheet Breakdown]]
