@@ -30,6 +30,8 @@ The best part about these games is that anything can happen - your story is not 
 
 This book contains everything you need to create science fiction adventures set on strange alien worlds, vast cities, or deep space. Many of these adventures will involve time travel, artificial intelligence, danger, exploration, and the political intrigue of Earth in the age of cosmic exploration. You will ponder serious questions on the nature of humanity, and also get to blast monsters in the face with ray guns.
 
+It's all a lot of fun, and all you need are some friends, pens and paper, and a few handfuls of dice.
+
 ### Getting Into Character
 
 Lots of people use roleplaying as a time to pretend to be like the characters they see in movies, complete with catchphrases and impressions of their voice. That's great fun, and an awesome way to help get into character, but if you're a little shy making silly voices it is entirely okay to say "My character looks around the room" or "Rajax says 'Hello' to the robot" and not do any acting at all. Acting can be fun, but the rules will never force you to.
