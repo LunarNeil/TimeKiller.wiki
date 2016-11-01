@@ -1,11 +1,11 @@
 You will need a few things to play the game aside from just this book.
 
-**Two to Six Friends** -- These will be the players and one of them will be the Gamemaster.
+**Two to Six Friends** -- These will be the players and one of them will be the Gamemaster. You can all take turns being the Gamemaster if you want. 
 
-**Six-Sided Dice** -- The most important thing is a bunch of six-sided dice. The game is easiest if you have a good handful of dice in three different colors to represent the three different ways you get powered up.
+**Character Sheets** -- Each player should have a copy of the character sheets, or at least some blank graph paper to make their own. You can find some awesome character sheets in this book that you can scan or copy, and there are digital copies available online that you can print out.
 
-**Character Sheets** -- Each player should have a copy of the character sheets, or at least some blank graph paper to make their own.
+**Index Cards** -- The group will find it very useful to have a notepad or stack of index cards. Pens and pencils would be a good addition as well. Groups can use digital notekeeping and messaging apps instead if they like, but index cards are easier to use and gentler on your battery life.
 
-**Index Cards** -- The group will find it very useful to have a notepad or stack of index cards. Pens and pencils would be a good addition as well. Groups can also use digital notekeeping solutions just as well.
+**Six-Sided Dice** -- Each player will need about ten standard **Six-Sided Dice** of their own. This book will assume you basic White dice for the players, as you can get a set of ten basic dice for two dollars, and many players will have their own. The Gamemaster will need two sets of dice, each of different colors, which the book will assume are black and red.
 
-Players can also substitute dice-rolling programs for the supply of six-sided dice, but the dice are also used as "counters" to keep track of things so you will need a replacement. Glass beads are a good alternative and small coins would work in a pinch.
+If you want to use a digital dice-roller instead of the dice pools then make sure you have a similarly colored supply of game tokens, bottlecaps, or glass beads that you can use to act as "counters" and keep track of things. These will be changing hands so something like jellybeans are not a good alternative, but if you trust your friends you could use a pile of small coins.
