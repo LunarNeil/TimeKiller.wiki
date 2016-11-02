@@ -18,15 +18,15 @@ Most roleplaying is a puzzle you solve with thinking and talking out the actions
 **Andrew (playing --):** I pull up my hand scanner and cautiously enter the corridor after --, sweeping the scanner back and forth to try and see if I get any interesting readings or movement. Should I roll anything?
 ***
 
-Dice are used to help figure out what happens when your choices don't have an obvious result. This happens a lot in combat, where you and your enemy want very different things to happen, but there's many other times when actions can have interesting and unpredictable results. It keeps the game exciting, but there's lots of ways to tip chances in your favor. Winning in the face of impossible odds is what being a hero is all about.
-
 One player each game session will take the role of the Gamemaster, a special player who gets to control all the monsters and villains and normal people their friends will bump into while adventuring. They're like the captain of the story, or the director of the movie. They also get to decide what challenges their friends will face, and what happens when the player characters get into trouble. This might sound like a good excuse to crush your friends under your omnipotent fist, but the Gamemaster is one of the players too, and should only make things harder in order to make it more exciting for everyone.
 
+The best part about these games is that anything can happen - your story is not written. The Gamemaster will use their imagination and the game's rules to help plot a course for the story, but the way you face your challenges will change the adventure in ways that nobody could have predicted. The result will be a story all about the characters you created. It's a lot of fun, even when the bad guys win.
+
 ***
-**_Another GM and Player aside_**
+_Lightning flashes, revealing the band of mercenary Enforcers behind you, and giving them a good shot of you too. Thunder booms overhead as your character runs up the side of an earthen berm, dotted with weather pylons, against the pounding rain of a terraformed planet's first storm. You barely crest the top of the now-muddy ridge before one of the weather pylons is vaporized in a flash of neon light and sizzling sparks. The Enforcers have a bead on you. You drop and roll, pulling out your blaster, and firing on pure instinct towards the group of mercenaries just as you see them about to shoot again. What happens next?_
 ***
 
-The best part about these games is that anything can happen - your story is not written. The Gamemaster will use their imagination and the game's rules to help plot a course for the story, but the way you face your challenges will change the adventure in ways that nobody could have predicted. The result will be a story all about the characters you created. It's a lot of fun, even when the bad guys win.
+Dice are used to help figure out what happens when your choices don't have an obvious result. This happens a lot in combat, where you and your enemy want very different things to happen, but there's many other times when actions can have interesting and unpredictable results. It keeps the game exciting, but there's lots of ways to tip chances in your favor. Winning in the face of impossible odds is what being a hero is all about.
 
 This book contains everything you need to create science fiction adventures set on strange alien worlds, vast cities, or deep space. Many of these adventures will involve time travel, artificial intelligence, danger, exploration, and the political intrigue of Earth in the age of cosmic exploration. You will ponder serious questions on the nature of humanity, and also get to blast monsters in the face with ray guns.
 
