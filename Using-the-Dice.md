@@ -1,9 +1,3 @@
-_//devchat//_
-
-Dice are used to help figure out what happens when your choices don't have an obvious result. This happens a lot in combat, where you and your enemy want very different things to happen, but there's many other times when actions can have interesting and unpredictable results. It keeps the game exciting, but there's lots of ways to tip chances in your favor. Winning in the face of impossible odds is what being a hero is all about.
-
-_//devchat//_
-
 This game uses basic six-sided dice, which you can buy at hobby stores, game shops, or from online stores.
 
 Dice are most often used to figure out what happens in conflicts or situations with uncertain outcomes. In these situations, the rules will tell you how many dice to roll and how to interpret the result. 
