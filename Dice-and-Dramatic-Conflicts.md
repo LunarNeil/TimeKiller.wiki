@@ -16,4 +16,4 @@ The rules will tell you how many dice to roll and how to interpret the results. 
 
 This is the cycle that you will play out nearly any time you need to roll dice or resolve an uncertain situation.
 
-**Chapter 5 - Challenges and Obstacles** will explain all these concepts in complete detail.
+**Chapter 5 - Challenges and Obstacles** will explain these concepts in complete detail.
