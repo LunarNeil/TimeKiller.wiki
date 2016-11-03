@@ -7,11 +7,13 @@ The rules will tell you how many dice to roll and how to interpret the results. 
 ***
 **1: The Player asks to do something dramatic or puts themselves in danger.** Those situations have interesting consequences no matter what the result is. If you ask to do something and the Gamemaster chuckles, this is your first clue that things are getting interesting.
 
-**2: The Gamemaster explains the risks and offers you some options.** They will usually entice you with some bonus dice if you decide to take on a little extra risk. You can also offer your own deal to the Gamemaster, but they get the final say on what is a valid option.
+**2: The Gamemaster explains the risks and offers you some options.** They will usually entice you with some bonus dice to add to your ability pool if you agree to take on a little extra risk. You can also offer your own deal to the Gamemaster, but they get the final say on what is a valid option.
 
 **3: The Player rolls the dice and the Gamemaster evaluates the result.** Usually this is done by counting all the dice whose top faces show a number equal or better to a certain "target" number.  The more dice that you count, the more success your character had with their action. These target numbers are often written down already in the rules for the action or object you're using.
 
-**4: The Gamemaster or the Player narrates the result of the roll and play continues.** If you succeed then the Gamemaster will describe what happens, and if the roll was a failure then the Player describes what went wrong. If the conflict continues then this may lead into another roll right away.
+**4: The Gamemaster or the Player narrates the result of the roll and play continues.** If you succeed then the Gamemaster will describe what happens, and if the roll was a failure then the Player describes what went wrong. If the conflict continues then this may lead into another roll right away. 
 ***
 
-This is the basic cycle that you will play out nearly any time you need to roll dice or resolve an uncertain situation.
+This is the cycle that you will play out nearly any time you need to roll dice or resolve an uncertain situation.
+
+**Chapter 5 - Challenges and Obstacles** will explain all these concepts in complete detail.
