@@ -31,7 +31,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 ## _**How To Play**_
 * [[Foreword]]
 * [[How To Play Chapter Overview]]
-* [[Roleplaying Games]]
+* [[How to Play Basics]]
 * [[What You Need To Play]]
 * [[Dice and Dramatic Conflicts]]
 * [[Operative Design Basics]]
