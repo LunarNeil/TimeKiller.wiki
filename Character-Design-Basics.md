@@ -1,6 +1,9 @@
-Imagine a character from your favorite science fiction novel, or movie, or television show. If you had a chance to change some things about them, what would you do? What would their story be? Would they be a hero to the people, a villain for the ages, or just someone trying to get back to normal life? How would you like to find out?
+Imagine a character from your favorite science fiction novel, or movie, or television show. If you had a chance to change some things about them, what would you do? What would their story be? Would they be a hero to the people, a villain for the ages, or just someone trying to get back to normal life? Would you like to find out?
 
-Characters are more than just the way you play the game, they really are the heart and soul of the entire experience. The story of your character will be shaped by the incredible events and exciting adventures that they go on, but a tremendous amount of that story will also be shaped by the innate characteristics that you imbue them with.
+Before you bring your character to life, you need to bring them into the game. For this you will need a copy of the blank character sheet found in the back of the book. Bring one the first time you come to play. Creating characters is more fun when you do it as a group, and the Gamemaster will use the creation phase as a chance to introduce you to the world and the rules of the game.
 
-### Character Cores
-Characters start out as a combination of three core components: their **Society** of origin, the **Division** where they work, and the **Reputation** they have earned.
+### Starting Characters
+Starting characters are always new recruits into the Program. They come from many walks of life, from across all spheres of human life, but each displays a singular skill that has caught the attention of Program Management. They will have received a polite invitation directly from Management, and if the invitee lives in any kind of governed society they will most likely be pressured to accept by their local security services. They may even be a member of the security services themselves, or already working in less prestigious department of the Agency. Some characters have been trying their whole lives in the hopes of receiving such an invitation. Others dread it as the end of their independence. Acceptance is voluntary. Refusal is unheard of.
+
+### Character Design Overview
+Characters begin as a combination of three core components: the **Division** where they work, their **Society** of origin,  and the **Reputation** they have earned.
