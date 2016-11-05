@@ -2,5 +2,5 @@ Imagine a character from your favorite science fiction novel, or movie, or telev
 
 Characters are more than just the way you play the game, they really are the heart and soul of the entire experience. The story of your character will be shaped by the incredible events and exciting adventures that they go on, but a tremendous amount of that story will also be shaped by the innate characteristics that you imbue them with.
 
-### Character Creation
-Characters start out as a combination of three core elements: their **Society** of origin, the **Division** where they work, and the **Reputation** they have earned.
+### Character Cores
+Characters start out as a combination of three core components: their **Society** of origin, the **Division** where they work, and the **Reputation** they have earned.
