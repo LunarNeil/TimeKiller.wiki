@@ -37,9 +37,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Design Basics]]
 * [[Character Advancement Basics]]
 * [[Character Sheet Breakdown]]
-* [[Time Travel Basics]]
 * [[Mission Profile Basics]]
-* [[Quantum Dice Basics]]
 * [[Game Book Chapters Breakdown]]
 
 ## _**Setting**_
