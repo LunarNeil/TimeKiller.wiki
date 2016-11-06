@@ -10,9 +10,9 @@ Major Arcs will come later, but those are mostly the same. You and the Gamemaste
 ### Milestones
 These milestones are the explosive moments when things change for your character. Skills will improve, relationships will be strengthened, new lessons learned, but the scars may linger long after the mission ends. Advancement isn't always good or fun, but it is always interesting. In fact, facing a terrible milestone is a great reason for characters to keep growing.
 
-Your first milestones will be small and reward you only with unlocking a part of your character sheet. Bigger milestones reward you with a choice of interesting bonuses, such as permanent skill improvements, new special abilities, or powerful alliances. Characters who hit a negative milestone may also get some problems that takes some more work to remove. More of that in a moment.
+Your first milestones will be small and reward you only with unlocking a part of your character sheet. Bigger milestones reward you with a choice of interesting bonuses, such as permanent skill improvements, new special abilities, or powerful alliances. Characters who hit a negative milestone will get a small bonus as well as an interesting complication called **History**.
 
-### Adding History
+### History
 On top of adding or changing traits, or unlocking new sections of your sheet, one of the possible effects of hitting a milestone is adding **History** to your character. These are nasty complications, the kind that you might think up if you heard a character say "She and I have some... unresolved history" in an ominous tone. You earn this stuff at a milestone when your choices made things messy, especially if you had some failures or big compromises along the way.
 
 History ties you back to a previous arc in a way that makes it interesting. This is a reminder that you left something unresolved along a previous arc, and sometimes an opportunity to make it right. In a strictly mechanical sense it works much like a character trait, but History also has a funny way of repeating itself. Gamemasters love to use interesting History items to complicate a Character's life.
