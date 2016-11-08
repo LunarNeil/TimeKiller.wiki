@@ -6,7 +6,10 @@ You will need a few things to play the game aside from just this book.
 
 **Index Cards** -- The group will find it very useful to have a notepad or stack of index cards. Pens and pencils would be a good addition as well. Groups can use digital notekeeping and messaging apps instead if they like, but index cards are easier to use and gentler on your battery life.
 
-**Six-Sided Dice** -- Each player will need **Six-Sided Dice** of different colors. This game will assume you are using generic sets of black and white dice, and about six of each should be enough. The Gamemaster will also need a big pile of dice of whatever color, which the book will assume is orange. You should plan to have at least five per player, and if the players want to contribute some of their own colorful dice to the pool it would surely be appreciated.
+**Six-Sided Dice** -- This game uses basic **Six-Sided Dice**, which you can buy at hobby stores, game shops, or from online stores. Each player will need a set of black dice and a set of white dice. Six of each should be enough. The Gamemaster will also need a big set of colorful dice, which this book will assume is orange. Five dice per player at the table should be your minimum.
+
+### Dice Colors
+It is not really important that the players use black dice and white dice, just that none of the players are using the same colors of dice as the Gamemaster dice pool. So long as you can keep track of each of the three "colors" of dice, that is good enough for the game!
 
 ### Going Diceless
-If you want to use a digital dice-roller instead of the dice pools then make sure you have a supply of game tokens, bottlecaps, or glass beads that you can use to act as "counters" and keep track of things. These will be changing hands so something like jellybeans are not a good alternative, but if you trust your friends you could use a pile of small coins.
+If you want to skip dice entirely then you will still need to use a digital dice-roller to resolve contests. Dice are also frequently used as "tokens" to track things. You can use other objects, such as game tokens or glass beads, instead of the piles of dice. Follow the same rules for keeping the three token sets separate and you should be fine.
