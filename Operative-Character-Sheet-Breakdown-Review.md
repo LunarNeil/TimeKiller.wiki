@@ -6,9 +6,7 @@
 
 **Banks** are resource pools or trackers. Depending on the kind of resource it may feed into other mechanisms or it may simply be a book-keeping mechanism like a health track.
 
-# Persona
-### DIVISION
-**(GOAL)**
+# 1) DIVISION
 Classifications are your sections or classes within the organization. You pick a color and that gives you some extra choices to make, as well as a few bonuses and obligations to take note of. Each of the Classes caters to a different play style, so the mechanical benefits should be seen as less valuable than the "door choice" that the Classes represent.
 ### CODE NAME
 **(GOAL)**
