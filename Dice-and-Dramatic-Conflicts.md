@@ -1,5 +1,3 @@
-This game uses basic six-sided dice, which you can buy at hobby stores, game shops, or from online stores.
-
 Dice are used in the game as a fair way of handling unpredictable situations. The randomness and impartiality of the dice give your story's dramatic moments an exciting suspense that it would lack if the game relied upon the Gamemaster to let you win or force you to lose.
 
 The rules will tell you how many dice to roll and how to interpret the results. The rules will also say if the players roll individually or if the group can all roll at the same time. The basic procedure is almost always the same though:
