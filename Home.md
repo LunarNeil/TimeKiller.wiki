@@ -50,7 +50,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[How to Play Chapter Review]]
 * [[How to Play Nuts and Bolts (Survival Guide)]]
 
-## _**CHARACTERS: Character Creation**_
+## _**CHARACTERS (BASIC): Character Creation**_
 * [[Character Creation Chapter Overview]]
 * [[Character Creation Walkthrough]]
 * [[Character Cores]]
@@ -65,30 +65,32 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Creation Chapter Review]]
 * [[Character Creation Nuts and Bolts]]
 
-## _**MECHANICS: Character Actions**_
+## _**MECHANICS (BASIC): Character Actions**_
 * [[Character Actions Chapter Overview]]
-* [[Challenges and Obstacles Chapter Overview]]
-* [[How To Identify Challenges and Dramatic Obstacles]]
-* [[Challenges: Spotlight Moments]]
-* [[Challenges: Problem Setting Scene]]
-* [[Challenges: Problem Solving Scene]]
-* [[Challenges: Dramatic Obstacles]]
-* [[Challenges: Conflict Resolution]]
 * [[How To Play to Win]]
+* [[Taking Action in Task Resolution]]
 * [[How To Determine Scope of Challenge]]
 * [[How To Establish Intent]]
 * [[How To Set The Stakes]]
+* [[Take Action: Simple Tasks]]
+* [[Take Action: Obstacles]]
+* [[Take Action: Challenges]]
 * [[Losing Your Stakes: Forced Concessions]]
 * [[Losing Your Stakes: Off Balanced]]
 * [[Losing Your Stakes: Desynchronization]]
 * [[How to Negotiate a Fall Forward]]
 * [[How To Annihilate the Planet with Atomic Fire]]
-* [[Health Benefits of Time Travel Basics]]
+* [[Taking Action in Conflict Resolution]]
 * [[How To Call Out]]
 * [[How To Call Out the Villainous Opposition]]
 * [[How To Call Out a Fellow Player]]
+* [[Take Action: Simple Conflicts]]
+* [[Take Action: Opponents]]
+* [[Take Action: Extended Conflicts]]
+* [[Health Benefits of Time Travel Basics]]
 * [[How To Play for Fun]]
-* [[Challenges and Obstacles Nuts and Bolts]]
+* [[Character Actions Chapter Review]]
+* [[Character Actions Chapter Nuts and Bolts]]
 
 ## _**MECHANICS: Conflict Resolution**_
 * [[Conflict Resolution Chapter Overview]]
