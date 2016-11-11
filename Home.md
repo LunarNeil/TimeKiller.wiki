@@ -28,7 +28,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Temp: Quickstart Rules!]]
 
 # _**- - THE FIELD MANUAL**_
-## _**INTRO: How To Play Overview**_
+## _**INTRO: How To Play**_
 * [[Foreword]]
 * [[How To Play Chapter Overview]]
 * [[How to Play Basics]]
