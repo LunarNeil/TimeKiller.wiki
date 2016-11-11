@@ -1,3 +1,13 @@
+Section W - Code White - Agents, Intelligence Officers
+Section R - Code Red - Soldiers, Combat Officers
+Section A - Code Amber - Theoreticians, Chronotechnical Experts
+Section O - Code Gold - Tacticians, Field Commanders
+Section G - Code Green - Mechanics, Engineering Specialists
+Section B - Code Blue - Investigators, Science Officers
+Section V - Code Violet - Diplomats, Contact Officers
+Section X - Code Black - Assassins, Black Operations
+Section C - Code Cerulean - Analysts, Office/Support Staff
+
 Dice Pool = The effective ability rating as a supply of dice you can allocate towards any individual contest. Players expand their dice pool by getting higher levels of skill, leveraging their innate abilities, or getting help from friends and resources. The Handler can hand out additional bonus dice, and is expected to strike a bargain with players in a contest. There are a few rules to these bargains, but otherwise the Handler is free to bribe the players in any way they choose.
 
 Target Integer = The situationally determined number you need to roll to generate a "success" on a roll. When you are allocating dice to power the various effects of an action, only dice equal or greater to the Target Integer will apply.  This simulates the fundamental challenge of the task, rather than just the amount of skill (preparation, resources...) needed to accomplish it. This number can be altered slightly by the Handler, but actions will generally have their own default difficulty. The Handler will only alter the Target number if the action is more difficult by such a degree that it can actually be seen as requiring a different approach, rather than just more skill or more time.
