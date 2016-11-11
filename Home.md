@@ -47,6 +47,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Design Basics]]
 * [[Character Advancement Basics]]
 * [[Mission Briefing Basics]]
+* [[How to Play Chapter Review]]
 * [[How to Play Nuts and Bolts (Survival Guide)]]
 
 ## _**CHARACTERS: Character Creation**_
@@ -61,10 +62,10 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Expansion 1: Identity]]
 * [[Expansion 2: Hardware]]
 * [[Expansion 3: Paradox]]
-* [[Operative Character Sheet Breakdown Review]]
+* [[Character Creation Chapter Review]]
 * [[Character Creation Nuts and Bolts]]
 
-## _**CHARACTERS: Character Development**_
+## _**CHARACTERS: Character Advancement**_
 * [[Character Development Chapter Overview]]
 * [[Character Development Basics]]
 * [[Quantum Dice Basics Review]]
