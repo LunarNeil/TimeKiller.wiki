@@ -28,7 +28,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Temp: Quickstart Rules!]]
 
 # _**- - THE FIELD MANUAL**_
-## _**How To Play**_
+## _**INTRO: How To Play Overview**_
 * [[Foreword]]
 * [[How To Play Chapter Overview]]
 * [[How to Play Basics]]
@@ -38,7 +38,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Advancement Basics]]
 * [[Mission Briefing Basics]]
 
-## _**Character Creation**_
+## _**CHARACTERS: Character Creation**_
 * [[Campaign Seeds]]
 * [[Character Creation Chapter Overview]]
 * [[Operative Character Sheet Breakdown Review]]
@@ -62,7 +62,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Creation Examples]]
 * [[Operative Sheet Assembly Nuts and Bolts]]
 
-## _**Character Components**_
+## _**CHARACTERS: Character Components**_
 * [[Character Components Chapter Overview]]
 * [[Component List: Human Types]]
 * [[Component List: Operative Sections]]
@@ -71,7 +71,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Components Examples]]
 * [[Character Components Nuts and Bolts]]
 
-## _**Character Development**_
+## _**CHARACTERS: Character Development**_
 * [[Character Development Chapter Overview]]
 * [[Character Development Basics]]
 * [[Quantum Dice Basics Review]]
@@ -84,7 +84,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Development Examples]]
 * [[Character Development Nuts and Bolts]]
 
-## _**Operative Narratives**_
+## _**CHARACTERS: Operative Narratives**_
 * [[Operative Narratives Chapter Overview]]
 * [[Operative Narrative Advancement Basics Review]]
 * [[Operative Design Basics Review]]
@@ -97,7 +97,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Operative Narratives Examples]]
 * [[Operative Narratives Nuts and Bolts]]
 
-## _**Challenges and Obstacles**_
+## _**MECHANICS: Challenges and Obstacles**_
 * [[Challenges and Obstacles Chapter Overview]]
 * [[How To Identify Challenges and Dramatic Obstacles]]
 * [[Challenges: Spotlight Moments]]
@@ -121,7 +121,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[How To Play for Fun]]
 * [[Challenges and Obstacles Nuts and Bolts]]
 
-## _**Conflict Resolution**_
+## _**MECHANICS: Conflict Resolution**_
 * [[Conflict Resolution Chapter Overview]]
 * [[Combat as Conflict Resolution]]
 * [[How To Play to Win Review]]
@@ -148,7 +148,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Conflict Resolution Examples]]
 * [[Conflict Resolution Nuts and Bolts]]
 
-## _**Extended Conflict Resolution**_
+## _**MECHANICS: Extended Conflict Resolution**_
 * [[Extended Conflict Resolution Chapter Overview]]
 * [[Extended Conflict Resolution Statement of Purpose: Duels and Showdowns]]
 * [[Rolling Dice Pools Review]]
@@ -163,7 +163,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Extended Conflict Resolution Examples]]
 * [[Extended Conflict Resolution Nuts and Bolts]]
 
-## _**Setting**_
+## _**LORE: Setting**_
 * [[Setting Chapter Overview]]
 * [[Theme of the Game World]]
 * [[Theme Dip: Time Travel Changed The World]]
@@ -183,7 +183,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Setting Examples]]
 * [[Setting Nuts and Bolts]]
 
-## _**Mission Handling**_
+## _**MECHANICS: Mission Handling**_
 * [[Mission Handling Chapter Overview]]
 * [[Mission Handling Basics Review]]
 * [[Handler Review: Operative Design]]
@@ -209,7 +209,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Game Handling Examples]]
 * [[Game Handling Nuts and Bolts]]
 
-## _**Mission Profile Design**_
+## _**MECHANICS: Mission Profile Design**_
 * [[Mission Profile Chapter Overview]]
 * [[Mission Profile Design Basics Review]]
 * [[Mission Profile Variables Basics]]
@@ -221,7 +221,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Mission Profile Examples]]
 * [[Mission Profile Design Nuts and Bolts]]
 
-## _**Advanced Mission Design Methods: Variables**_
+## _**MECHANICS: Advanced Mission Design Methods: Variables**_
 * [[Advanced Mission Design Chapter Overview]]
 * [[Mission Design Variables Basics Review]]
 * [[Mission Handling Basics]]
@@ -233,7 +233,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Advanced Mission Design Examples]]
 * [[Mission Design Variables Nuts and Bolts]]
 
-## _**Galactic Operations Guide**_
+## _**LORE: Galactic Operations Guide**_
 * [[Strategic Operations Guide Overview]]
 * [[Effect of Time Travel Interactions Within Mainline Space]]
 * [[Setting Flexibility Review]]
@@ -254,7 +254,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Galactic Operations Examples]]
 * [[Galactic Operations Nuts and Bolts]]
 
-## _**First Contact Guide**_
+## _**LORE: First Contact Guide**_
 * [[First Contract Guide Overview]]
 * [[The Void Review]]
 * [[Humans, Transhumans, Non-Human Sophonts]]
@@ -268,7 +268,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[First Contract Examples]]
 * [[First Contact Nuts and Bolts]]
 
-## _**Equipment Maintenance Guide**_
+## _**GEAR: Equipment Maintenance Guide**_
 * [[Equipment Maintenance Guide Overview]]
 * [[Common Technology Review]]
 * [[Personal Equipment Basics]]
@@ -283,7 +283,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Time Travel Advanced Techniques Examples]]
 * [[Time Travel Advanced Techniques Nuts and Bolts]]
 
-## _**Time Traveler Survival Guide**_
+## _**LORE: Time Traveler Survival Guide**_
 * [[Time Travel Survival Guide Chapter Overview]]
 * [[Time Travel Changed The World Review]]
 * [[The Rules of Time Travel Explained]]
