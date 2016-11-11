@@ -138,6 +138,21 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Advancement Chapter Review]]
 * [[Character Advancement Nuts and Bolts]]
 
+## _**GEAR: Equipment Maintenance Guide**_
+* [[Equipment Maintenance Guide Overview]]
+* [[Common Technology Review]]
+* [[Personal Equipment Basics]]
+* [[Gear 1: Tools and Weapons Technology]]
+* [[Gear 2: Suits and Integrated Devices]]
+* [[Gear 3: Displacers and Timeshifters]]
+* [[Gear 4: Drones and Robots]]
+* [[Gear 5: Timeships and Vehicles]]
+* [[Equipment as Function of Mission Profile]]
+* [[Timeship Armory, Schrodinger Boxes]]
+* [[Special Equipment Requests]]
+* [[Time Travel Advanced Techniques Examples]]
+* [[Time Travel Advanced Techniques Nuts and Bolts]]
+
 ## _**MECHANICS: Mission Handling**_
 * [[Mission Handling Chapter Overview]]
 * [[Mission Handling Basics Review]]
@@ -164,7 +179,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Game Handling Examples]]
 * [[Game Handling Nuts and Bolts]]
 
-## _**MECHANICS: Mission Profile Design**_
+## _**GAMEMASTERING: Mission Profile Design**_
 * [[Mission Profile Chapter Overview]]
 * [[Mission Profile Design Basics Review]]
 * [[Mission Profile Variables Basics]]
@@ -176,7 +191,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Mission Profile Examples]]
 * [[Mission Profile Design Nuts and Bolts]]
 
-## _**MECHANICS: Advanced Mission Design Methods: Variables**_
+## _**GAMEMASTERING: Advanced Mission Design Methods: Variables**_
 * [[Advanced Mission Design Chapter Overview]]
 * [[Mission Design Variables Basics Review]]
 * [[Mission Handling Basics]]
@@ -242,21 +257,6 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[How To Classify a Non-Human Sophont]]
 * [[First Contract Examples]]
 * [[First Contact Nuts and Bolts]]
-
-## _**GEAR: Equipment Maintenance Guide**_
-* [[Equipment Maintenance Guide Overview]]
-* [[Common Technology Review]]
-* [[Personal Equipment Basics]]
-* [[Gear 1: Tools and Weapons Technology]]
-* [[Gear 2: Suits and Integrated Devices]]
-* [[Gear 3: Displacers and Timeshifters]]
-* [[Gear 4: Drones and Robots]]
-* [[Gear 5: Timeships and Vehicles]]
-* [[Equipment as Function of Mission Profile]]
-* [[Timeship Armory, Schrodinger Boxes]]
-* [[Special Equipment Requests]]
-* [[Time Travel Advanced Techniques Examples]]
-* [[Time Travel Advanced Techniques Nuts and Bolts]]
 
 ## _**LORE: Time Traveler Survival Guide**_
 * [[Time Travel Survival Guide Chapter Overview]]
