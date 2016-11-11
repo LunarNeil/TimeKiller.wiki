@@ -51,8 +51,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 ## _**CHARACTERS: Character Creation**_
 * [[Campaign Seeds]]
 * [[Character Creation Chapter Overview]]
-* [[Operative Character Sheet Breakdown Review]]
-* [[Operative Design Basics Review]]
+* [[Character Creation Walkthrough]]
 * [[Team Roles and Specialist Skills]]
 * [[Traits, Themes, and Flaws]]
 * [[Cog 1: Desires]]
@@ -70,6 +69,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Step 4: Contacts and Opponents]]
 * [[Step 5: Theme]]
 * [[Character Creation Examples]]
+* [[Operative Character Sheet Breakdown Review]]
 * [[Operative Sheet Assembly Nuts and Bolts]]
 
 ## _**CHARACTERS: Character Components**_
