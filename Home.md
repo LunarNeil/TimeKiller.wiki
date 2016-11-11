@@ -65,33 +65,8 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Creation Chapter Review]]
 * [[Character Creation Nuts and Bolts]]
 
-## _**CHARACTERS: Character Advancement**_
-* [[Character Development Chapter Overview]]
-* [[Character Development Basics]]
-* [[Quantum Dice Basics Review]]
-* [[Skill Honing, Character Growth, Adding Hooks]]
-* [[Operative Narrative Advancement Basics]]
-* [[How To Develop a Character Basics]]
-* [[Step 1: Collect Quantum Dice]]
-* [[Step 2: Overcome Narrative Obstacle]]
-* [[Step 3: Fulfill Character Need]]
-* [[Character Development Examples]]
-* [[Character Development Nuts and Bolts]]
-
-## _**CHARACTERS: Operative Narratives**_
-* [[Operative Narratives Chapter Overview]]
-* [[Operative Narrative Advancement Basics Review]]
-* [[Operative Design Basics Review]]
-* [[Mission Profile Design Basics]]
-* [[How To Design an Operative Narrative Basics]]
-* [[Step 1: Identify the Weakness and Need]]
-* [[Step 2: Create an External Desire]]
-* [[Step 3: Raise the Stakes]]
-* [[Step 4: Hand it Over]]
-* [[Operative Narratives Examples]]
-* [[Operative Narratives Nuts and Bolts]]
-
-## _**MECHANICS: Challenges and Obstacles**_
+## _**MECHANICS: Character Actions**_
+* [[Character Actions Chapter Overview]]
 * [[Challenges and Obstacles Chapter Overview]]
 * [[How To Identify Challenges and Dramatic Obstacles]]
 * [[Challenges: Spotlight Moments]]
@@ -142,6 +117,26 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Conflict Resolution Examples]]
 * [[Conflict Resolution Nuts and Bolts]]
 
+## _**CHARACTERS: Character Advancement**_
+* [[Character Advancement Chapter Overview]]
+* [[Character Paradox: Personal Arcs and Milestones]]
+* [[Paradox: Creating Tensions]]
+* [[Paradox: Arcs]]
+* [[Paradox: Milestones]]
+* [[Paradox: Finales and Showdowns]]
+* [[Character Advancement Examples]]
+* [[Metrics For Success]]
+* [[Success: Agency Promotion]]
+* [[Success: Social Power]]
+* [[Success: Financial Compensation]]
+* [[Success: Going Rogue]]
+* [[Narrative Paradox: Campaigns and Epic Stories]]
+* [[Paradox: Theme and Tone]]
+* [[Paradox: Revelations and Resolutions]]
+* [[Paradox: At The End Of It All]]
+* [[Character Advancement Chapter Review]]
+* [[Character Advancement Nuts and Bolts]]
+
 ## _**MECHANICS: Extended Conflict Resolution**_
 * [[Extended Conflict Resolution Chapter Overview]]
 * [[Extended Conflict Resolution Statement of Purpose: Duels and Showdowns]]
@@ -156,26 +151,6 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Step 5: Falling Towards Escalation]]
 * [[Extended Conflict Resolution Examples]]
 * [[Extended Conflict Resolution Nuts and Bolts]]
-
-## _**LORE: Setting**_
-* [[Setting Chapter Overview]]
-* [[Theme of the Game World]]
-* [[Theme Dip: Time Travel Changed The World]]
-* [[Theme Dip: The Origin of the Office of Strategic Chronology]]
-* [[Theme Dip: Common Technology]]
-* [[Theme Dip: Human Types]]
-* [[Theme Dip: Timeships]]
-* [[Theme Dip: Operatives]]
-* [[Theme Dip: The Rules of Time]]
-* [[How To Frame a Game in the Setting]]
-* [[Setting Flexibility Basics]]
-* [[Default State of Play in the Galaxy]]
-* [[Default Major Players]]
-* [[Default Places of Interest]]
-* [[Default Dominant Conflicts]]
-* [[Setting Jargon File]]
-* [[Setting Examples]]
-* [[Setting Nuts and Bolts]]
 
 ## _**MECHANICS: Mission Handling**_
 * [[Mission Handling Chapter Overview]]
@@ -226,6 +201,26 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Variable 4: Temporal Weirdness and Time Matrix]]
 * [[Advanced Mission Design Examples]]
 * [[Mission Design Variables Nuts and Bolts]]
+
+## _**LORE: Setting**_
+* [[Setting Chapter Overview]]
+* [[Theme of the Game World]]
+* [[Theme Dip: Time Travel Changed The World]]
+* [[Theme Dip: The Origin of the Office of Strategic Chronology]]
+* [[Theme Dip: Common Technology]]
+* [[Theme Dip: Human Types]]
+* [[Theme Dip: Timeships]]
+* [[Theme Dip: Operatives]]
+* [[Theme Dip: The Rules of Time]]
+* [[How To Frame a Game in the Setting]]
+* [[Setting Flexibility Basics]]
+* [[Default State of Play in the Galaxy]]
+* [[Default Major Players]]
+* [[Default Places of Interest]]
+* [[Default Dominant Conflicts]]
+* [[Setting Jargon File]]
+* [[Setting Examples]]
+* [[Setting Nuts and Bolts]]
 
 ## _**LORE: Galactic Operations Guide**_
 * [[Strategic Operations Guide Overview]]
