@@ -1,9 +1,0 @@
-Section W - Code White - Agents, Intelligence Officers
-Section R - Code Red - Soldiers, Combat Officers
-Section A - Code Amber - Theoreticians, Chronotechnical Experts
-Section O - Code Gold - Tacticians, Field Commanders
-Section G - Code Green - Mechanics, Engineering Specialists
-Section B - Code Blue - Investigators, Science Officers
-Section V - Code Violet - Diplomats, Contact Officers
-Section X - Code Black - Assassins, Black Operations
-Section C - Code Cerulean - Analysts, Office/Support Staff
