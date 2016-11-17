@@ -1,6 +1,6 @@
 # 1) Division
 ### 1A: DIVISION KEY CARD
-**(Dice)**
+**(DICE)**
 Division is the department of the Agency that you report to. There are a total of seven Divisions and each is defined by a broad mission goal, like Exploration, or Science, or Intelligence. They can be identified by color code as well, and your Key Card can be colored to match. Choose the Division that best reflects the kind of unique special abilities that you think your character would have been noticed for. This choice gives you a starting set of special skills and character actions that make you good at that mission.
 ### 1B: ACTIONS (reference approaches from Fate)
 **(DICE)**
