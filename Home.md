@@ -54,6 +54,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[Character Creation Chapter Overview]]
 * [[Building Character Concepts]]
 * [[Character Cores]]
+* [[Character Sheet Breakdown]]
 * [[Choose Core 1: Divisions]]
 * [[Choose Core 2: Societies]]
 * [[Choose Core 3: Reputation]]
