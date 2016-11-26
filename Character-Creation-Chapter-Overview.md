@@ -1,5 +1,3 @@
-Character Creation is the beginning of play, and usually you will create your characters together during your first play session. The Gamemaster will have you make choices as you play, allowing your group to build the characters during their first adventure. Follow the rules for each of the core choices and when you finish you will have a sheet with all the basic stuff filled in. 
-
 Starting Characters are created from your choice of three core components and a little extra accessorizing. Cores are boxes of special abilities that you add to your Character Sheet. These special abilities give your Character their own unique way of playing and provide a foundation for the character development to come. 
 
 Let us briefly go over what they are again:
