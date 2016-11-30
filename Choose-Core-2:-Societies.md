@@ -1,5 +1,18 @@
 Society Examples:
 
+## USA
+## Russia
+## China
+## India
+## Brazil
+## European Union
+## African Union
+## Japan
+## Korea
+## Eastern Europe
+## Nordic Nations
+## 
+
 ## Mentor Faction
 1. **Power:** Egalitarian Post Scarcity Managed Nanny State Utopia
 1. **Tech:** Human Passable Artificial Intelligence
