@@ -45,7 +45,7 @@ Operatives are the defenders of Earth and greatest heroes of humanity. They are 
 * [[What You Need To Play]]
 * [[Dice and Dramatic Conflicts]]
 * [[Character Design Basics]]
-* [[Developing Character Stories]]
+* [[Character Development Basics]]
 * [[Mission Briefing Basics]]
 * [[How to Play Chapter Review]]
 * [[How to Play Nuts and Bolts]]
