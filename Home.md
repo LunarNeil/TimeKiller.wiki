@@ -1,3 +1,20 @@
+GM always offers you a few dice, like 3 dice or whatever.
+
+More dice can be bought for Danger. Some dice can be tapped to burn some luck. Some other dice may be bonus dice if you're somehow advantaged in this situation or it has some important link to something else, like a major goal or whatnot.
+
+Dice are rolled. You allocate your dice to the skills or actions you want to power. Taskbars are filled by the dice you allocate, with a certain minimum investment required to power the skill. This is modified by the number of Obstacles the GM assigns to the task or situation. This step may even be a bit unnecessary now, but I like the concept of it as a way to require at least some minimum investment into an activity so that you either do one-ish thing at once or you do a few things but you require more dice.
+
+Time to look at consequences. Ups and Downs are created by comparing those dice integers to the difficulty value of the skill. Ups meet or beat the skill. Downs do not.  Ups are a "hit" without a downside. Downs are a "hit" with a downside.  This means you get to build your own consequences by deciding where you are willing to accept a counterpunch.
+
+"How much do you care about this moment?" -- the amount of bonus dice you tap to try to make this moment IMPORTANT one way or another. More dice mean more successes or more consequences, or both.
+
+"What are you trying to accomplish?" -- the task you want to accomplish will grade your dice, so a skill that you are good at is easy and a skill that you are bad at is hard. Many conflicts may (probably) require you to do more than one thing at once.
+
+"How complex is this task and what are the obstacles?" -- the complexity of the task makes it either an internal test or an external challenge, and Obstacles can extend the task bar of either one. This can require extra dice, better dice, or just multiple turns of hammering away at it.
+
+"How much are you willing to risk?" -- the roll of the dice will give you good or bad dice. and the number of dice you accept from the GM (or draw from your own pool) will impact the kind of risks you are willing to accept. Putting a lot of bogus dice into an attempt may make the attempt nominally "successful" but cause massive complications. In many systems, rolling straight 2's would mean a dull and uneventful turn. With ours, you have the option of going "Oh boy... this is going to be unpleasant," and still committing to a course of action.
+
+
 Section W - Code White - Agents, Intelligence Officers
 Section R - Code Red - Soldiers, Combat Officers
 Section A - Code Amber - Theoreticians, Chronotechnical Experts
