@@ -21,10 +21,12 @@ Give your character some room to grow and don't rush to fill in all the gaps in 
 ### Quick Look at Character Creation
 Let us do a brief overview of the stuff you will need to fill in that first day. The Gamemaster will explain all this at the table, but it helps to understand some of the concepts before you get into the action.
 
-Characters begin as a combination of two core components: the **Division** they are assigned to and their **Society** of origin.
+Characters begin as a combination of three core components: the **Reputation** they have, the **Division** they are assigned to, and their **Society** of origin.
+
+* **Reputation** is the popular opinion of your character. You will get to make a few choices to define what you did in the past in order to earn this reputation. Choose events that sound interesting to you, as these will be things you get to explore later on in the game. Good or bad, your reputation will give you something called History, a few defining character traits, and a chance to allocate some points to new skills.
 
 * **Division** is the department of the Agency that you report to. There are a total of seven Divisions and each is defined by a broad mission goal, like Exploration, or Science, or Intelligence. Choose the Division that best reflects the kind of unique special abilities that you think your character would have been noticed for. This choice gives you a starting set of special skills that make you good at that mission.
 
 * **Society** is the nation or regional alliance that you come from. Each of the Societies has very different cultural tensions and standards of living that impact the lives of their people. Choose the Society that sounds like the most interesting world for your character to have lived in. This choice gives you a basic social network of friends and enemies which will make those societal tensions real to your character.
 
-These two cores are all you need to begin playing, but your character sheet will have a lot of empty power boxes and dramatic questions left unanswered. Improving your abilities and unlocking your full potential is called **Character Development** and we will quickly cover that in the next section.
+These three cores are all you need to begin playing, but your character sheet will have a lot of empty power boxes and dramatic questions left unanswered. Improving your abilities and unlocking your full potential is called **Character Development** and we will quickly cover that in the next section.
