@@ -33,7 +33,3 @@ On top of adding or changing traits, or unlocking new sections of your sheet, on
 History ties you back to a previous arc in a way that makes it interesting. This is a reminder that you left something unresolved along a previous arc, and sometimes an opportunity to make it right. In a strictly mechanical sense it works much like a character trait, but History also has a funny way of repeating itself. Gamemasters love to use interesting History items to complicate a Character's life.
 
 When they work together, these mechanics push your character towards important choices and rewards them for overcoming obstacles. It also leaves you with a heroic story when the adventure finally comes to a close.
-
-It may sound complicated, but you'll get a chance to practice this process as the final step of character creation: developing your third core component, the **Reputation** of your character.
-
-* **Reputation** is the opinion that Agency Management has of you. You will get to make a few choices to define what you did in the past in order to earn this reputation. Choose events that sound interesting to you, as these will be things you get to explore later on in the game. Good or bad, your reputation will give you something called History, a few defining character traits, and a chance to allocate some points to new skills.
