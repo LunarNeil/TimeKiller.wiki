@@ -23,6 +23,13 @@ Let us do a brief overview of the stuff you will need to fill in that first day.
 
 Characters begin as a combination of three core components: the **Reputation** they have, the **Division** they are assigned to, and their **Society** of origin.
 
+---
+* **Where You Are From** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **What You Did** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **Reputation** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **History** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+---
+
 * **Reputation** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
 
 --3 History items, chosen from a list, perhaps with some degree of context control. 
