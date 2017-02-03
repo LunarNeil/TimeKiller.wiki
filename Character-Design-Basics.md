@@ -24,22 +24,14 @@ Let us do a brief overview of the stuff you will need to fill in that first day.
 Characters begin as a combination of three core components: the **Reputation** they have, the **Division** they are assigned to, and their **Society** of origin.
 
 ---
-* **Where You Are From** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **Where You Are From** is the nation or regional alliance that you come from. Each of the Societies has very different cultural tensions and standards of living that impact the lives of their people. Choose the Society that sounds like the most interesting world for your character to have lived in. This choice gives you a basic social network of friends and enemies which will make those societal tensions real to your character.
 
-* **What You Did** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **What You Did** is the department of the Agency that you report to. There are a total of seven Divisions and each is defined by a broad mission goal, like Exploration, or Science, or Intelligence. Choose the Division that best reflects the kind of unique special abilities that you think your character would have been noticed for. This choice gives you a starting set of special skills that make you good at that mission.
 
-* **Reputation** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **What Are You Made Of** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
 
-* **History** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
+* **History and Reputation** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
 
 ---
-
-* **Reputation** is the public persona adopted by your character. Reputation is key for determining your social traits and can even grant some special abilities. Your reputation is also an aspect of your character that can be explored in more depth as the game goes on, allowing you to gain a kind character development resource called History.
-
-3 History items, chosen from a list, perhaps with some degree of context control. 
-
-* **Division** is the department of the Agency that you report to. There are a total of seven Divisions and each is defined by a broad mission goal, like Exploration, or Science, or Intelligence. Choose the Division that best reflects the kind of unique special abilities that you think your character would have been noticed for. This choice gives you a starting set of special skills that make you good at that mission.
-
-* **Society** is the nation or regional alliance that you come from. Each of the Societies has very different cultural tensions and standards of living that impact the lives of their people. Choose the Society that sounds like the most interesting world for your character to have lived in. This choice gives you a basic social network of friends and enemies which will make those societal tensions real to your character.
 
 These three cores are all you need to begin playing, but your character sheet will have a lot of empty power boxes and dramatic questions left unanswered. Improving your abilities and unlocking your full potential is called **Character Development** and we will quickly cover that in the next section.
