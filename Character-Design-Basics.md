@@ -24,11 +24,13 @@ Let us do a brief overview of the stuff you will need to fill in that first day.
 Characters begin as a combination of three core components: the **Reputation** they have, the **Division** they are assigned to, and their **Society** of origin.
 
 ---
+
 * **Society** is the nation or regional alliance that you come from. Each of the Societies has very different cultural tensions and standards of living that impact the lives of their people. Choose the Society that sounds like the most interesting world for your character to have lived in. This choice gives you a basic social network of friends and enemies which will make those societal tensions real to your character.
 
 * **Hardware** is your variant of humanity, including the degree of synth design you personally have. These are similar to fantasy species choices, but functions more like a spectrum and less as discrete choices. Choose the Hardware setting that matches the kind of human you want to play. This choice gives you some basic equipment and sets up some of the unique struggles you are going to face because of biology.
 
 * **History** is the chain of events that made you who you are, and eventually got the Agency interested in you. Not everyone went to Mad Scientist College and tinkered in their garage until they managed to create a Time Machine, of course. History should create some sense of a backstory, but these events don't need to feel sequential, just formative. The last piece of History you choose is the important event that lead to you being brought into the program. Choose the History items that sound the most interesting, and best represent what notable skill you want to be known for. This choice gives you a starting set of special skills that make you good at that notable skill.
+
 ---
 
 These three cores are all you need to begin playing, but your character sheet will have a lot of empty power boxes and dramatic questions left unanswered. Improving your abilities and unlocking your full potential is called **Character Development** and we will quickly cover that in the next section.
