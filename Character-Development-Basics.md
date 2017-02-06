@@ -1,8 +1,10 @@
-Characters start out as barely developed archetypes, but over the course of an adventure will reveal their deeper natures and discover new skills and special abilities. **Character Development** refers to this cycle of adventure and change.
+Characters start out as barely developed archetypes. Over the course of an adventure, these characters will reveal their deeper natures and discover new skills and special abilities. **Character Development** refers to this cycle of adventure and change, leading to stronger and more interesting characters.
 
-This game structures character development into **Character Stories** and **Arcs** with **Waypoints** to mark your progress. Every time you reach a waypoint you can make some important choices and get a few **Karma Dice** as a reward. These special dice enter your pool but are traded in for upgrades and new character traits at the end of your current story.
+This game structures character development in different two ways with different kinds of rewards:
 
-You find these **Waypoints** by following the **Arcs** of your **Story** and by engaging in the dramatic conflicts that the Gamemaster will help create. Following an **Arc** is just pursuing 
+The first is a group "publicity and performance" after action **Review** conducted by your Handler following an operation. The reward for a positive after action review is a bonus to your skills or power pools, as well as good publicity.
+
+The second is the creation of personal **Timelines** that lead your character toward climatic milestones relevant to their own story. The reward for resolving a dramatic timeline is a new special ability to represent your tremendous character growth.
 
 ### Developing your Character Stories
 So how do you start a Story so that you can get some Character Development upgrades?
