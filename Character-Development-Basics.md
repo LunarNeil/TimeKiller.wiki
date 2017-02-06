@@ -2,9 +2,9 @@ Characters start out as barely developed archetypes. Over the course of an adven
 
 This game structures character development in different two ways with different kinds of rewards:
 
-The first is a group "publicity and performance" after action **Review** conducted by your Handler following an operation. The reward for a positive after action review is a bonus to your skills or power pools, as well as good publicity.
+* The first is a group "publicity and performance" after action **Review** conducted by your Handler following an operation. The reward for a positive after action review is a bonus to your skills or power pools, as well as good publicity.
 
-The second is the creation of personal **Timelines** that lead your character toward climatic milestones relevant to their own story. The reward for resolving a dramatic timeline is a new special ability to represent your tremendous character growth.
+* The second is the creation of personal **Timelines** that lead your character toward climatic milestones relevant to their own story. The reward for resolving a dramatic timeline is a new special ability to represent your tremendous character growth.
 
 ### Developing your Character Stories
 So how do you start a Story so that you can get some Character Development upgrades?
