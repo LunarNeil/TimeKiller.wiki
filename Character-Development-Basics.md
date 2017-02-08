@@ -2,12 +2,15 @@ Characters start out as barely developed archetypes. Over the course of an adven
 
 This game structures character development in different two ways with different kinds of rewards:
 
-* The first is a group "publicity and performance" after action **Review** conducted by your Handler following an operation. The reward for a positive after action review is a bonus to your skills or power pools, as well as good publicity. 
+* The first is a group after action **Review** conducted by your Handler following an operation. This is a literal in-world "debriefing" of the team where group and individual performance is rated by Management and public perception. You can maximize your chances of a good review by following orders, performing heroic deeds, and pandering to your sponsors and fan base. The reward for a positive after action review is a bonus to your power pools, as well as good publicity. 
 
-* The second is the creation of personal **Timelines** that lead your character toward climatic milestones relevant to their own story. The reward for resolving a dramatic timeline is a new special ability to represent your tremendous character growth.
+* The second is the creation of personal **Timelines** that lead your character toward dramatic confrontations relevant to their own story. Timelines allow the "heroic journey" of a character to be measured as a tangible mechanic. Timelines are divided into character arcs, each which ends in a climactic moment called a milestone. The final milestone at the end of a timeline is a finale. The reward for reaching a milestone is a new special ability to represent your character growth.
+
+Both methods of character development 
 
 ### Developing your Character Stories
-So how do you start a Story so that you can get some Character Development upgrades?
+
+
 
 Developing a Character Story is as simple as asking the Gamemaster to let you work towards some kind of goal. In the early game, this goal will probably be "I want to fill in this part of my sheet," and the Gamemaster will say something like, "Okay, how do you want to do that?" 
 
