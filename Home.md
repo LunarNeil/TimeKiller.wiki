@@ -2,7 +2,7 @@ GM always offers you a few dice, like 3 dice or whatever. More or less can be gi
 
 More dice can be bought for Danger. Momentum can be traded in to buy some luck. There is probably also some way to tap a Timeline "aspect" or some vague "dramatically important" moment feeling to get some dice. It may be built into a mechanic like Paradox, or it might be a drama budget for when you're in a moment.
 
-Dice are rolled. You allocate your dice to the skills or actions you want to power. Rolled dice are either Ups or Downs, ie, successes and failures. Ups power actions without mishap. Downs power actions with a mishap. Unspent dice are counted towards momentum\quantum. Maybe there's a party momentum and personal quantum. 
+Dice are rolled. You allocate your dice to the maneuver, technique, skills, or actions you want to power. Rolled dice are either Ups or Downs, ie, successes and failures. Ups power actions without mishap. Downs power actions with a mishap. Unspent dice are counted towards momentum\quantum. Maybe there's a party momentum and personal quantum. 
 
 You want to fill the skill or action taskbar up to get the effect to go. Taskbars are filled by the dice you allocate, with a certain minimum investment required to power the skill. This may be low or high, but the "minimum investment" bar is probably fixed. Something like 2 or 4 dice. The "achieves effect" bar is probably the one modified by the number of Obstacles the GM assigns to the task or situation. This step may even be a bit unnecessary now, but I like the concept of it as a way to require at least some minimum investment into an activity so that you either do one-ish thing at once or you do a few things but you require more dice.
 
