@@ -12,11 +12,11 @@ Not all scenes will have a strong line of conflict though. Some conflicts are ju
 
 Determine a point of conflict by identifying what the origin of the conflict is. What is causing escalation? What could end the conflict? You can visualize this like a king of the hill match. The person at the top of the hill just wants to stay on the hill, and when the challengers give up, or succeed, the conflict is over. Slowing down the challengers is naturally a victory in itself, as the premise of a point of conflict is that the defender has an advantageous position. Strong points of conflict are ones that have obvious triggers that ramp up tension and obvious escape routes to end the conflict. Momentum is used in this case to measure the degree of control that the players have, and will usually start entirely in favor of the aggressor.
 
-The scene is set. All actors now draft their pools. These are the dice pools that are relevant to this conflict. As this happens the GM will set up the map, if used, and will adjust the momentum meter. Then the conflict resolution phase actually begins and the GM will call for bids.
+The scene is set. All actors now draft their pools. Players can choose to draw less than their full pool, but it is assumed that you want to draw your full pool. These dice pools represent the energy/concentration/time you can allocate in this conflict. As this happens the GM will set up the map, if used, and will adjust the momentum meter. Then the conflict resolution phase actually begins and the GM will call for bids.
 
 These are blind bids to "go first" that round. Actors can only bid from their power pools, which is basically like quantum plus skills plus any hardware. Each round will have a new bidding phase. It's possible that the bidded dice will go into momentum directly, both as a literal representation of you taking the momentum early and as a gamey way of unifying the "dump extra dice" mechanic as momentum fuel.
 
-The highest bid goes first. In the case of a tie, momentum wins. In the case of a double tie, roll the bids.
+The highest "turn bid" goes first and presents their actions. In the case of a tie, momentum wins. In the case of a double tie, roll the bids to determine who still goes first.
 
 Actors take turns declaring their actions and stating how they see the situation. The GM always offers you a few dice, like 3 dice or whatever, depending on how they feel about the scene and how specific you are about the situation, including any kind of roleplaying to sell the situation.
 
