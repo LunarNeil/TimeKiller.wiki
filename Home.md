@@ -1,5 +1,23 @@
 ### Fluff Stuff:
 
+How many dice do we want to deal with? I think 3 dice colors is probably enough, and it's so easy to manage. Four dice does create the option to do things like having "Heroic!" dice and "Catastrophic!" dice that are both extremely good and extremely bad. That kind of stuff is basically like "color grading" from Burning Wheel--but on the fly.
+
+Drafting the dice pool should not be super complicated though, it will slow down the game and it will make it hard to manage everything. It also adds overhead, like having people forced to blindly pick dice rather than simply draw from a common pool.
+
+Allocating the dice to power your abilities is good and simple. Having more dice also reduces the impact of a single super die, and it also makes it less necessary to include them in order to generate swingy results. If you have 3 dice then a single heroic or catastrophic die would be a big impact, potentially. But if you have 6 dice then the visual and numerical value of using instead a pile of 4 black, 2 white dice would outweigh the potential mess of having several different dice with different (potentially unique) values on their sides.
+
+This does not mean our "wild" dice don't need to be used, but rather that they can be the one exception from this model. I think drafting a dice pool with a lot of black dice in it would feel appropriately hamstringing, even without having a Big Red Disaster Die to add to the pile. I think that if you want to add the numbers, rather than just fish for successes, then you can still do it with colored dice. You need a sliding scale of sorts for the dice, but if you keep that continuous, then it works fine.
+
+One thing you might want to do is have them based on "GM Dice" so that whenever you want to compare scales, or successes, you do it based on the baseline established by the GM dice. This way, when players are starting out they can depend upon the GM to navigate the results for them, and the GM will always be using a reliable "baseline" die that is easy to understand. This also makes it easier for the GM to generate events/results/challenges using their own dice, and have the other dice hit above or below those dice. When the GM hands out dice to you it can be from that pool. It might be that GM Dice (Quantum) are superior or inferior to the PC Dice (Effort or Concentration) and again superior or inferior to the Danger Dice if we have a third colored die pool.
+
+So let's make this work.
+
+* Green Dice: These are your gamemaster dice, and should be considered risky or suspect.
+* Black Dice: These are your basic good dice, used by players, and are considered to be good dice.
+* White Dice: These a
+
+### Fluff Stuff:
+
 Much of the game "playspace" is going to be doing basic roleplay things: talking about stuff, playing pretend, listening to stories, and thinking about what you want to do. Some of the game is about conflict. The degree to which conflict takes up your playspace is defined by your style of play. D&D has a very broad playspace but combat is certainly something that eats up "designspace" out of proportion with the small playspace it sometimes covers. This is because much of D&D is simply hand-waved, or roleplayed, or managed through the rule-light system of skill checks. If 90% of the game is moving around, making plans, and getting to where fights happen, that 90% is governed by only 10% of the rules, and the last 10% of game is governed by the 90% of the rules that manage combat.
 
 Our game is different in degree, and to some degree different in kind. D&D is a broad framework for loosely ruled storytelling and highly governed simple combat. It it the biggest "rules light" RPG out there because it has tremendous duplication of content, but at the heart of the game most is simply "roll over" on a D20. Our game has a greater focus on being a tool for creating dramatic moments of conflict in a way that naturally leads to other dramatic moments, so that it resembles a story or a fight or whatever. It does this in much the same way, but also has a difference of kind in the way it focuses on those things. It also has a difference of degree in how combat and skills or other tasks (like planning) are handled in entirely separate ways.
