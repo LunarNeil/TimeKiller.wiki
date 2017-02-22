@@ -10,11 +10,31 @@ This does not mean our "wild" dice don't need to be used, but rather that they c
 
 One thing you might want to do is have them based on "GM Dice" so that whenever you want to compare scales, or successes, you do it based on the baseline established by the GM dice. This way, when players are starting out they can depend upon the GM to navigate the results for them, and the GM will always be using a reliable "baseline" die that is easy to understand. This also makes it easier for the GM to generate events/results/challenges using their own dice, and have the other dice hit above or below those dice. When the GM hands out dice to you it can be from that pool. It might be that GM Dice (Quantum) are superior or inferior to the PC Dice (Effort or Concentration) and again superior or inferior to the Danger Dice if we have a third colored die pool.
 
-So let's make this work.
+If the GMDice or Quantum Dice are suspect, does that make them bad? Is it bad that you have too many, or bad that you use them at all? Is it bad that you are drawing them out of a pool? Is it bad when you don't have enough? Maybe these are notable because they are so situation dependent--they enter and leave the pools quickly. More look-ats need to be done on these.
 
-* Green Dice: These are your gamemaster dice, and should be considered risky or suspect.
-* Black Dice: These are your basic good dice, used by players, and are considered to be good dice.
-* White Dice: These a
+### Things Dice Can Do
+
+**Dice Can Be...**
+*...discarded after use
+*...coordinated by color
+*...tallied up after rolling
+*...counted as successes when above a certain integer
+*...handed out by the gamemaster
+*...traded from person to person
+*...pooled together
+*...stored in a central pile
+*...randomized in a hidden container
+*...bartered like currency
+*...held onto physically
+*...tracked easily by looking at them
+*...allocated to skills or abilities to represent 'Time Unit' expenditures
+*...placed on markers
+*...
+
+**Types Of Dice**
+* Reliable Dice: _Internal_ - Roll vs Skill - Durable, 
+* 
+* 
 
 ### Fluff Stuff:
 
