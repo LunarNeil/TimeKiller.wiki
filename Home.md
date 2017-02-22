@@ -32,7 +32,7 @@ If the GMDice or Quantum Dice are suspect, does that make them bad? Is it bad th
 *...
 
 **Types Of Dice**
-* Reliable Dice: _Internal_ - Roll vs Skill - Durable, 
+* **Reliable Dice:** _Internal_ - Roll vs Skill - Durable, 
 * 
 * 
 
