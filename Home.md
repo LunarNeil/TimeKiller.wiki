@@ -1,3 +1,8 @@
+Module Names:
+
+HARD POWER
+
+
 ### Fluff Stuff:
 
 How many dice do we want to deal with? I think 3 dice colors is probably enough, and it's so easy to manage. Four dice does create the option to do things like having "Heroic!" dice and "Catastrophic!" dice that are both extremely good and extremely bad. That kind of stuff is basically like "color grading" from Burning Wheel--but on the fly.
