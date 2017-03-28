@@ -1,8 +1,12 @@
-Time Travel!
+### Time Travel!
 
-It's kinda like time travel! It's like... sliding to an alternate spin-off of our own universe. Presumably you want to keep that history relatively "clean" and devoid of awful interference so they can't collapse reality or something, right?
+Dark Energy implies (possibly) that space is evolving a 4th spatial dimension!
 
-Module Names:
+Reality-Hopping is kinda like time travel, and it reduces the amount of physics that has to implode. If you are linked, in some way, to these other universes, that is. Quantum Entanglement implies (or creates) space. Disentanglement of localities implies a decohesion of space, and a bifurcation of spacetimes. 
+
+
+
+### Module Names:
 
 HARD POWER
 
