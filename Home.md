@@ -1,8 +1,8 @@
 ### Time Travel!
 
-Dark Energy implies (possibly) that space is evolving a 4th spatial dimension!
+Dark Energy implies (possibly) that space is evolving a 4th spatial dimension! Or it implies that black holes are creating the acceleration of the universe. Or something. Shit's weird, yo.
 
-Reality-Hopping is kinda like time travel, and it reduces the amount of physics that has to implode. If you are linked, in some way, to these other universes, that is. Quantum Entanglement implies (or creates) space. Disentanglement of localities implies a decohesion of space, and a bifurcation of spacetimes. 
+Reality-Hopping is kinda like time travel, and it reduces the amount of physics that has to implode. If you are linked, in some way, to these other universes, that is. Quantum Entanglement implies (or creates) space. Disentanglement of localities implies a decohesion of space, and a bifurcation of spacetimes.
 
 
 
