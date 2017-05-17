@@ -1,3 +1,7 @@
+Players do Player Things: worry about character growth, monitor the character resources, allocate their action dice, look for opportunities to expand their skills.
+
+Handlers do Handler Things: create interesting challenge situations, tell interesting stories, monitor the mission resources, allocate their quantum dice, develop interesting non-player characters, look for opportunities for the villains to increase their power.
+
 ### Time Travel!
 
 Dark Energy implies (possibly) that space is evolving a 4th spatial dimension! Or it implies that black holes are creating the acceleration of the universe. Or something. Shit's weird, yo.
